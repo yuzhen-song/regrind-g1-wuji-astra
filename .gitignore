@@ -75,3 +75,24 @@ slurm_out/
 scripts/slurm/
 
 CLAUDE.md
+
+# Workspace-local simulation dependencies and runtime state
+/.bootstrap/
+/.venv/
+/.runtime/
+/vendor/
+
+# Workspace-local API credentials
+/configs/astra_api.local.json
+
+# Local credentials and environment files (examples remain shareable)
+**/*.local.json
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.template
+/configs/github_token.local
+/configs/github_token.local.*
+
+# Local paper copy; source code and documentation are versioned separately
+/2609.38537v1.pdf

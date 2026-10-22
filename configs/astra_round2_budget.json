@@ -1,0 +1,17 @@
+{
+  "max_calls": 16,
+  "max_wall_seconds": 1200,
+  "max_sim_seconds": 20,
+  "max_total_tokens": 1000000,
+  "max_output_tokens": 8192,
+  "request_timeout_s": 120,
+  "reasoning_effort": "medium",
+  "image_input_token_upper_bound": 3001,
+  "image_token_bound_confirmed": true,
+  "max_cost_usd": 12,
+  "input_usd_per_million": 10,
+  "cached_input_usd_per_million": 1,
+  "cache_write_usd_per_million": 12.5,
+  "output_usd_per_million": 50,
+  "notes": "Round 2: maximum 16 calls, 12 USD, 1200 wall seconds, 20 physics seconds. Reuse hash-verified first observer analysis; no repeated baseline call. Same verified token bounds/prices as first round."
+}

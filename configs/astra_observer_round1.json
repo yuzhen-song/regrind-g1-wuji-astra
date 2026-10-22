@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "reference": "outputs/visualization/small_tabel/g1_wuji_lowered_20cm_left_10cm_orbit_left_30deg_forward_10cm_turn_right_20deg_head_camera",
+  "baseline_physics": "outputs/visualization/small_tabel/g1_wuji_lowered_20cm_left_10cm_orbit_left_30deg_forward_10cm_turn_right_20deg_head_camera_physics",
+  "output": "outputs/visualization/small_table/astra_observer_round1",
+  "api_config": "configs/astra_api.local.json",
+  "budget_file": "configs/astra_observer_round1_budget.json",
+  "max_segment_steps": 30,
+  "history_length": 6,
+  "evidence_frames": 3,
+  "render_timeout_s": 60,
+  "joint_tracking_stop_rad": 1.0,
+  "collision_geometry_verified": false,
+  "motion_limits": {},
+  "evaluation": {},
+  "ring_calibration": null
+}

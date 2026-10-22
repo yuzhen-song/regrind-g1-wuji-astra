@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REGRIND · 可视化版本导航</title>
+<style>
+  :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #101720; color: #e9eff5; }
+  body { max-width: 1100px; margin: 0 auto; padding: 40px 24px; }
+  h1 { font-size: 28px; margin: 0 0 12px; }
+  p { color: #b7c7d8; line-height: 1.7; }
+  .versions { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 24px; margin-top: 28px; }
+  article { background: #18232e; border: 1px solid #2b3b4b; border-radius: 12px; overflow: hidden; }
+  img { display: block; width: 100%; }
+  .caption { padding: 20px; }
+  h2 { font-size: 21px; margin: 0 0 8px; }
+  a { color: #84ccff; text-underline-offset: 3px; }
+</style>
+<h1>REGRIND · 可视化版本导航</h1>
+<p>保留原桌子和当前小桌子两组文件。每组都有 reference 演示视频、physics 物理视频和各自的播放页面。</p>
+<div class="versions">
+  <article>
+    <a href="original_table/index.html"><img src="original_table/wuji_reference_preview.png" alt="原桌子预览"></a>
+    <div class="caption">
+      <h2>原桌子 · 70 × 70 厘米</h2>
+      <p>厚度 40 厘米，桌面高度 95.2 厘米。文件夹：original_table</p>
+      <a href="original_table/index.html">打开原桌子的视频</a>
+    </div>
+  </article>
+  <article>
+    <a href="small_table/index.html"><img src="small_table/wuji_reference_preview.png" alt="当前小桌子预览"></a>
+    <div class="caption">
+      <h2>当前小桌子 · 35 × 35 厘米</h2>
+      <p>厚度 40 厘米，桌面高度 95.2 厘米。文件夹：small_table</p>
+      <a href="small_table/index.html">打开当前小桌子的视频</a>
+    </div>
+  </article>
+</div>
+<p><a href="small_table/table_footprint_comparison.png">查看桌面长宽对比图</a></p>
+</html>

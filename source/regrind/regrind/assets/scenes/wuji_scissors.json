@@ -1,0 +1,5 @@
+{
+  "table_size_m": [0.35, 0.35, 0.40],
+  "table_center_xy_m": [0.16, -0.16],
+  "table_top_height_m": 0.952
+}

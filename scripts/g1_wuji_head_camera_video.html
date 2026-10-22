@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>G1 + Wuji · 全身、头部相机与手部近景</title>
+<style>
+  :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #101720; color: #e9eff5; }
+  body { max-width: 1280px; padding: 28px 20px; margin: auto; }
+  h1 { font-size: 27px; }
+  p { color: #b7c7d8; line-height: 1.7; }
+  video { display: block; width: 100%; background: #070b10; border-radius: 10px; }
+  a { color: #84ccff; text-underline-offset: 3px; }
+  select { font: inherit; color: #e9eff5; background: #223649; padding: 8px; border-radius: 6px; }
+</style>
+<h1>G1 + Wuji 手 · 增加同步头部相机画面</h1>
+<p>主体为全身画面，右上角为 G1 头部 RGB 仿真相机，右下角为原手部近景。三路画面使用同一时刻的机器人与剪刀状态。机器人动作、站位、桌子和手部轨迹沿用当前 __ORBIT_DEG__° 旋转版本，桌面高度仍为 __TABLE_TOP_CM__ 厘米。</p>
+<video id="combined" controls playsinline preload="metadata" poster="preview.png"><source src="g1_wuji_whole_body_ik.mp4" type="video/mp4"></video>
+<p><label>播放速度 <select id="speed"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option></select></label> · <a href="g1_wuji_whole_body_ik.mp4" download>下载合成视频</a> · <a href="__SOURCE_VERSION_PAGE__">保留的原版本</a> · <a href="keyframes.jpg">合成关键帧</a></p>
+<h2>单独查看头部相机</h2>
+<video controls playsinline preload="metadata" poster="head_camera_preview.png"><source src="g1_head_rgb.mp4" type="video/mp4"></video>
+<p>相机位置和安装方向参考<a href="https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_description/g1_29dof.urdf">宇树官方模型的 d435_joint</a>，固定连接到头部所在躯干，随身体运动。视场角为可视化设置，未做真机内参标定。剪刀抬高时可能部分离开视野，这是当前固定视角的实际投影。</p>
+<p><a href="g1_head_rgb.mp4" download>下载头部 RGB 视频</a> · <a href="head_camera_keyframes.jpg">头部关键帧</a> · <a href="head_camera_config.json">相机参数</a> · <a href="report.json">录像结果</a></p>
+<p>当前仍为全身 IK 运动学回放，剪刀按参考轨迹显示；没有强化学习或接触动力学验证。</p>
+<script>document.querySelector('#speed').onchange = e => document.querySelectorAll('video').forEach(v => v.playbackRate = Number(e.target.value));</script>
+</html>

@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "reference": "outputs/visualization/small_tabel/g1_wuji_lowered_20cm_left_10cm_orbit_left_30deg_forward_10cm_turn_right_20deg_head_camera",
+  "baseline_physics": "outputs/visualization/small_table/astra_observer_round1_retry1/physics",
+  "output": "outputs/visualization/small_table/astra_closed_loop_round2_retry3",
+  "api_config": "configs/astra_api.local.json",
+  "budget_file": "configs/astra_round2_final_budget.json",
+  "max_segment_steps": 180,
+  "history_length": 6,
+  "evidence_frames": 3,
+  "render_timeout_s": 60,
+  "joint_tracking_stop_rad": 1.0,
+  "collision_geometry_verified": false,
+  "motion_limits": {
+    "stance_mode": "measured_hold"
+  },
+  "evaluation": {
+    "closed_angle_rad": 0.4,
+    "open_angle_rad": 0.8
+  },
+  "ring_calibration": null,
+  "notes": "Round2 continuation on GPU1. Full original scissors task, current measured body stance; numerical-limit fix and robot self-contact evidence. Aggregate allowance remains 16 calls / 12 USD / 20 physics seconds.",
+  "baseline_observer_dir": "outputs/visualization/small_table/astra_observer_round1_retry1",
+  "verify_collision_geometry_at_runtime": true,
+  "prior_trial_memory": {
+    "source": "outputs/visualization/small_table/astra_closed_loop_round2_retry1",
+    "actual_time_s": 1.0,
+    "actual_outcome": {
+      "success": false,
+      "phase": "acquire_grasp",
+      "completed_cycles": 0,
+      "cycle_state": "seek_open",
+      "reasons": [
+        "insufficient_whole_object_clearance",
+        "hand_contact_missing",
+        "finger_ring_insertion_unverified"
+      ],
+      "diagnostics": {
+        "min_object_z_m": 0.7515207389372968,
+        "clearance_m": -0.0004792610627032401,
+        "table_top_z_m": 0.752,
+        "contact_source_available": true,
+        "hand_contact_bodies": [],
+        "ring_finger_matches": {
+          "bottom": [],
+          "top": []
+        },
+        "scissors_angle_rad": 0.7616990208625793,
+        "hold_duration_s": 0.0
+      },
+      "geometry_errors": [],
+      "unsafe": false
+    },
+    "observed_finger1_joint1_tracking_error_rad": 0.36940271415995485,
+    "previous_controller_failure": "Original foot objectives jumped by 14 mm at measured replanning start; proposal rejected before execution.",
+    "controller_fix": "Measured-start numerical tolerance is now 1e-5 rad; raw measurements stay unchanged, commands within tolerance are projected to exact limits with receipt. Larger violations still reject. Secondary foot/COM objectives use current measured stance; no exact reference-foot restoration is demanded.",
+    "cpu_revalidation_of_same_GPT_proposal": {
+      "wrist_position_m": 8.061713206515989e-07,
+      "wrist_rotation_rad": 9.358452970710239e-07,
+      "foot_position_m": 1.6621828115799298e-07,
+      "foot_rotation_rad": 1.988307598420525e-07,
+      "com_xy_m": 1.8653958158153333e-05,
+      "iterations": 2,
+      "root_speed_m_s": 0.00374302412196025,
+      "root_angular_speed_rad_s": 0.0016668596343800074,
+      "max_joint_speed_rad_s": 0.08883787485159056
+    },
+    "limitation": "CPU kinematic revalidation is not physical execution success.",
+    "second_attempt_source": "outputs/visualization/small_table/astra_closed_loop_round2_retry2",
+    "second_attempt_failure": "Measured thumb base was 4.31e-6 rad below lower limit; strict t=0 validation rejected the next proposal without executing it.",
+    "task_unchanged": "Full task: fingers in rings, lift, two actual snips, then stable hold. Continue bounded corrections when grasp has not yet succeeded."
+  }
+}

@@ -21,7 +21,16 @@ parser.add_argument(
     help="Agent configuration entry point (required by hydra_task_config).",
 )
 parser.add_argument("--video", action="store_true", default=False, help="Record videos during training.")
+parser.add_argument(
+    "--object_motion_csv", type=str, default=None,
+    help="Optional CSV of actual simulated object positions; does not change physics or task settings.",
+)
+parser.add_argument(
+    "--state_npz", type=str, default=None,
+    help="Record env 0 actual physics poses for offline video rendering without RTX cameras.",
+)
 parser.add_argument("--video_length", type=int, default=270, help="Length of the recorded video (in steps).")
+parser.add_argument("--max_steps", type=int, default=None, help="Stop after this many steps, including without video.")
 parser.add_argument(
     "--step_dynamics",
     action="store_true",
@@ -93,6 +102,8 @@ import gymnasium as gym
 import os
 import torch
 import imageio.v2 as imageio
+import csv
+import numpy as np
 import isaaclab_tasks  # noqa: F401
 from isaaclab_tasks.utils.hydra import hydra_task_config
 
@@ -246,8 +257,31 @@ def main(env_cfg: ManagerBasedRLEnvCfg | DirectRLEnvCfg, agent_cfg):
 
     # reset environment
     env.reset()
+    state_frames = []
+    state_path = None
+    if args_cli.state_npz:
+        if not args_cli.step_dynamics:
+            raise ValueError("--state_npz requires --step_dynamics so saved poses represent actual physics")
+        state_path = os.path.realpath(args_cli.state_npz)
+        workspace_path = os.path.realpath(os.environ["REGRIND_ROOT"])
+        if os.path.commonpath([state_path, workspace_path]) != workspace_path:
+            raise ValueError("State NPZ must stay inside REGRIND_ROOT")
+        os.makedirs(os.path.dirname(state_path), exist_ok=True)
+    object_motion_file = None
+    object_motion_writer = None
+    object_motion_step = 0
+    if args_cli.object_motion_csv:
+        csv_path = os.path.realpath(args_cli.object_motion_csv)
+        workspace_path = os.path.realpath(os.environ["REGRIND_ROOT"])
+        if os.path.commonpath([csv_path, workspace_path]) != workspace_path:
+            raise ValueError("Object motion CSV must stay inside REGRIND_ROOT")
+        os.makedirs(os.path.dirname(csv_path), exist_ok=True)
+        object_motion_file = open(csv_path, "w", newline="")
+        object_motion_writer = csv.writer(object_motion_file)
+        object_motion_writer.writerow(["step", "demo_frame", "env_id", "x_m", "y_m", "z_m", "physics_replay"])
     t = 0
     total_timestep = 0
+    simulation_steps = 0
 
     def _sync_motion_command_timestep(timestep: int) -> None:
         """Align MotionCommand.time_steps with replay index so env.step does not advance a separate clock.
@@ -371,6 +405,25 @@ def main(env_cfg: ManagerBasedRLEnvCfg | DirectRLEnvCfg, agent_cfg):
 
             _visualize_replay_mano(t)
 
+            if state_path is not None:
+                origin = _env.scene.env_origins[0]
+                state_frames.append({
+                    "robot_pos": (hand_asset.data.root_pos_w[0] - origin).detach().cpu().numpy().copy(),
+                    "robot_quat": hand_asset.data.root_quat_w[0].detach().cpu().numpy().copy(),
+                    "robot_joints": hand_asset.data.joint_pos[0, hand_joint_ids].detach().cpu().numpy().copy(),
+                    "robot_body_pos": (hand_asset.data.body_pos_w[0] - origin).detach().cpu().numpy().copy(),
+                    "object_pos": (object_asset.data.root_pos_w[0] - origin).detach().cpu().numpy().copy(),
+                    "object_quat": object_asset.data.root_quat_w[0].detach().cpu().numpy().copy(),
+                    "object_joint": object_asset.data.joint_pos[0].detach().cpu().numpy().copy(),
+                })
+
+            if object_motion_writer is not None:
+                object_positions = (object_asset.data.root_pos_w - _env.scene.env_origins).detach().cpu().tolist()
+                for env_id, position in enumerate(object_positions):
+                    object_motion_writer.writerow([object_motion_step, t, env_id, *position, int(args_cli.step_dynamics)])
+                object_motion_step += 1
+                object_motion_file.flush()
+
             frame = env.render()
             if args_cli.video:
                 # lazily create writer using first frame to ensure correct size
@@ -385,6 +438,7 @@ def main(env_cfg: ManagerBasedRLEnvCfg | DirectRLEnvCfg, agent_cfg):
                 video_writer.append_data(frame_to_write)
 
             t += 1
+            simulation_steps += 1
             if t >= traj_len:
                 # loop the demo
                 env.reset()
@@ -398,8 +452,28 @@ def main(env_cfg: ManagerBasedRLEnvCfg | DirectRLEnvCfg, agent_cfg):
                 # Exit the play loop after recording one video
                 if total_timestep == args_cli.video_length:
                     break
+            if args_cli.max_steps is not None and simulation_steps >= args_cli.max_steps:
+                break
 
     # close the simulator
+    if state_path is not None and state_frames:
+        import isaaclab.sim as sim_utils
+        from pxr import Gf, UsdGeom
+
+        object_prim = sim_utils.get_current_stage().GetPrimAtPath("/World/envs/env_0/Object")
+        object_scale = Gf.Transform(UsdGeom.Xformable(object_prim).GetLocalTransformation()).GetScale()
+        np.savez_compressed(
+            state_path,
+            **{key: np.stack([frame[key] for frame in state_frames]) for key in state_frames[0]},
+            dt=np.asarray(_env.step_dt), kind=np.asarray("isaac_physics"),
+            robot_joint_names=np.asarray([hand_asset.joint_names[i] for i in hand_joint_ids]),
+            robot_body_names=np.asarray(hand_asset.body_names), object_scale=np.asarray(object_scale),
+            table_size_m=np.asarray(env_cfg.scene.table.spawn.size),
+            table_pos_m=(_env.scene["table"].data.root_pos_w[0] - _env.scene.env_origins[0]).detach().cpu().numpy(),
+        )
+        print(f"[INFO] Saved {len(state_frames)} actual Isaac physics frames to {state_path}")
+    if object_motion_file is not None:
+        object_motion_file.close()
     if video_writer is not None:
         video_writer.close()
         print(f"Saved video to {video_path}")

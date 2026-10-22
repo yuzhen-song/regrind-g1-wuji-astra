@@ -1,4 +1,5 @@
 import os
+import json
 from isaaclab.utils import configclass
 from isaaclab.managers import EventTermCfg as EventTerm
 from isaaclab.managers import SceneEntityCfg
@@ -7,6 +8,9 @@ from regrind.tasks.manager_based.dexterous.mdp import randomize_rigid_body_mater
 from .wuji_base_env_cfg import WujiHandBaseEnvCfg
 from regrind.objects.scissors import REAL_SCISSORS_OBJECT_CFG as SCISSORS_OBJECT_CFG
 from regrind.envs.events import randomize_rigid_body_com, randomize_simple_articulation_scale
+from regrind.assets import REGRIND_ASSETS_DIR
+
+WUJI_SCISSORS_SCENE = json.loads((REGRIND_ASSETS_DIR / "scenes/wuji_scissors.json").read_text())
 
 
 @configclass
@@ -17,7 +21,12 @@ class WujiHandScissorsEnvCfg(WujiHandBaseEnvCfg):
 
         self.scene.object = SCISSORS_OBJECT_CFG.replace(prim_path="{ENV_REGEX_NS}/Object")
 
-        self.scene.table.init_state.pos = (0.0, 0.0, 0.952 - self.scene.table.spawn.size[2] / 2)
+        # Smaller footprint centered under the existing object, retaining surface height and original thickness.
+        self.scene.table.spawn = self.scene.table.spawn.replace(size=tuple(WUJI_SCISSORS_SCENE["table_size_m"]))
+        self.scene.table.init_state.pos = (
+            *WUJI_SCISSORS_SCENE["table_center_xy_m"],
+            WUJI_SCISSORS_SCENE["table_top_height_m"] - self.scene.table.spawn.size[2] / 2
+        )
 
         self.commands.motion.object_pos_lower_bound = (-0.25, -0.25, 0.95)
         self.commands.motion.object_pos_upper_bound = (0.25, 0.25, 1.5)

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>G1 + Wuji · 原地向右转 __TURN_RIGHT_DEG__°</title>
+<style>
+  :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #101720; color: #e9eff5; }
+  body { max-width: 1280px; padding: 28px 20px; margin: auto; }
+  h1 { font-size: 27px; }
+  p { color: #b7c7d8; line-height: 1.7; }
+  video { display: block; width: 100%; background: #070b10; border-radius: 10px; }
+  a { color: #84ccff; text-underline-offset: 3px; }
+  select { font: inherit; color: #e9eff5; background: #223649; padding: 8px; border-radius: 6px; }
+</style>
+<h1>G1 + Wuji 手 · 原地向右转 __TURN_RIGHT_DEG__°</h1>
+<p>沿用上一版前移 __FORWARD_CM__ 厘米的站位，以双脚目标位置的中心为轴，让 G1 的站位朝向向自身右侧转 __TURN_RIGHT_DEG__°。双脚间距和站位中心保持不变，重新求解全身 IK。桌子仍高 __TABLE_TOP_CM__ 厘米；桌子、剪刀、手腕和手指目标轨迹以及相机参数均沿用上一版。</p>
+<video controls playsinline preload="metadata" poster="preview.png"><source src="g1_wuji_whole_body_ik.mp4" type="video/mp4"></video>
+<p><label>播放速度 <select id="speed"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option></select></label> · <a href="g1_wuji_whole_body_ik.mp4" download>下载合成视频</a> · <a href="__BEFORE_TURN_PAGE__">上一版：右转之前</a> · <a href="keyframes.jpg">关键帧</a></p>
+<h2>头部相机与剪刀视野</h2>
+<video controls playsinline preload="metadata" poster="head_camera_preview.png"><source src="g1_head_rgb.mp4" type="video/mp4"></video>
+<p>__VISIBILITY_SUMMARY__</p>
+<p><a href="g1_head_rgb.mp4" download>下载头部 RGB 视频</a> · <a href="head_visibility_check.jpg">视野检查画面</a> · <a href="head_visibility.json">逐帧视野结果</a> · <a href="head_camera_config.json">相机参数</a> · <a href="report.json">录像结果</a></p>
+<p>头部相机随头部所在躯干运动。当前为全身 IK 运动学回放，剪刀按参考轨迹显示；没有强化学习、接触动力学或视觉反馈控制。</p>
+<script>document.querySelector('#speed').onchange = e => document.querySelectorAll('video').forEach(v => v.playbackRate = Number(e.target.value));</script>
+</html>

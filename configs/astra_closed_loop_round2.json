@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "reference": "outputs/visualization/small_tabel/g1_wuji_lowered_20cm_left_10cm_orbit_left_30deg_forward_10cm_turn_right_20deg_head_camera",
+  "baseline_physics": "outputs/visualization/small_table/astra_observer_round1_retry1/physics",
+  "output": "outputs/visualization/small_table/astra_closed_loop_round2",
+  "api_config": "configs/astra_api.local.json",
+  "budget_file": "configs/astra_round2_budget.json",
+  "max_segment_steps": 120,
+  "history_length": 6,
+  "evidence_frames": 3,
+  "render_timeout_s": 60,
+  "joint_tracking_stop_rad": 1.0,
+  "collision_geometry_verified": false,
+  "motion_limits": {},
+  "evaluation": {
+    "closed_angle_rad": 0.4,
+    "open_angle_rad": 0.8
+  },
+  "ring_calibration": null,
+  "notes": "Second user-authorized trial: GPT edits motion in bounded segments. CPU Isaac physics, GPU0 offline actual-state cameras, cooked collision query verification. Preserve original reference and first trial.",
+  "baseline_observer_dir": "outputs/visualization/small_table/astra_observer_round1_retry1",
+  "verify_collision_geometry_at_runtime": true
+}

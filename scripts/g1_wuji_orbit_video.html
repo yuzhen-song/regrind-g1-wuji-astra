@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>G1 + Wuji · 绕剪刀向左旋转 __ORBIT_DEG__°</title>
+<style>
+  :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #101720; color: #e9eff5; }
+  body { max-width: 1280px; padding: 28px 20px; margin: auto; }
+  h1 { font-size: 27px; }
+  p { color: #b7c7d8; line-height: 1.7; }
+  video { display: block; width: 100%; background: #070b10; border-radius: 10px; }
+  a { color: #84ccff; text-underline-offset: 3px; }
+  select { font: inherit; color: #e9eff5; background: #223649; padding: 8px; border-radius: 6px; }
+</style>
+<h1>G1 + Wuji 手 · 绕剪刀向左旋转 __ORBIT_DEG__°</h1>
+<p>在上一版站位基础上，以剪刀初始位置为固定中心，让 G1 绕到它当前左侧 __ORBIT_DEG__°，双脚位置和身体朝向一同旋转。桌子、手腕与剪刀目标轨迹沿用上一版：累计下移 __LOWER_CM__ 厘米，桌面高度 __TABLE_TOP_CM__ 厘米；原手指动作、手腕和剪刀朝向及播放时间保持不变。</p>
+<video controls playsinline preload="metadata" poster="preview.png"><source src="g1_wuji_whole_body_ik.mp4" type="video/mp4"></video>
+<p>全身 IK 在新的站位重新求解，双脚固定在旋转后的地面位置。这是运动学回放，剪刀跟随参考轨迹显示；未进行接触动力学、自由站立验证或强化学习。右下角为手与剪刀的近景。</p>
+<p><label>播放速度 <select id="speed"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option></select></label> · <a href="g1_wuji_whole_body_ik.mp4" download>下载 MP4</a> · <a href="__BEFORE_ORBIT_PAGE__">上一版：旋转前</a> · <a href="__ORIGINAL_PAGE__">最初 G1 版</a> · <a href="report.json">轨迹跟踪结果</a> · <a href="keyframes.jpg">关键帧</a></p>
+<script>document.querySelector('#speed').onchange = e => document.querySelector('video').playbackRate = Number(e.target.value);</script>
+</html>

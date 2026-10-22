@@ -1,0 +1,9 @@
+# Match Isaac Sim 5.1.0's pinned kernel dependencies.
+click==8.1.7
+idna==3.10
+# Isaac Lab RL requires packaging<24; newer wheel requires packaging>=24.
+wheel<0.46
+setuptools<81
+# Transformers 5 pulls Hugging Face Hub 1.x, which requires newer click.
+transformers<5
+huggingface-hub<1
