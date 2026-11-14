@@ -1,0 +1,27 @@
+{
+  "python": "3.11.17",
+  "platform": "Linux",
+  "machine": "x86_64",
+  "libc": [
+    "glibc",
+    "2.39"
+  ],
+  "vendor": {
+    "vendor/IsaacLab": {
+      "commit": "3c6e67bb5c7ada942a6d1884ab69338f57596f77",
+      "remote": "https://github.com/isaac-sim/IsaacLab.git",
+      "status": "",
+      "ignored_generated_entries": 191,
+      "other_ignored_entries": []
+    },
+    "vendor/unitree_mujoco": {
+      "commit": "1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d",
+      "remote": "https://github.com/unitreerobotics/unitree_mujoco.git",
+      "status": "",
+      "ignored_generated_entries": 0,
+      "other_ignored_entries": []
+    }
+  },
+  "uv_used_to_create_venv": "0.12.24",
+  "inspection_date": "2026-11-13"
+}

@@ -151,6 +151,13 @@ New physical captures also retain drive position targets and available actuator 
 
 ## Environment and setup
 
+For a fresh machine, follow [REPRODUCING.md](REPRODUCING.md). It includes
+workspace-local Python bootstrap, exact vendor commits, the observed 236-package
+environment snapshot, installation constraints, archive path requirements,
+offline checks and the explicitly authorized live-run command. Both vendor
+source checkouts were clean when inspected. A clean-machine rebuild has not
+been run; this is a documented reconstruction procedure, not a tested container.
+
 The existing workspace uses Python 3.11, Isaac Sim 5.1.0, Isaac Lab 2.3.0, and MuJoCo 3.3.7. See [LOCAL_SETUP.md](LOCAL_SETUP.md), [dependency constraints](configs/pip-runtime-constraints.txt), and [visualization requirements](configs/visualization-requirements.txt) for the local setup. Earlier development notes may describe milestones that are superseded by the experiment status above.
 
 **A fresh Git clone is a source checkout, not a complete simulation environment.** The following are intentionally not included in Git:

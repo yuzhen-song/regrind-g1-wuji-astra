@@ -11,8 +11,8 @@
     "Python caches and generated package metadata"
   ],
   "manifest_self_excluded": true,
-  "file_count": 1761,
-  "total_bytes": 684746376,
+  "file_count": 1764,
+  "total_bytes": 684763536,
   "files": [
     {
       "path": ".flake8",
@@ -81,8 +81,8 @@
     },
     {
       "path": "LOCAL_SETUP.md",
-      "bytes": 4944,
-      "sha256": "c4ac3da0a77d2f40a0b7d7134229d8cad1130bd0f61d0b815c6c1ebffdf25de5"
+      "bytes": 5183,
+      "sha256": "8efed126da4611fbf42f57416617132a8818a32a3c56782af2bd4a6c5e09f8c5"
     },
     {
       "path": "PROJECT_SUMMARY_ZH.md",
@@ -91,13 +91,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 21430,
-      "sha256": "19dc642a87ea3883155fbcbc2c1bf2e667dc9bfd6f3d58c40a3bbfa7fc4e773c"
+      "bytes": 21893,
+      "sha256": "18fbf22d284c6fc9ca6986a0fc2acc76491b20eb6241341c79875d67ea52258b"
     },
     {
       "path": "README_UPSTREAM.md",
       "bytes": 4202,
       "sha256": "452ef0df8456825d8ef14babcb89a1aa2e22ab5d7f112e44cd5de8c06f0120f9"
+    },
+    {
+      "path": "REPRODUCING.md",
+      "bytes": 11064,
+      "sha256": "28d9766c6e344c2a72ae43152b722798c9b19650efbe153d94f82bcc37030e3c"
     },
     {
       "path": "RUN_STATUS.md",
@@ -178,6 +183,16 @@
       "path": "configs/astra_round3_budget.json",
       "bytes": 988,
       "sha256": "443dfe09cc772fb36343fa1e7e4a305c160ef5935329f88dc5d3a9625b47bab2"
+    },
+    {
+      "path": "configs/environment-freeze.txt",
+      "bytes": 4679,
+      "sha256": "89d46360db43edb1a6af94800b27b41ef92027c0fd296f2a833b12b72e6d60a8"
+    },
+    {
+      "path": "configs/environment-provenance.json",
+      "bytes": 715,
+      "sha256": "3c3f7de522e97b276c36f461922b83694cdd4ade32c2e324c8711f48e09c9616"
     },
     {
       "path": "configs/g1_head_camera.json",

@@ -1,5 +1,9 @@
 # REGRIND local WujiHand workspace
 
+For a fresh clone, start with [REPRODUCING.md](REPRODUCING.md). The install/retry
+command below assumes that local Python and pinned vendor checkouts already
+exist. Exact observed package versions are in `configs/environment-freeze.txt`.
+
 All project downloads, Python environments, install caches, logs and temporary
 files belong under `/home/yujia/yuzhen/REGRIND`. Do not reuse or modify another
 user's installation or stop their GPU jobs.
