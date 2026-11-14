@@ -1,0 +1,121 @@
+Loading user config located at: '/home/yujia/yuzhen/REGRIND/.runtime/config/kit-settings/user.config.json'
+[Info] [carb] Logging to file: /home/yujia/yuzhen/REGRIND/.venv/lib/python3.11/site-packages/isaacsim/kit/logs/Kit/Isaac-Sim/5.1/kit_20261017_191944.log
+2026-10-18T02:19:44Z [0ms] [Warning] [carb.crashreporter-breakpad.plugin] [previous crash] preventing upload of minidump due to user opt-out: '/home/yujia/yuzhen/REGRIND/.venv/lib/python3.11/site-packages/isaacsim/kit/data/Kit/Isaac-Sim/5.1/3f9b65a3-23d7-4d59-76f74895-4d366b9c.dmp'
+2026-10-18T02:19:44Z [66ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+2026-10-18T02:19:44Z [302ms] [Warning] [omni.platforminfo.plugin] failed to open the default display.  Can't verify X Server version.
+2026-10-18T02:19:45Z [469ms] [Warning] [carb] Acquiring non optional plugin interface which is not listed as dependency: [omni::physx::IPhysxBenchmarks v1.0] (plugin: <default plugin>), by client: omni.physics.physx.plugin. Add it to CARB_PLUGIN_IMPL_DEPS() macro of a client.
+2026-10-18T02:19:45Z [604ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+2026-10-18T02:19:48Z [3,936ms] [Warning] [carb.cudainterop.plugin] CUDA_VISIBLE_DEVICES environment variable is set.
+2026-10-18T02:19:48Z [3,936ms] [Warning] [carb.cudainterop.plugin] Note CUDA device enumeration and Omniverse device enumeration are different.
+2026-10-18T02:19:48Z [3,936ms] [Warning] [carb.cudainterop.plugin] Setting CUDA_VISIBLE_DEVICES can lead to undesired behavior or crashes.
+2026-10-18T02:19:49Z [4,441ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition
+2026-10-18T02:19:49Z [4,441ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 595.91.07     | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA RTX PRO 6000 Blackwell .. | Yes: 0 |     | 97887   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2bb4      | abedf50e.. |
+|     |                                  |        |     |            | 1         |            |
+|---------------------------------------------------------------------------------------------|
+| 1   | NVIDIA RTX PRO 6000 Blackwell .. |        |     | 97887   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2bb4      | 289b44d7.. |
+|     |                                  |        |     |            | 3         |            |
+|=============================================================================================|
+| OS: 24.04.5 LTS (Noble Numbat) ubuntu, Version: 24.04.5, Kernel: 7.0.0-38-generic
+| Processor: AMD Ryzen 9 9950X3D 16-Core Processor
+| Cores: 16 | Logical Cores: 32
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 94156 | Free Memory: 40550
+| Total Page/Swap (MB): 8191 | Free Page/Swap: 5644
+|---------------------------------------------------------------------------------------------|
+2026-10-18T02:19:49Z [4,683ms] [Warning] [gpu.foundation.plugin] PCIe link width current (8) and maximum (16) for device 0 don't match.
+2026-10-18T02:19:49Z [4,684ms] [Warning] [gpu.foundation.plugin] IOMMU is enabled.
+2026-10-18T02:19:49Z [4,684ms] [Warning] [gpu.foundation.plugin] Detected IOMMU is enabled. Running CUDA peer-to-peer bandwidth and latency validation.
+Unidirectional P2P=Enabled Bandwidth (P2P Writes) Matrix (GB/s)
+   D\D     0 
+     0 1507.16 
+P2P=Enabled Latency (P2P Writes) Matrix (us)
+   GPU     0 
+     0   0.93 
+
+   CPU     0 
+     0   2.02 
+2026-10-18T02:19:49Z [5,291ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-10-18T02:19:49Z [5,291ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-10-18T02:19:49Z [5,352ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition
+2026-10-18T02:19:49Z [5,352ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 595.91.07     | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA RTX PRO 6000 Blackwell .. | Yes: 0 |     | 97887   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2bb4      | abedf50e.. |
+|     |                                  |        |     |            | 1         |            |
+|---------------------------------------------------------------------------------------------|
+| 1   | NVIDIA RTX PRO 6000 Blackwell .. |        |     | 97887   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2bb4      | 289b44d7.. |
+|     |                                  |        |     |            | 3         |            |
+|=============================================================================================|
+| OS: 24.04.5 LTS (Noble Numbat) ubuntu, Version: 24.04.5, Kernel: 7.0.0-38-generic
+| Processor: AMD Ryzen 9 9950X3D 16-Core Processor
+| Cores: 16 | Logical Cores: 32
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 94156 | Free Memory: 42073
+| Total Page/Swap (MB): 8191 | Free Page/Swap: 5644
+|---------------------------------------------------------------------------------------------|
+2026-10-18T02:19:50Z [5,960ms] [Warning] [gpu.foundation.plugin] PCIe link width current (8) and maximum (16) for device 0 don't match.
+Unidirectional P2P=Enabled Bandwidth (P2P Writes) Matrix (GB/s)
+   D\D     0 
+     0 1395.52 
+P2P=Enabled Latency (P2P Writes) Matrix (us)
+   GPU     0 
+     0   0.91 
+
+   CPU     0 
+     0   2.25 
+2026-10-18T02:19:50Z [5,976ms] [Warning] [gpu.foundation.plugin] IOMMU is enabled.
+2026-10-18T02:19:50Z [5,976ms] [Warning] [gpu.foundation.plugin] Detected IOMMU is enabled. Running CUDA peer-to-peer bandwidth and latency validation.
+Unidirectional P2P=Enabled Bandwidth (P2P Writes) Matrix (GB/s)
+   D\D     0 
+     0 1379.08 
+P2P=Enabled Latency (P2P Writes) Matrix (us)
+   GPU     0 
+     0   0.90 
+
+   CPU     0 
+     0   2.25 
+2026-10-18T02:19:50Z [6,092ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-10-18T02:19:50Z [6,092ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-10-18T02:19:50Z [6,107ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-10-18T02:19:50Z [6,107ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-10-18T02:19:50Z [6,111ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+[INFO][AppLauncher]: Using device: cpu
+[INFO][AppLauncher]: Loading experience file: /home/yujia/yuzhen/REGRIND/vendor/IsaacLab/apps/isaaclab.python.headless.kit
+SUPPORT BODIES [] [Sdf.Path('/World/G1Wuji/pelvis/pelvis')]
+COLLISION COUNTS {'robot': 69, 'scissors': 2, 'table': 1}
+Traceback (most recent call last):
+  File "/home/yujia/yuzhen/REGRIND/scripts/capture_g1_wuji_physics.py", line 272, in <module>
+    main()
+  File "/home/yujia/yuzhen/REGRIND/scripts/capture_g1_wuji_physics.py", line 168, in main
+    contact_recorder = ContactRecorder(stage)
+                       ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yujia/yuzhen/REGRIND/scripts/astra_loop.py", line 114, in __init__
+    api.CreatePhysxContactReportThresholdAttr().Set(0.)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'PhysxContactReportAPI' object has no attribute 'CreatePhysxContactReportThresholdAttr'
+2026-10-18T02:19:50Z [6,111ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-10-18T02:19:50Z [6,117ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-10-18T02:19:50Z [6,117ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-10-18T02:19:50Z [6,118ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-10-18T02:19:50Z [6,118ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-10-18T02:19:50Z [6,118ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-10-18T02:19:50Z [6,118ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)

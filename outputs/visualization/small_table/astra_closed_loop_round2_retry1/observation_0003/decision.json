@@ -1,0 +1,19 @@
+{
+  "decision_id": "941a7496-d003",
+  "episode_id": "941a74963de74be09b80a395b07bc9c8",
+  "observation_id": "941a74963de74be09b80a395b07bc9c8:120",
+  "step_id": 120,
+  "trajectory_version": 1,
+  "action": "request_evidence",
+  "reason": "上次提案因首采样外部支撑根部速度0.83616米/秒被拒，执行零步；当前仍无手部接触或穿环证据。第一指基部跟踪误差约0.369弧度，不宜继续加大屈指。需先区分根部衔接跳变与候选运动过快，避免盲目重试。",
+  "expected_effect": "保持物理暂停，查明首采样拒绝来源及可行的缓慢衔接方式，再以小幅腕部调整接近双环；本次不推进参考、不提起，也不宣称抓持成功。",
+  "execute_steps": null,
+  "duration_s": null,
+  "transition_s": null,
+  "delta_position_world_m": null,
+  "delta_rotation_world_rotvec_rad": null,
+  "finger_delta_rad": null,
+  "keyframes": null,
+  "reference_end_s": null,
+  "evidence_request": "请提供上次被拒候选首采样的实测与目标外部支撑根部位姿、允许的根部速度上限及目标生成方式；确认insert暂停参考时是否也会产生该根部跳变，以及现有动作字段能否平滑消除它。另请提供当前各指末端碰撞几何相对双环孔道的最近点、间隙及桌面间隙，用于小幅对准。仅请求只读查询，不执行物理步。"
+}

@@ -1,0 +1,1873 @@
+env:
+  viewer:
+    eye:
+    - 1.0
+    - 1.0
+    - 1.5
+    lookat:
+    - 0.0
+    - 0.0
+    - 1.0
+    cam_prim_path: /OmniverseKit_Persp
+    resolution:
+    - 1280
+    - 720
+    origin_type: world
+    env_index: 0
+    asset_name: null
+    body_name: null
+  sim:
+    physics_prim_path: /physicsScene
+    device: cuda:0
+    dt: 0.008333333333333333
+    render_interval: 4
+    gravity:
+    - 0.0
+    - 0.0
+    - -9.81
+    enable_scene_query_support: false
+    use_fabric: true
+    physx:
+      solver_type: 1
+      min_position_iteration_count: 1
+      max_position_iteration_count: 192
+      min_velocity_iteration_count: 0
+      max_velocity_iteration_count: 1
+      enable_ccd: false
+      enable_stabilization: false
+      enable_enhanced_determinism: false
+      bounce_threshold_velocity: 0.2
+      friction_offset_threshold: 0.01
+      friction_correlation_distance: 0.00625
+      gpu_max_rigid_contact_count: 8388608
+      gpu_max_rigid_patch_count: 8388608
+      gpu_found_lost_pairs_capacity: 2097152
+      gpu_found_lost_aggregate_pairs_capacity: 33554432
+      gpu_total_aggregate_pairs_capacity: 2097152
+      gpu_collision_stack_size: 268435456
+      gpu_heap_capacity: 67108864
+      gpu_temp_buffer_capacity: 16777216
+      gpu_max_num_partitions: 1
+      gpu_max_soft_body_contacts: 1048576
+      gpu_max_particle_contacts: 1048576
+      solve_articulation_contact_last: false
+    physics_material:
+      func: isaaclab.sim.spawners.materials.physics_materials:spawn_rigid_body_material
+      static_friction: 1.0
+      dynamic_friction: 1.0
+      restitution: 0.0
+      friction_combine_mode: average
+      restitution_combine_mode: average
+      compliant_contact_stiffness: 0.0
+      compliant_contact_damping: 0.0
+    render:
+      enable_translucency: null
+      enable_reflections: null
+      enable_global_illumination: null
+      antialiasing_mode: null
+      enable_dlssg: null
+      enable_dl_denoiser: null
+      dlss_mode: null
+      enable_direct_lighting: null
+      samples_per_pixel: null
+      enable_shadows: null
+      enable_ambient_occlusion: null
+      dome_light_upper_lower_strategy: null
+      carb_settings: null
+      rendering_mode: null
+    create_stage_in_memory: false
+  ui_window_class_type: isaaclab.envs.ui.manager_based_rl_env_window:ManagerBasedRLEnvWindow
+  seed: null
+  decimation: 4
+  scene:
+    num_envs: 16
+    env_spacing: 0.75
+    lazy_sensor_update: true
+    replicate_physics: false
+    filter_collisions: true
+    clone_in_fabric: false
+    table:
+      class_type: isaaclab.assets.rigid_object.rigid_object:RigidObject
+      prim_path: /World/envs/env_.*/Table
+      spawn:
+        func: isaaclab.sim.spawners.shapes.shapes:spawn_cuboid
+        visible: true
+        semantic_tags: null
+        copy_from_source: true
+        mass_props:
+          mass: 1.0
+          density: null
+        rigid_props:
+          rigid_body_enabled: null
+          kinematic_enabled: true
+          disable_gravity: true
+          linear_damping: null
+          angular_damping: null
+          max_linear_velocity: null
+          max_angular_velocity: null
+          max_depenetration_velocity: 1.0
+          max_contact_impulse: null
+          enable_gyroscopic_forces: null
+          retain_accelerations: null
+          solver_position_iteration_count: 8
+          solver_velocity_iteration_count: 1
+          sleep_threshold: null
+          stabilization_threshold: null
+        collision_props:
+          collision_enabled: null
+          contact_offset: 0.005
+          rest_offset: 0.0
+          torsional_patch_radius: 0.02
+          min_torsional_patch_radius: 0.005
+        activate_contact_sensors: false
+        visual_material_path: material
+        visual_material:
+          func: isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface
+          diffuse_color:
+          - 0.5
+          - 0.5
+          - 0.5
+          emissive_color:
+          - 0.0
+          - 0.0
+          - 0.0
+          roughness: 0.5
+          metallic: 0.2
+          opacity: 1.0
+        physics_material_path: material
+        physics_material: null
+        size:
+        - 0.35
+        - 0.35
+        - 0.4
+      init_state:
+        pos:
+        - 0.16
+        - -0.16
+        - 0.752
+        rot:
+        - 1.0
+        - 0.0
+        - 0.0
+        - 0.0
+        lin_vel:
+        - 0.0
+        - 0.0
+        - 0.0
+        ang_vel:
+        - 0.0
+        - 0.0
+        - 0.0
+      collision_group: 0
+      debug_vis: false
+    object:
+      class_type: isaaclab.assets.articulation.articulation:Articulation
+      prim_path: '{ENV_REGEX_NS}/Object'
+      spawn:
+        func: isaaclab.sim.spawners.from_files.from_files:spawn_from_usd
+        visible: true
+        semantic_tags: null
+        copy_from_source: true
+        mass_props: null
+        deformable_props: null
+        rigid_props:
+          rigid_body_enabled: null
+          kinematic_enabled: false
+          disable_gravity: false
+          linear_damping: null
+          angular_damping: null
+          max_linear_velocity: null
+          max_angular_velocity: null
+          max_depenetration_velocity: 1000.0
+          max_contact_impulse: null
+          enable_gyroscopic_forces: true
+          retain_accelerations: null
+          solver_position_iteration_count: 8
+          solver_velocity_iteration_count: 0
+          sleep_threshold: 0.005
+          stabilization_threshold: 0.0025
+        collision_props: null
+        activate_contact_sensors: false
+        scale: null
+        articulation_props: null
+        fixed_tendons_props: null
+        spatial_tendons_props: null
+        joint_drive_props: null
+        visual_material_path: material
+        visual_material: null
+        usd_path: /home/yujia/yuzhen/REGRIND/source/regrind/regrind/assets/scissors/scissors_flattened.usd
+        variants: null
+      init_state:
+        pos:
+        - 0.0
+        - 0.0
+        - 1.0
+        rot:
+        - 1.0
+        - 0.0
+        - 0.0
+        - 0.0
+        lin_vel:
+        - 0.0
+        - 0.0
+        - 0.0
+        ang_vel:
+        - 0.0
+        - 0.0
+        - 0.0
+        joint_pos:
+          scissors_joint: 0.0
+        joint_vel:
+          .*: 0.0
+      collision_group: 0
+      debug_vis: false
+      articulation_root_prim_path: null
+      soft_joint_pos_limit_factor: 1.0
+      actuators:
+        scissors_joint:
+          class_type: isaaclab.actuators.actuator_pd:ImplicitActuator
+          joint_names_expr:
+          - scissors_joint
+          effort_limit: null
+          velocity_limit: null
+          effort_limit_sim: null
+          velocity_limit_sim: null
+          stiffness: 0.0
+          damping: 0.0
+          armature: null
+          friction: 0.2
+          dynamic_friction: null
+          viscous_friction: null
+      actuator_value_resolution_debug_print: false
+    robot:
+      class_type: isaaclab.assets.articulation.articulation:Articulation
+      prim_path: '{ENV_REGEX_NS}/Robot'
+      spawn:
+        func: isaaclab.sim.spawners.from_files.from_files:spawn_from_usd
+        visible: true
+        semantic_tags: null
+        copy_from_source: true
+        mass_props: null
+        deformable_props: null
+        rigid_props:
+          rigid_body_enabled: null
+          kinematic_enabled: null
+          disable_gravity: true
+          linear_damping: null
+          angular_damping: null
+          max_linear_velocity: null
+          max_angular_velocity: null
+          max_depenetration_velocity: 5.0
+          max_contact_impulse: null
+          enable_gyroscopic_forces: null
+          retain_accelerations: null
+          solver_position_iteration_count: null
+          solver_velocity_iteration_count: null
+          sleep_threshold: null
+          stabilization_threshold: null
+        collision_props: null
+        activate_contact_sensors: true
+        scale: null
+        articulation_props:
+          articulation_enabled: null
+          enabled_self_collisions: true
+          solver_position_iteration_count: 32
+          solver_velocity_iteration_count: 1
+          sleep_threshold: 0.005
+          stabilization_threshold: 0.0005
+          fix_root_link: false
+        fixed_tendons_props: null
+        spatial_tendons_props: null
+        joint_drive_props:
+          drive_type: force
+          max_effort: 1000000.0
+          max_velocity: 1000.0
+          stiffness: null
+          damping: null
+        visual_material_path: material
+        visual_material: null
+        usd_path: /home/yujia/yuzhen/REGRIND/source/regrind/regrind/assets/free_wuji_right_hand_full_simplified_v1/free_wuji_right_hand_full_simplified_v1_flattened.usd
+        variants: null
+      init_state:
+        pos:
+        - 0.0
+        - 0.0
+        - 0.0
+        rot:
+        - 1.0
+        - 0.0
+        - 0.0
+        - 0.0
+        lin_vel:
+        - 0.0
+        - 0.0
+        - 0.0
+        ang_vel:
+        - 0.0
+        - 0.0
+        - 0.0
+        joint_pos:
+          right_finger1_joint1: 0.06
+          right_finger1_joint2: 0.0
+          right_finger1_joint3: 0.0
+          right_finger1_joint4: 0.0
+          right_finger2_joint1: 0.06
+          right_finger2_joint2: 0.0
+          right_finger2_joint3: 0.0
+          right_finger2_joint4: 0.0
+          right_finger3_joint1: 0.06
+          right_finger3_joint2: 0.0
+          right_finger3_joint3: 0.0
+          right_finger3_joint4: 0.0
+          right_finger4_joint1: 0.06
+          right_finger4_joint2: 0.0
+          right_finger4_joint3: 0.0
+          right_finger4_joint4: 0.0
+          right_finger5_joint1: 0.06
+          right_finger5_joint2: 0.0
+          right_finger5_joint3: 0.0
+          right_finger5_joint4: 0.0
+        joint_vel:
+          .*: 0.0
+      collision_group: 0
+      debug_vis: false
+      articulation_root_prim_path: null
+      soft_joint_pos_limit_factor: 1.0
+      actuators:
+        fingers:
+          class_type: isaaclab.actuators.actuator_pd:ImplicitActuator
+          joint_names_expr:
+          - right_finger[1-5]_joint[1-4]
+          effort_limit: null
+          velocity_limit: null
+          effort_limit_sim: null
+          velocity_limit_sim: 3.14
+          stiffness:
+            right_finger1_joint1: 163.37884258019218
+            right_finger1_joint2: 274.3440425457338
+            right_finger1_joint3: 95.64448784397928
+            right_finger1_joint4: 82.94451327884698
+            right_finger2_joint1: 149.4088726234403
+            right_finger2_joint2: 182.36979563611118
+            right_finger2_joint3: 97.47346659809145
+            right_finger2_joint4: 72.10788536370134
+            right_finger3_joint1: 147.48373934585942
+            right_finger3_joint2: 166.57013774538564
+            right_finger3_joint3: 88.87443000823673
+            right_finger3_joint4: 77.71042428809378
+            right_finger4_joint1: 142.8726059804472
+            right_finger4_joint2: 171.9092612523476
+            right_finger4_joint3: 99.72060478498848
+            right_finger4_joint4: 91.40130752712264
+            right_finger5_joint1: 146.21303901735766
+            right_finger5_joint2: 165.5724523244817
+            right_finger5_joint3: 90.91747048786381
+            right_finger5_joint4: 78.58894201367264
+          damping:
+            right_finger1_joint1: 8.35280410282547
+            right_finger1_joint2: 12.244375998549325
+            right_finger1_joint3: 4.072590020224385
+            right_finger1_joint4: 3.6387953787001797
+            right_finger2_joint1: 7.529097320118872
+            right_finger2_joint2: 7.919267038806657
+            right_finger2_joint3: 4.190812781265091
+            right_finger2_joint4: 3.2960848591614336
+            right_finger3_joint1: 7.394489948098372
+            right_finger3_joint2: 7.213178891981471
+            right_finger3_joint3: 3.8368800056306664
+            right_finger3_joint4: 3.661197842388961
+            right_finger4_joint1: 7.350642720312002
+            right_finger4_joint2: 7.4708038648497315
+            right_finger4_joint3: 4.238048484038219
+            right_finger4_joint4: 3.967041150976443
+            right_finger5_joint1: 7.446784111595309
+            right_finger5_joint2: 7.492870811866862
+            right_finger5_joint3: 3.804021766465944
+            right_finger5_joint4: 3.6069180967025454
+          armature: null
+          friction: null
+          dynamic_friction: null
+          viscous_friction: null
+      actuator_value_resolution_debug_print: false
+    light:
+      class_type: null
+      prim_path: /World/Light
+      spawn:
+        func: isaaclab.sim.spawners.lights.lights:spawn_light
+        visible: true
+        semantic_tags: null
+        copy_from_source: true
+        prim_type: DomeLight
+        color:
+        - 0.75
+        - 0.75
+        - 0.75
+        enable_color_temperature: false
+        color_temperature: 6500.0
+        normalize: false
+        exposure: 0.0
+        intensity: 2000.0
+        texture_file: null
+        texture_format: automatic
+        visible_in_primary_ray: true
+      init_state:
+        pos:
+        - 0.0
+        - 0.0
+        - 0.0
+        rot:
+        - 1.0
+        - 0.0
+        - 0.0
+        - 0.0
+      collision_group: 0
+      debug_vis: false
+    contact_forces:
+      class_type: isaaclab.sensors.contact_sensor.contact_sensor:ContactSensor
+      prim_path: '{ENV_REGEX_NS}/Robot/root/.*'
+      update_period: 0.0
+      history_length: 3
+      debug_vis: true
+      track_pose: false
+      track_contact_points: false
+      max_contact_data_count_per_prim: 4
+      track_air_time: true
+      force_threshold: 0.5
+      filter_prim_paths_expr: []
+      visualizer_cfg:
+        prim_path: /Visuals/ContactSensor
+        markers:
+          contact:
+            func: isaaclab.sim.spawners.shapes.shapes:spawn_sphere
+            visible: true
+            semantic_tags: null
+            copy_from_source: true
+            mass_props: null
+            rigid_props: null
+            collision_props: null
+            activate_contact_sensors: false
+            visual_material_path: material
+            visual_material:
+              func: isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface
+              diffuse_color:
+              - 1.0
+              - 0.0
+              - 0.0
+              emissive_color:
+              - 0.0
+              - 0.0
+              - 0.0
+              roughness: 0.5
+              metallic: 0.0
+              opacity: 1.0
+            physics_material_path: material
+            physics_material: null
+            radius: 0.02
+          no_contact:
+            func: isaaclab.sim.spawners.shapes.shapes:spawn_sphere
+            visible: false
+            semantic_tags: null
+            copy_from_source: true
+            mass_props: null
+            rigid_props: null
+            collision_props: null
+            activate_contact_sensors: false
+            visual_material_path: material
+            visual_material:
+              func: isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface
+              diffuse_color:
+              - 0.0
+              - 1.0
+              - 0.0
+              emissive_color:
+              - 0.0
+              - 0.0
+              - 0.0
+              roughness: 0.5
+              metallic: 0.0
+              opacity: 1.0
+            physics_material_path: material
+            physics_material: null
+            radius: 0.02
+    contact_fingertip1_table:
+      class_type: isaaclab.sensors.contact_sensor.contact_sensor:ContactSensor
+      prim_path: '{ENV_REGEX_NS}/Robot/root/right_finger1_link4'
+      update_period: 0.0
+      history_length: 3
+      debug_vis: false
+      track_pose: false
+      track_contact_points: false
+      max_contact_data_count_per_prim: 4
+      track_air_time: false
+      force_threshold: 0.1
+      filter_prim_paths_expr:
+      - '{ENV_REGEX_NS}/Table'
+      visualizer_cfg:
+        prim_path: /Visuals/ContactSensor
+        markers:
+          contact:
+            func: isaaclab.sim.spawners.shapes.shapes:spawn_sphere
+            visible: true
+            semantic_tags: null
+            copy_from_source: true
+            mass_props: null
+            rigid_props: null
+            collision_props: null
+            activate_contact_sensors: false
+            visual_material_path: material
+            visual_material:
+              func: isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface
+              diffuse_color:
+              - 1.0
+              - 0.0
+              - 0.0
+              emissive_color:
+              - 0.0
+              - 0.0
+              - 0.0
+              roughness: 0.5
+              metallic: 0.0
+              opacity: 1.0
+            physics_material_path: material
+            physics_material: null
+            radius: 0.02
+          no_contact:
+            func: isaaclab.sim.spawners.shapes.shapes:spawn_sphere
+            visible: false
+            semantic_tags: null
+            copy_from_source: true
+            mass_props: null
+            rigid_props: null
+            collision_props: null
+            activate_contact_sensors: false
+            visual_material_path: material
+            visual_material:
+              func: isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface
+              diffuse_color:
+              - 0.0
+              - 1.0
+              - 0.0
+              emissive_color:
+              - 0.0
+              - 0.0
+              - 0.0
+              roughness: 0.5
+              metallic: 0.0
+              opacity: 1.0
+            physics_material_path: material
+            physics_material: null
+            radius: 0.02
+    contact_fingertip2_table:
+      class_type: isaaclab.sensors.contact_sensor.contact_sensor:ContactSensor
+      prim_path: '{ENV_REGEX_NS}/Robot/root/right_finger2_link4'
+      update_period: 0.0
+      history_length: 3
+      debug_vis: false
+      track_pose: false
+      track_contact_points: false
+      max_contact_data_count_per_prim: 4
+      track_air_time: false
+      force_threshold: 0.1
+      filter_prim_paths_expr:
+      - '{ENV_REGEX_NS}/Table'
+      visualizer_cfg:
+        prim_path: /Visuals/ContactSensor
+        markers:
+          contact:
+            func: isaaclab.sim.spawners.shapes.shapes:spawn_sphere
+            visible: true
+            semantic_tags: null
+            copy_from_source: true
+            mass_props: null
+            rigid_props: null
+            collision_props: null
+            activate_contact_sensors: false
+            visual_material_path: material
+            visual_material:
+              func: isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface
+              diffuse_color:
+              - 1.0
+              - 0.0
+              - 0.0
+              emissive_color:
+              - 0.0
+              - 0.0
+              - 0.0
+              roughness: 0.5
+              metallic: 0.0
+              opacity: 1.0
+            physics_material_path: material
+            physics_material: null
+            radius: 0.02
+          no_contact:
+            func: isaaclab.sim.spawners.shapes.shapes:spawn_sphere
+            visible: false
+            semantic_tags: null
+            copy_from_source: true
+            mass_props: null
+            rigid_props: null
+            collision_props: null
+            activate_contact_sensors: false
+            visual_material_path: material
+            visual_material:
+              func: isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface
+              diffuse_color:
+              - 0.0
+              - 1.0
+              - 0.0
+              emissive_color:
+              - 0.0
+              - 0.0
+              - 0.0
+              roughness: 0.5
+              metallic: 0.0
+              opacity: 1.0
+            physics_material_path: material
+            physics_material: null
+            radius: 0.02
+    contact_fingertip3_table:
+      class_type: isaaclab.sensors.contact_sensor.contact_sensor:ContactSensor
+      prim_path: '{ENV_REGEX_NS}/Robot/root/right_finger3_link4'
+      update_period: 0.0
+      history_length: 3
+      debug_vis: false
+      track_pose: false
+      track_contact_points: false
+      max_contact_data_count_per_prim: 4
+      track_air_time: false
+      force_threshold: 0.1
+      filter_prim_paths_expr:
+      - '{ENV_REGEX_NS}/Table'
+      visualizer_cfg:
+        prim_path: /Visuals/ContactSensor
+        markers:
+          contact:
+            func: isaaclab.sim.spawners.shapes.shapes:spawn_sphere
+            visible: true
+            semantic_tags: null
+            copy_from_source: true
+            mass_props: null
+            rigid_props: null
+            collision_props: null
+            activate_contact_sensors: false
+            visual_material_path: material
+            visual_material:
+              func: isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface
+              diffuse_color:
+              - 1.0
+              - 0.0
+              - 0.0
+              emissive_color:
+              - 0.0
+              - 0.0
+              - 0.0
+              roughness: 0.5
+              metallic: 0.0
+              opacity: 1.0
+            physics_material_path: material
+            physics_material: null
+            radius: 0.02
+          no_contact:
+            func: isaaclab.sim.spawners.shapes.shapes:spawn_sphere
+            visible: false
+            semantic_tags: null
+            copy_from_source: true
+            mass_props: null
+            rigid_props: null
+            collision_props: null
+            activate_contact_sensors: false
+            visual_material_path: material
+            visual_material:
+              func: isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface
+              diffuse_color:
+              - 0.0
+              - 1.0
+              - 0.0
+              emissive_color:
+              - 0.0
+              - 0.0
+              - 0.0
+              roughness: 0.5
+              metallic: 0.0
+              opacity: 1.0
+            physics_material_path: material
+            physics_material: null
+            radius: 0.02
+    contact_fingertip4_table:
+      class_type: isaaclab.sensors.contact_sensor.contact_sensor:ContactSensor
+      prim_path: '{ENV_REGEX_NS}/Robot/root/right_finger4_link4'
+      update_period: 0.0
+      history_length: 3
+      debug_vis: false
+      track_pose: false
+      track_contact_points: false
+      max_contact_data_count_per_prim: 4
+      track_air_time: false
+      force_threshold: 0.1
+      filter_prim_paths_expr:
+      - '{ENV_REGEX_NS}/Table'
+      visualizer_cfg:
+        prim_path: /Visuals/ContactSensor
+        markers:
+          contact:
+            func: isaaclab.sim.spawners.shapes.shapes:spawn_sphere
+            visible: true
+            semantic_tags: null
+            copy_from_source: true
+            mass_props: null
+            rigid_props: null
+            collision_props: null
+            activate_contact_sensors: false
+            visual_material_path: material
+            visual_material:
+              func: isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface
+              diffuse_color:
+              - 1.0
+              - 0.0
+              - 0.0
+              emissive_color:
+              - 0.0
+              - 0.0
+              - 0.0
+              roughness: 0.5
+              metallic: 0.0
+              opacity: 1.0
+            physics_material_path: material
+            physics_material: null
+            radius: 0.02
+          no_contact:
+            func: isaaclab.sim.spawners.shapes.shapes:spawn_sphere
+            visible: false
+            semantic_tags: null
+            copy_from_source: true
+            mass_props: null
+            rigid_props: null
+            collision_props: null
+            activate_contact_sensors: false
+            visual_material_path: material
+            visual_material:
+              func: isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface
+              diffuse_color:
+              - 0.0
+              - 1.0
+              - 0.0
+              emissive_color:
+              - 0.0
+              - 0.0
+              - 0.0
+              roughness: 0.5
+              metallic: 0.0
+              opacity: 1.0
+            physics_material_path: material
+            physics_material: null
+            radius: 0.02
+    contact_fingertip5_table:
+      class_type: isaaclab.sensors.contact_sensor.contact_sensor:ContactSensor
+      prim_path: '{ENV_REGEX_NS}/Robot/root/right_finger5_link4'
+      update_period: 0.0
+      history_length: 3
+      debug_vis: false
+      track_pose: false
+      track_contact_points: false
+      max_contact_data_count_per_prim: 4
+      track_air_time: false
+      force_threshold: 0.1
+      filter_prim_paths_expr:
+      - '{ENV_REGEX_NS}/Table'
+      visualizer_cfg:
+        prim_path: /Visuals/ContactSensor
+        markers:
+          contact:
+            func: isaaclab.sim.spawners.shapes.shapes:spawn_sphere
+            visible: true
+            semantic_tags: null
+            copy_from_source: true
+            mass_props: null
+            rigid_props: null
+            collision_props: null
+            activate_contact_sensors: false
+            visual_material_path: material
+            visual_material:
+              func: isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface
+              diffuse_color:
+              - 1.0
+              - 0.0
+              - 0.0
+              emissive_color:
+              - 0.0
+              - 0.0
+              - 0.0
+              roughness: 0.5
+              metallic: 0.0
+              opacity: 1.0
+            physics_material_path: material
+            physics_material: null
+            radius: 0.02
+          no_contact:
+            func: isaaclab.sim.spawners.shapes.shapes:spawn_sphere
+            visible: false
+            semantic_tags: null
+            copy_from_source: true
+            mass_props: null
+            rigid_props: null
+            collision_props: null
+            activate_contact_sensors: false
+            visual_material_path: material
+            visual_material:
+              func: isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface
+              diffuse_color:
+              - 0.0
+              - 1.0
+              - 0.0
+              emissive_color:
+              - 0.0
+              - 0.0
+              - 0.0
+              roughness: 0.5
+              metallic: 0.0
+              opacity: 1.0
+            physics_material_path: material
+            physics_material: null
+            radius: 0.02
+    tf_fingertips:
+      class_type: isaaclab.sensors.frame_transformer.frame_transformer:FrameTransformer
+      prim_path: '{ENV_REGEX_NS}/Robot/root/root'
+      update_period: 0.0
+      history_length: 0
+      debug_vis: false
+      source_frame_offset:
+        pos:
+        - 0.0
+        - 0.0
+        - 0.0
+        rot:
+        - 1.0
+        - 0.0
+        - 0.0
+        - 0.0
+      target_frames:
+      - prim_path: /World/envs/env_.*/Robot/root/right_finger1_link4
+        name: null
+        offset:
+          pos:
+          - 0.0
+          - 0.0
+          - 0.03
+          rot:
+          - 1.0
+          - 0.0
+          - 0.0
+          - 0.0
+      - prim_path: /World/envs/env_.*/Robot/root/right_finger2_link4
+        name: null
+        offset:
+          pos:
+          - 0.0
+          - 0.0
+          - 0.021
+          rot:
+          - 1.0
+          - 0.0
+          - 0.0
+          - 0.0
+      - prim_path: /World/envs/env_.*/Robot/root/right_finger3_link4
+        name: null
+        offset:
+          pos:
+          - 0.0
+          - 0.0
+          - 0.021
+          rot:
+          - 1.0
+          - 0.0
+          - 0.0
+          - 0.0
+      - prim_path: /World/envs/env_.*/Robot/root/right_finger4_link4
+        name: null
+        offset:
+          pos:
+          - 0.0
+          - 0.0
+          - 0.021
+          rot:
+          - 1.0
+          - 0.0
+          - 0.0
+          - 0.0
+      - prim_path: /World/envs/env_.*/Robot/root/right_finger5_link4
+        name: null
+        offset:
+          pos:
+          - 0.0
+          - 0.0
+          - 0.0225
+          rot:
+          - 1.0
+          - 0.0
+          - 0.0
+          - 0.0
+      visualizer_cfg:
+        prim_path: /Visuals/SiteFrameTransformer_fingertips
+        markers:
+          frame:
+            func: isaaclab.sim.spawners.from_files.from_files:spawn_from_usd
+            visible: true
+            semantic_tags: null
+            copy_from_source: true
+            mass_props: null
+            deformable_props: null
+            rigid_props: null
+            collision_props: null
+            activate_contact_sensors: false
+            scale:
+            - 0.05
+            - 0.05
+            - 0.05
+            articulation_props: null
+            fixed_tendons_props: null
+            spatial_tendons_props: null
+            joint_drive_props: null
+            visual_material_path: material
+            visual_material: null
+            usd_path: https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Props/UIElements/frame_prim.usd
+            variants: null
+          connecting_line:
+            func: isaaclab.sim.spawners.shapes.shapes:spawn_cylinder
+            visible: true
+            semantic_tags: null
+            copy_from_source: true
+            mass_props: null
+            rigid_props: null
+            collision_props: null
+            activate_contact_sensors: false
+            visual_material_path: material
+            visual_material:
+              func: isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface
+              diffuse_color:
+              - 1.0
+              - 1.0
+              - 0.0
+              emissive_color:
+              - 0.0
+              - 0.0
+              - 0.0
+              roughness: 1.0
+              metallic: 0.0
+              opacity: 1.0
+            physics_material_path: material
+            physics_material: null
+            radius: 0.002
+            height: 1.0
+            axis: Z
+  recorders:
+    dataset_file_handler_class_type: isaaclab.utils.datasets.hdf5_dataset_file_handler:HDF5DatasetFileHandler
+    dataset_export_dir_path: /tmp/isaaclab/logs
+    dataset_filename: dataset
+    dataset_export_mode:
+      _value_: 1
+      _name_: EXPORT_ALL
+      _sort_order_: 1
+    export_in_record_pre_reset: true
+  observations:
+    policy:
+      concatenate_terms: true
+      concatenate_dim: -1
+      enable_corruption: false
+      history_length: null
+      flatten_history_dim: true
+      object_pos:
+        func: regrind.tasks.manager_based.dexterous.mdp.observations:object_pos
+        params:
+          command_name: motion
+          delay_key: object_pos
+          apply_noise: true
+        modifiers: null
+        noise: null
+        clip: null
+        scale: null
+        history_length: 0
+        flatten_history_dim: true
+      object_ori:
+        func: regrind.tasks.manager_based.dexterous.mdp.observations:object_ori
+        params:
+          command_name: motion
+          delay_key: object_quat
+          apply_noise: true
+        modifiers: null
+        noise: null
+        clip: null
+        scale: null
+        history_length: 0
+        flatten_history_dim: true
+      object_joint:
+        func: regrind.tasks.manager_based.dexterous.mdp.observations:object_joint
+        params:
+          command_name: motion
+          delay_key: object_joint
+          apply_noise: true
+        modifiers: null
+        noise: null
+        clip: null
+        scale: null
+        history_length: 0
+        flatten_history_dim: true
+      hand_wrist_pos:
+        func: regrind.tasks.manager_based.dexterous.mdp.observations:hand_wrist_pos
+        params:
+          command_name: motion
+          delay_key: hand_wrist_pos
+          apply_noise: true
+          relative_to_default: false
+        modifiers: null
+        noise: null
+        clip: null
+        scale: null
+        history_length: 2
+        flatten_history_dim: true
+      hand_wrist_rot6d:
+        func: regrind.tasks.manager_based.dexterous.mdp.observations:hand_wrist_rot6d
+        params:
+          command_name: motion
+          delay_key: hand_wrist_quat
+          apply_noise: true
+          relative_to_default: false
+        modifiers: null
+        noise: null
+        clip: null
+        scale: null
+        history_length: 2
+        flatten_history_dim: true
+      hand_joint_pos:
+        func: regrind.tasks.manager_based.dexterous.mdp.observations:hand_joint_pos
+        params:
+          command_name: motion
+          delay_key: hand_joint_pos
+          apply_noise: true
+          relative_to_default: true
+        modifiers: null
+        noise: null
+        clip: null
+        scale: null
+        history_length: 2
+        flatten_history_dim: true
+      actions:
+        func: isaaclab.envs.mdp.observations:last_action
+        params: {}
+        modifiers: null
+        noise: null
+        clip: null
+        scale: null
+        history_length: 0
+        flatten_history_dim: true
+      command:
+        func: isaaclab.envs.mdp.observations:generated_commands
+        params:
+          command_name: motion
+        modifiers: null
+        noise: null
+        clip: null
+        scale: null
+        history_length: 0
+        flatten_history_dim: true
+      action_base_wrist_pos_and_rot6d:
+        func: regrind.tasks.manager_based.dexterous.mdp.observations:action_base_wrist_pos_and_rot6d
+        params:
+          action_term_name: root_pose
+        modifiers: null
+        noise: null
+        clip: null
+        scale: null
+        history_length: 0
+        flatten_history_dim: true
+      action_base_hand_joint_pos:
+        func: regrind.tasks.manager_based.dexterous.mdp.observations:action_base_hand_joint_pos
+        params:
+          action_term_name: joint_pos
+        modifiers: null
+        noise: null
+        clip: null
+        scale: null
+        history_length: 0
+        flatten_history_dim: true
+    critic:
+      concatenate_terms: true
+      concatenate_dim: -1
+      enable_corruption: false
+      history_length: null
+      flatten_history_dim: true
+      object_pos:
+        func: regrind.tasks.manager_based.dexterous.mdp.observations:object_pos
+        params:
+          command_name: motion
+        modifiers: null
+        noise: null
+        clip: null
+        scale: null
+        history_length: 0
+        flatten_history_dim: true
+      object_ori:
+        func: regrind.tasks.manager_based.dexterous.mdp.observations:object_ori
+        params:
+          command_name: motion
+        modifiers: null
+        noise: null
+        clip: null
+        scale: null
+        history_length: 0
+        flatten_history_dim: true
+      object_joint:
+        func: regrind.tasks.manager_based.dexterous.mdp.observations:object_joint
+        params:
+          command_name: motion
+        modifiers: null
+        noise: null
+        clip: null
+        scale: null
+        history_length: 0
+        flatten_history_dim: true
+      hand_wrist_pos:
+        func: regrind.tasks.manager_based.dexterous.mdp.observations:hand_wrist_pos
+        params:
+          command_name: motion
+        modifiers: null
+        noise: null
+        clip: null
+        scale: null
+        history_length: 2
+        flatten_history_dim: true
+      hand_wrist_rot6d:
+        func: regrind.tasks.manager_based.dexterous.mdp.observations:hand_wrist_rot6d
+        params:
+          command_name: motion
+        modifiers: null
+        noise: null
+        clip: null
+        scale: null
+        history_length: 2
+        flatten_history_dim: true
+      hand_joint_pos:
+        func: regrind.tasks.manager_based.dexterous.mdp.observations:hand_joint_pos
+        params:
+          command_name: motion
+        modifiers: null
+        noise: null
+        clip: null
+        scale: null
+        history_length: 2
+        flatten_history_dim: true
+      actions:
+        func: isaaclab.envs.mdp.observations:last_action
+        params: {}
+        modifiers: null
+        noise: null
+        clip: null
+        scale: null
+        history_length: 0
+        flatten_history_dim: true
+      command:
+        func: isaaclab.envs.mdp.observations:generated_commands
+        params:
+          command_name: motion
+        modifiers: null
+        noise: null
+        clip: null
+        scale: null
+        history_length: 0
+        flatten_history_dim: true
+      action_base_wrist_pos_and_rot6d:
+        func: regrind.tasks.manager_based.dexterous.mdp.observations:action_base_wrist_pos_and_rot6d
+        params:
+          action_term_name: root_pose
+        modifiers: null
+        noise: null
+        clip: null
+        scale: null
+        history_length: 0
+        flatten_history_dim: true
+      action_base_hand_joint_pos:
+        func: regrind.tasks.manager_based.dexterous.mdp.observations:action_base_hand_joint_pos
+        params:
+          action_term_name: joint_pos
+        modifiers: null
+        noise: null
+        clip: null
+        scale: null
+        history_length: 0
+        flatten_history_dim: true
+      fingertips_pos:
+        func: regrind.tasks.manager_based.dexterous.mdp.observations:fingertips_pos
+        params:
+          command_name: motion
+        modifiers: null
+        noise: null
+        clip: null
+        scale: null
+        history_length: 0
+        flatten_history_dim: true
+      hand_joint_vel:
+        func: regrind.tasks.manager_based.dexterous.mdp.observations:hand_joint_vel
+        params:
+          command_name: motion
+        modifiers: null
+        noise: null
+        clip: null
+        scale: null
+        history_length: 0
+        flatten_history_dim: true
+  actions:
+    root_pose:
+      class_type: regrind.tasks.manager_based.dexterous.mdp.actions:SE3ImpedanceActionTerm
+      asset_name: robot
+      debug_vis: false
+      clip: null
+      raw_clip:
+      - -1.0
+      - 1.0
+      scale_pos: 0.03333333333333333
+      scale_rot: 0.10666666666666667
+      kp_pos: 300.0
+      kd_pos: 30.0
+      kp_rot: 3.0
+      kd_rot: 0.3
+      base_action_source: motion_target
+      command_name: motion
+      body_name: root
+    joint_pos:
+      class_type: regrind.tasks.manager_based.dexterous.mdp.actions:ClippedRelativeJointPositionAction
+      asset_name: robot
+      debug_vis: false
+      clip: null
+      joint_names:
+      - right_finger1_joint1
+      - right_finger1_joint2
+      - right_finger1_joint3
+      - right_finger1_joint4
+      - right_finger2_joint1
+      - right_finger2_joint2
+      - right_finger2_joint3
+      - right_finger2_joint4
+      - right_finger3_joint1
+      - right_finger3_joint2
+      - right_finger3_joint3
+      - right_finger3_joint4
+      - right_finger4_joint1
+      - right_finger4_joint2
+      - right_finger4_joint3
+      - right_finger4_joint4
+      - right_finger5_joint1
+      - right_finger5_joint2
+      - right_finger5_joint3
+      - right_finger5_joint4
+      scale:
+        right_finger[1-5]_joint[1-4]: 0.10666666666666667
+      offset: 0.0
+      preserve_order: true
+      use_zero_offset: true
+      raw_clip:
+      - -1.0
+      - 1.0
+      base_action_source: motion_target
+      command_name: motion
+  events:
+    object_com:
+      func: regrind.envs.events:randomize_rigid_body_com
+      params:
+        asset_cfg:
+          name: object
+          joint_names: null
+          joint_ids: slice(None,None,None)
+          fixed_tendon_names: null
+          fixed_tendon_ids: slice(None,None,None)
+          body_names: null
+          body_ids: slice(None,None,None)
+          object_collection_names: null
+          object_collection_ids: slice(None,None,None)
+          preserve_order: false
+        com_range:
+          x:
+          - -0.012
+          - 0.012
+          'y':
+          - -0.005
+          - 0.005
+          z:
+          - -0.002
+          - 0.002
+      mode: startup
+      interval_range_s: null
+      is_global_time: false
+      min_step_count_between_reset: 0
+    object_scale:
+      func: regrind.envs.events:randomize_simple_articulation_scale
+      params:
+        asset_cfg:
+          name: object
+          joint_names: null
+          joint_ids: slice(None,None,None)
+          fixed_tendon_names: null
+          fixed_tendon_ids: slice(None,None,None)
+          body_names: null
+          body_ids: slice(None,None,None)
+          object_collection_names: null
+          object_collection_ids: slice(None,None,None)
+          preserve_order: false
+        scale_range:
+          x:
+          - 1.0
+          - 1.05
+          'y':
+          - 1.0
+          - 1.05
+          z:
+          - 0.95
+          - 1.0
+      mode: prestartup
+      interval_range_s: null
+      is_global_time: false
+      min_step_count_between_reset: 0
+    object_joint_friction: null
+    robot_physics_material:
+      func: isaaclab.envs.mdp.events:randomize_rigid_body_material
+      params:
+        asset_cfg:
+          name: robot
+          joint_names: null
+          joint_ids: slice(None,None,None)
+          fixed_tendon_names: null
+          fixed_tendon_ids: slice(None,None,None)
+          body_names: .*
+          body_ids: slice(None,None,None)
+          object_collection_names: null
+          object_collection_ids: slice(None,None,None)
+          preserve_order: false
+        static_friction_range:
+        - 0.5
+        - 1.5
+        dynamic_friction_range:
+        - 0.5
+        - 1.5
+        restitution_range:
+        - 0.0
+        - 0.0
+        num_buckets: 250
+        make_consistent: true
+      mode: startup
+      interval_range_s: null
+      is_global_time: false
+      min_step_count_between_reset: 0
+    robot_scale_mass:
+      func: isaaclab.envs.mdp.events:randomize_rigid_body_mass
+      params:
+        asset_cfg:
+          name: robot
+          joint_names: null
+          joint_ids: slice(None,None,None)
+          fixed_tendon_names: null
+          fixed_tendon_ids: slice(None,None,None)
+          body_names: .*
+          body_ids: slice(None,None,None)
+          object_collection_names: null
+          object_collection_ids: slice(None,None,None)
+          preserve_order: false
+        mass_distribution_params:
+        - 0.95
+        - 1.05
+        operation: scale
+      mode: startup
+      interval_range_s: null
+      is_global_time: false
+      min_step_count_between_reset: 0
+    robot_joint_stiffness_and_damping:
+      func: isaaclab.envs.mdp.events:randomize_actuator_gains
+      params:
+        asset_cfg:
+          name: robot
+          joint_names: .*
+          joint_ids: slice(None,None,None)
+          fixed_tendon_names: null
+          fixed_tendon_ids: slice(None,None,None)
+          body_names: null
+          body_ids: slice(None,None,None)
+          object_collection_names: null
+          object_collection_ids: slice(None,None,None)
+          preserve_order: false
+        stiffness_distribution_params:
+        - 0.9
+        - 1.1
+        damping_distribution_params:
+        - 0.9
+        - 1.1
+        operation: scale
+        distribution: log_uniform
+      mode: startup
+      interval_range_s: null
+      is_global_time: false
+      min_step_count_between_reset: 0
+    init_zero_joint_default_pos:
+      func: regrind.envs.events:init_zero_joint_default_pos
+      params:
+        asset_cfg:
+          name: robot
+          joint_names: .*
+          joint_ids: slice(None,None,None)
+          fixed_tendon_names: null
+          fixed_tendon_ids: slice(None,None,None)
+          body_names: null
+          body_ids: slice(None,None,None)
+          object_collection_names: null
+          object_collection_ids: slice(None,None,None)
+          preserve_order: false
+      mode: startup
+      interval_range_s: null
+      is_global_time: false
+      min_step_count_between_reset: 0
+    robot_fingers_joint_pos_offset: null
+    robot_wrist_translation_joint_pos_offset: null
+    robot_wrist_rotation_joint_pos_offset: null
+    init_obs_delay_buffers:
+      func: regrind.envs.events:init_obs_delay_buffers
+      params: {}
+      mode: startup
+      interval_range_s: null
+      is_global_time: false
+      min_step_count_between_reset: 0
+    table_physics_material:
+      func: isaaclab.envs.mdp.events:randomize_rigid_body_material
+      params:
+        asset_cfg:
+          name: table
+          joint_names: null
+          joint_ids: slice(None,None,None)
+          fixed_tendon_names: null
+          fixed_tendon_ids: slice(None,None,None)
+          body_names: .*
+          body_ids: slice(None,None,None)
+          object_collection_names: null
+          object_collection_ids: slice(None,None,None)
+          preserve_order: false
+        static_friction_range:
+        - 0.5
+        - 1.5
+        dynamic_friction_range:
+        - 0.5
+        - 1.5
+        restitution_range:
+        - 0.0
+        - 0.0
+        num_buckets: 250
+        make_consistent: true
+      mode: startup
+      interval_range_s: null
+      is_global_time: false
+      min_step_count_between_reset: 0
+    object_physics_material:
+      func: isaaclab.envs.mdp.events:randomize_rigid_body_material
+      params:
+        asset_cfg:
+          name: object
+          joint_names: null
+          joint_ids: slice(None,None,None)
+          fixed_tendon_names: null
+          fixed_tendon_ids: slice(None,None,None)
+          body_names: .*
+          body_ids: slice(None,None,None)
+          object_collection_names: null
+          object_collection_ids: slice(None,None,None)
+          preserve_order: false
+        static_friction_range:
+        - 0.7
+        - 1.3
+        dynamic_friction_range:
+        - 0.7
+        - 1.3
+        restitution_range:
+        - 0.0
+        - 0.0
+        num_buckets: 250
+        make_consistent: true
+      mode: startup
+      interval_range_s: null
+      is_global_time: false
+      min_step_count_between_reset: 0
+    object_scale_mass:
+      func: isaaclab.envs.mdp.events:randomize_rigid_body_mass
+      params:
+        asset_cfg:
+          name: object
+          joint_names: null
+          joint_ids: slice(None,None,None)
+          fixed_tendon_names: null
+          fixed_tendon_ids: slice(None,None,None)
+          body_names: null
+          body_ids: slice(None,None,None)
+          object_collection_names: null
+          object_collection_ids: slice(None,None,None)
+          preserve_order: false
+        mass_distribution_params:
+        - 0.8
+        - 1.2
+        operation: scale
+      mode: startup
+      interval_range_s: null
+      is_global_time: false
+      min_step_count_between_reset: 0
+    observation_time_lag:
+      func: regrind.envs.events:randomize_observation_time_lag
+      params:
+        time_lag_ranges:
+          object_pos:
+          - 0
+          - 2
+          object_quat:
+          - 0
+          - 2
+          object_joint:
+          - 0
+          - 2
+          hand_wrist_pos:
+          - 0
+          - 2
+          hand_wrist_quat:
+          - 0
+          - 2
+          hand_joint_pos:
+          - 0
+          - 2
+        consistent_groups:
+        - - object_pos
+          - object_quat
+          - object_joint
+        - - hand_wrist_pos
+          - hand_wrist_quat
+        - - hand_joint_pos
+        continuous_time_lag: true
+      mode: reset
+      interval_range_s: null
+      is_global_time: false
+      min_step_count_between_reset: 0
+    curriculum_gravity: null
+    curriculum_random_push_robot: null
+    curriculum_random_push_object: null
+  rerender_on_reset: false
+  wait_for_textures: true
+  xr: null
+  teleop_devices:
+    devices: {}
+  export_io_descriptors: false
+  io_descriptors_output_dir: null
+  log_dir: null
+  is_finite_horizon: false
+  episode_length_s: 9.0
+  rewards:
+    object_keypoints_pos_error_exp:
+      func: regrind.tasks.manager_based.dexterous.mdp.rewards:object_keypoints_pos_error_exp
+      params:
+        command_name: motion
+        std: 0.015
+        shaping_func: exp
+      weight: 1.5
+    object_lin_vel_error_exp:
+      func: regrind.tasks.manager_based.dexterous.mdp.rewards:object_lin_vel_error_exp
+      params:
+        command_name: motion
+        std: 1.0
+        shaping_func: exp
+      weight: 1.0
+    object_ang_vel_error_exp:
+      func: regrind.tasks.manager_based.dexterous.mdp.rewards:object_ang_vel_error_exp
+      params:
+        command_name: motion
+        std: 3.14
+        shaping_func: exp
+      weight: 1.0
+    hand_wrist_pos_error_exp:
+      func: regrind.tasks.manager_based.dexterous.mdp.rewards:hand_wrist_pos_error_exp
+      params:
+        command_name: motion
+        std: 0.02
+        shaping_func: exp
+      weight: 0.05
+    hand_wrist_rot_error_exp:
+      func: regrind.tasks.manager_based.dexterous.mdp.rewards:hand_wrist_rot_error_exp
+      params:
+        command_name: motion
+        std: 0.2
+        shaping_func: exp
+      weight: 0.05
+    action_l2_exp:
+      func: regrind.tasks.manager_based.dexterous.mdp.rewards:action_l2_exp
+      params:
+        command_name: motion
+        std: 1.0
+      weight: 0.5
+    action_rate_l2_exp:
+      func: regrind.tasks.manager_based.dexterous.mdp.rewards:action_rate_l2_exp
+      params:
+        command_name: motion
+        std: 0.5
+      weight: 1.0
+    action_out_of_bounds_exp:
+      func: regrind.tasks.manager_based.dexterous.mdp.rewards:action_out_of_bounds_exp
+      params:
+        std: 1.0
+      weight: 1.0
+    early_terminated_penalty:
+      func: regrind.tasks.manager_based.dexterous.mdp.rewards:is_early_terminated
+      params: {}
+      weight: -10.0
+  terminations:
+    time_out:
+      func: isaaclab.envs.mdp.terminations:time_out
+      params: {}
+      time_out: true
+    demo_end_reached:
+      func: regrind.tasks.manager_based.dexterous.mdp.terminations:demo_end_reached
+      params:
+        command_name: motion
+      time_out: false
+    object_deviation:
+      func: regrind.tasks.manager_based.dexterous.mdp.terminations:object_deviation
+      params:
+        command_name: motion
+        threshold: 1.0
+      time_out: false
+    object_out_of_bounds:
+      func: regrind.tasks.manager_based.dexterous.mdp.terminations:object_out_of_bounds
+      params:
+        command_name: motion
+      time_out: false
+    hand_far_from_object:
+      func: regrind.tasks.manager_based.dexterous.mdp.terminations:hand_far_from_object
+      params:
+        command_name: motion
+        threshold: 0.5
+      time_out: false
+    hit_table: null
+    object_rotation_error: null
+  curriculum: {}
+  commands:
+    motion:
+      class_type: regrind.tasks.manager_based.dexterous.mdp.commands:MotionCommand
+      resampling_time_range:
+      - 1000000000.0
+      - 1000000000.0
+      debug_vis: true
+      object_asset_name: object
+      robot_asset_name: robot
+      tf_asset_names:
+      - tf_fingertips
+      demo_path: /home/yujia/yuzhen/REGRIND/data/arctic_demo/arctic_leap_scissors/demo_interp_120fps.h5
+      demo_dt: 0.008333333333333333
+      retargeted_traj_path: /home/yujia/yuzhen/REGRIND/data/retargeted_traj/wujihand/scissors/retargeted_120fps.h5
+      augmentation_traj_dir: null
+      keypoint_paths:
+        bottom: /home/yujia/yuzhen/REGRIND/data/keypoints/scissors_bottom_25.npy
+        top: /home/yujia/yuzhen/REGRIND/data/keypoints/scissors_top_25.npy
+      keypoint_body_prim_paths:
+        bottom: '{ENV_REGEX_NS}/Object/bottom/bottom'
+        top: '{ENV_REGEX_NS}/Object/bottom/top'
+      keypoint_scale: 1.0
+      object_joint_axis:
+      - 0.0
+      - 0.0
+      - -1.0
+      actuated_joint_names:
+      - right_finger1_joint1
+      - right_finger1_joint2
+      - right_finger1_joint3
+      - right_finger1_joint4
+      - right_finger2_joint1
+      - right_finger2_joint2
+      - right_finger2_joint3
+      - right_finger2_joint4
+      - right_finger3_joint1
+      - right_finger3_joint2
+      - right_finger3_joint3
+      - right_finger3_joint4
+      - right_finger4_joint1
+      - right_finger4_joint2
+      - right_finger4_joint3
+      - right_finger4_joint4
+      - right_finger5_joint1
+      - right_finger5_joint2
+      - right_finger5_joint3
+      - right_finger5_joint4
+      enable_reset_perturbation: false
+      traj_aug_enabled: true
+      traj_aug_translation_lower_bound:
+      - -0.05
+      - -0.05
+      - 0.0
+      traj_aug_translation_upper_bound:
+      - 0.05
+      - 0.05
+      - 0.0
+      traj_aug_yaw_range:
+      - -0.5235987756
+      - 0.5235987756
+      traj_aug_start: 0.281
+      traj_aug_use: 0.4375
+      traj_aug_apply_to_hand: true
+      rand_wrist_pos_range:
+      - -0.005
+      - 0.005
+      rand_wrist_rot_range:
+      - -0.05
+      - 0.05
+      rand_finger_joint_pos_range:
+      - -0.05
+      - 0.05
+      rand_object_pos_range:
+      - -0.005
+      - 0.005
+      rand_object_rot_range:
+      - -0.05
+      - 0.05
+      rand_object_joint_range:
+      - -0.05
+      - 0.05
+      adaptive_kernel_size: 1
+      adaptive_lambda: 0.8
+      adaptive_uniform_ratio: 0.1
+      adaptive_alpha: 0.001
+      adaptive_sampling_enabled: false
+      rsi_enabled: false
+      debug_vis_marker_scale: 0.5
+      debug_vis_keypoints: false
+      debug_vis_contact_force_arrows: false
+      contact_force_arrow_scale: 0.0005
+      contact_force_arrow_min_length: 0.008
+      contact_force_arrow_max_length: 0.12
+      object_pos_lower_bound:
+      - -0.25
+      - -0.25
+      - 0.95
+      object_pos_upper_bound:
+      - 0.25
+      - 0.25
+      - 1.5
+  obs_max_lags:
+    object_pos: 2
+    object_quat: 2
+    object_joint: 2
+    hand_wrist_pos: 2
+    hand_wrist_quat: 2
+    hand_joint_pos: 2
+  tf_source_prim_path: '{ENV_REGEX_NS}/Robot/root/root'
+  tf_target_frames:
+    fingertips:
+    - prim_path: /World/envs/env_.*/Robot/root/right_finger1_link4
+      name: null
+      offset:
+        pos:
+        - 0.0
+        - 0.0
+        - 0.03
+        rot:
+        - 1.0
+        - 0.0
+        - 0.0
+        - 0.0
+    - prim_path: /World/envs/env_.*/Robot/root/right_finger2_link4
+      name: null
+      offset:
+        pos:
+        - 0.0
+        - 0.0
+        - 0.021
+        rot:
+        - 1.0
+        - 0.0
+        - 0.0
+        - 0.0
+    - prim_path: /World/envs/env_.*/Robot/root/right_finger3_link4
+      name: null
+      offset:
+        pos:
+        - 0.0
+        - 0.0
+        - 0.021
+        rot:
+        - 1.0
+        - 0.0
+        - 0.0
+        - 0.0
+    - prim_path: /World/envs/env_.*/Robot/root/right_finger4_link4
+      name: null
+      offset:
+        pos:
+        - 0.0
+        - 0.0
+        - 0.021
+        rot:
+        - 1.0
+        - 0.0
+        - 0.0
+        - 0.0
+    - prim_path: /World/envs/env_.*/Robot/root/right_finger5_link4
+      name: null
+      offset:
+        pos:
+        - 0.0
+        - 0.0
+        - 0.0225
+        rot:
+        - 1.0
+        - 0.0
+        - 0.0
+        - 0.0
+  enable_contact_sensor: true
+  include_contact_forces_in_critic_obs: false
+agent:
+  seed: 42
+  device: cuda:0
+  num_steps_per_env: 24
+  max_iterations: 20000
+  empirical_normalization: null
+  obs_groups: {}
+  clip_actions: null
+  save_interval: 500
+  experiment_name: wujihand_scissors
+  run_name: ''
+  logger: tensorboard
+  neptune_project: isaaclab
+  wandb_project: isaaclab
+  resume: false
+  load_run: .*
+  load_checkpoint: model_.*.pt
+  class_name: OnPolicyRunner
+  policy:
+    class_name: CustomActorCritic
+    init_noise_std: 0.5
+    noise_std_type: scalar
+    actor_obs_normalization: true
+    critic_obs_normalization: true
+    actor_hidden_dims:
+    - 1024
+    - 512
+    - 256
+    - 128
+    critic_hidden_dims:
+    - 1024
+    - 512
+    - 256
+    - 128
+    activation: elu
+    zero_init_actor_last_layer: true
+  algorithm:
+    class_name: PPO
+    num_learning_epochs: 5
+    num_mini_batches: 4
+    learning_rate: 0.001
+    schedule: adaptive
+    gamma: 0.998
+    lam: 0.95
+    entropy_coef: 0.002
+    desired_kl: 0.01
+    max_grad_norm: 1.0
+    value_loss_coef: 1.0
+    use_clipped_value_loss: true
+    clip_param: 0.2
+    normalize_advantage_per_mini_batch: false
+    rnd_cfg: null
+    symmetry_cfg: null

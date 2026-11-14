@@ -80,8 +80,10 @@ source scripts/local_env.sh
 
 `run_local.sh` selects the workspace's Python and configures Kit portable mode.
 `local_env.sh` keeps datasets, caches, configuration, and temporary files local.
-Reinforcement learning is paused by the user's current instruction. G1
-integration remains a later milestone.
+Reinforcement learning is paused by the user's current instruction. Supported
+G1 + Wuji integration and the first two GPT experiment rounds have since been
+implemented; physical scissors grasping has not succeeded. See README.md and
+ASTRA_MOTION.md for current round-3 preparation and model settings.
 
 ## Smaller table for later humanoid integration
 

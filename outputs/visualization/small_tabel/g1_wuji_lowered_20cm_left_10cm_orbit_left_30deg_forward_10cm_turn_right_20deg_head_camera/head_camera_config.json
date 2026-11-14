@@ -1,0 +1,13 @@
+{
+  "name": "g1_head_rgb",
+  "parent_body": "torso_link",
+  "position_m": [0.0576235, 0.01753, 0.41987],
+  "mount_rpy_rad": [0.0, 0.8307767239493009, 0.0],
+  "vertical_fov_deg": 42.0,
+  "resolution": [1280, 720],
+  "mount_source": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_description/g1_29dof.urdf",
+  "mount_source_joint": "d435_joint",
+  "mount_source_checked_date": "2026-10-09",
+  "intrinsics_calibrated": false,
+  "intrinsics_note": "Pinhole visualization with an approximate RGB field of view; no real-device intrinsics, distortion or sensor noise calibration."
+}

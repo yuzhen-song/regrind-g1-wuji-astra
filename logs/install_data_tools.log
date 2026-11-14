@@ -1,0 +1,14 @@
+Collecting numpy
+  Downloading numpy-2.5.3-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting h5py
+  Downloading h5py-3.16.0-cp313-cp313-manylinux_2_28_x86_64.whl.metadata (3.0 kB)
+Downloading numpy-2.5.3-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.7/16.7 MB 6.6 MB/s  0:00:02
+Downloading h5py-3.16.0-cp313-cp313-manylinux_2_28_x86_64.whl (5.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.4/5.4 MB 8.5 MB/s  0:00:00
+Installing collected packages: numpy, h5py
+
+Successfully installed h5py-3.16.0 numpy-2.5.3
+
+[notice] A new release of pip is available: 25.3 -> 26.2.1
+[notice] To update, run: /home/yujia/yuzhen/REGRIND/.bootstrap/bin/python -m pip install --upgrade pip

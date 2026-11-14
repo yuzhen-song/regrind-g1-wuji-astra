@@ -1,0 +1,133 @@
+Reused local pip download: nvidia_cuda_nvrtc_cu12-12.8.61-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl
+Already downloaded nvidia_cuda_nvrtc_cu12-12.8.61-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl
+Verified nvidia-cuda-nvrtc-cu12==12.8.61
+Reused local pip download: nvidia_cuda_runtime_cu12-12.8.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Already downloaded nvidia_cuda_runtime_cu12-12.8.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Verified nvidia-cuda-runtime-cu12==12.8.57
+Reused local pip download: nvidia_cuda_cupti_cu12-12.8.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Already downloaded nvidia_cuda_cupti_cu12-12.8.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Verified nvidia-cuda-cupti-cu12==12.8.57
+Reused local pip download: nvidia_cudnn_cu12-9.7.1.26-py3-none-manylinux_2_27_x86_64.whl
+Already downloaded nvidia_cudnn_cu12-9.7.1.26-py3-none-manylinux_2_27_x86_64.whl
+Verified nvidia-cudnn-cu12==9.7.1.26
+Downloading nvidia_cublas_cu12-12.8.3.14-py3-none-manylinux_2_27_x86_64.whl: 0.61 GB in 8 parts
+nvidia_cublas_cu12-12.8.3.14-py3-none-manylinux_2_27_x86_64.whl: part 5/8 complete
+nvidia_cublas_cu12-12.8.3.14-py3-none-manylinux_2_27_x86_64.whl: part 1/8 complete
+nvidia_cublas_cu12-12.8.3.14-py3-none-manylinux_2_27_x86_64.whl: part 2/8 complete
+nvidia_cublas_cu12-12.8.3.14-py3-none-manylinux_2_27_x86_64.whl: part 7/8 complete
+nvidia_cublas_cu12-12.8.3.14-py3-none-manylinux_2_27_x86_64.whl: part 6/8 complete
+nvidia_cublas_cu12-12.8.3.14-py3-none-manylinux_2_27_x86_64.whl: part 3/8 complete
+nvidia_cublas_cu12-12.8.3.14-py3-none-manylinux_2_27_x86_64.whl: part 8/8 complete
+nvidia_cublas_cu12-12.8.3.14-py3-none-manylinux_2_27_x86_64.whl: part 4/8 complete
+Saved vendor/wheels/nvidia_cublas_cu12-12.8.3.14-py3-none-manylinux_2_27_x86_64.whl
+Verified nvidia-cublas-cu12==12.8.3.14
+Downloading nvidia_cufft_cu12-11.3.3.41-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: 0.19 GB in 8 parts
+nvidia_cufft_cu12-11.3.3.41-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 2/8 complete
+nvidia_cufft_cu12-11.3.3.41-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 8/8 complete
+nvidia_cufft_cu12-11.3.3.41-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 6/8 complete
+nvidia_cufft_cu12-11.3.3.41-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 1/8 complete
+nvidia_cufft_cu12-11.3.3.41-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 7/8 complete
+nvidia_cufft_cu12-11.3.3.41-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 4/8 complete
+nvidia_cufft_cu12-11.3.3.41-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 3/8 complete
+nvidia_cufft_cu12-11.3.3.41-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 5/8 complete
+Saved vendor/wheels/nvidia_cufft_cu12-11.3.3.41-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Verified nvidia-cufft-cu12==11.3.3.41
+Downloading nvidia_curand_cu12-10.3.9.55-py3-none-manylinux_2_27_x86_64.whl: 0.06 GB in 8 parts
+nvidia_curand_cu12-10.3.9.55-py3-none-manylinux_2_27_x86_64.whl: part 3/8 complete
+nvidia_curand_cu12-10.3.9.55-py3-none-manylinux_2_27_x86_64.whl: part 7/8 complete
+nvidia_curand_cu12-10.3.9.55-py3-none-manylinux_2_27_x86_64.whl: part 1/8 complete
+nvidia_curand_cu12-10.3.9.55-py3-none-manylinux_2_27_x86_64.whl: part 2/8 complete
+nvidia_curand_cu12-10.3.9.55-py3-none-manylinux_2_27_x86_64.whl: part 5/8 complete
+nvidia_curand_cu12-10.3.9.55-py3-none-manylinux_2_27_x86_64.whl: part 8/8 complete
+nvidia_curand_cu12-10.3.9.55-py3-none-manylinux_2_27_x86_64.whl: part 4/8 complete
+nvidia_curand_cu12-10.3.9.55-py3-none-manylinux_2_27_x86_64.whl: part 6/8 complete
+Saved vendor/wheels/nvidia_curand_cu12-10.3.9.55-py3-none-manylinux_2_27_x86_64.whl
+Verified nvidia-curand-cu12==10.3.9.55
+Downloading nvidia_cusolver_cu12-11.7.2.55-py3-none-manylinux_2_27_x86_64.whl: 0.26 GB in 8 parts
+nvidia_cusolver_cu12-11.7.2.55-py3-none-manylinux_2_27_x86_64.whl: part 5/8 complete
+nvidia_cusolver_cu12-11.7.2.55-py3-none-manylinux_2_27_x86_64.whl: part 8/8 complete
+nvidia_cusolver_cu12-11.7.2.55-py3-none-manylinux_2_27_x86_64.whl: part 1/8 complete
+nvidia_cusolver_cu12-11.7.2.55-py3-none-manylinux_2_27_x86_64.whl: part 6/8 complete
+nvidia_cusolver_cu12-11.7.2.55-py3-none-manylinux_2_27_x86_64.whl: part 4/8 complete
+nvidia_cusolver_cu12-11.7.2.55-py3-none-manylinux_2_27_x86_64.whl: part 3/8 complete
+nvidia_cusolver_cu12-11.7.2.55-py3-none-manylinux_2_27_x86_64.whl: part 7/8 complete
+nvidia_cusolver_cu12-11.7.2.55-py3-none-manylinux_2_27_x86_64.whl: part 2/8 complete
+Saved vendor/wheels/nvidia_cusolver_cu12-11.7.2.55-py3-none-manylinux_2_27_x86_64.whl
+Verified nvidia-cusolver-cu12==11.7.2.55
+Downloading nvidia_cusparse_cu12-12.5.7.53-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: 0.29 GB in 8 parts
+nvidia_cusparse_cu12-12.5.7.53-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 5/8 complete
+nvidia_cusparse_cu12-12.5.7.53-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 1/8 complete
+nvidia_cusparse_cu12-12.5.7.53-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 3/8 complete
+nvidia_cusparse_cu12-12.5.7.53-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 2/8 complete
+nvidia_cusparse_cu12-12.5.7.53-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 8/8 complete
+nvidia_cusparse_cu12-12.5.7.53-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 7/8 complete
+nvidia_cusparse_cu12-12.5.7.53-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 4/8 complete
+nvidia_cusparse_cu12-12.5.7.53-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 6/8 complete
+Saved vendor/wheels/nvidia_cusparse_cu12-12.5.7.53-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Verified nvidia-cusparse-cu12==12.5.7.53
+Downloading nvidia_cusparselt_cu12-0.6.3-py3-none-manylinux2014_x86_64.whl: 0.16 GB in 8 parts
+nvidia_cusparselt_cu12-0.6.3-py3-none-manylinux2014_x86_64.whl: part 4/8 complete
+nvidia_cusparselt_cu12-0.6.3-py3-none-manylinux2014_x86_64.whl: part 1/8 complete
+nvidia_cusparselt_cu12-0.6.3-py3-none-manylinux2014_x86_64.whl: part 7/8 complete
+nvidia_cusparselt_cu12-0.6.3-py3-none-manylinux2014_x86_64.whl: part 5/8 complete
+nvidia_cusparselt_cu12-0.6.3-py3-none-manylinux2014_x86_64.whl: part 2/8 complete
+nvidia_cusparselt_cu12-0.6.3-py3-none-manylinux2014_x86_64.whl: part 3/8 complete
+nvidia_cusparselt_cu12-0.6.3-py3-none-manylinux2014_x86_64.whl: part 6/8 complete
+nvidia_cusparselt_cu12-0.6.3-py3-none-manylinux2014_x86_64.whl: part 8/8 complete
+Saved vendor/wheels/nvidia_cusparselt_cu12-0.6.3-py3-none-manylinux2014_x86_64.whl
+Verified nvidia-cusparselt-cu12==0.6.3
+Downloading nvidia_nccl_cu12-2.26.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: 0.20 GB in 8 parts
+nvidia_nccl_cu12-2.26.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 3/8 complete
+nvidia_nccl_cu12-2.26.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 1/8 complete
+nvidia_nccl_cu12-2.26.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 4/8 complete
+nvidia_nccl_cu12-2.26.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 5/8 complete
+nvidia_nccl_cu12-2.26.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 6/8 complete
+nvidia_nccl_cu12-2.26.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 7/8 complete
+nvidia_nccl_cu12-2.26.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 8/8 complete
+nvidia_nccl_cu12-2.26.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 2/8 complete
+Saved vendor/wheels/nvidia_nccl_cu12-2.26.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Verified nvidia-nccl-cu12==2.26.2
+Downloading nvidia_nvtx_cu12-12.8.55-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: 0.00 GB in 8 parts
+nvidia_nvtx_cu12-12.8.55-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 3/8 complete
+nvidia_nvtx_cu12-12.8.55-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 6/8 complete
+nvidia_nvtx_cu12-12.8.55-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 7/8 complete
+nvidia_nvtx_cu12-12.8.55-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 1/8 complete
+nvidia_nvtx_cu12-12.8.55-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 4/8 complete
+nvidia_nvtx_cu12-12.8.55-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 2/8 complete
+nvidia_nvtx_cu12-12.8.55-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 8/8 complete
+nvidia_nvtx_cu12-12.8.55-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 5/8 complete
+Saved vendor/wheels/nvidia_nvtx_cu12-12.8.55-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Verified nvidia-nvtx-cu12==12.8.55
+Downloading nvidia_nvjitlink_cu12-12.8.61-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl: 0.04 GB in 8 parts
+nvidia_nvjitlink_cu12-12.8.61-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl: part 6/8 complete
+nvidia_nvjitlink_cu12-12.8.61-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl: part 5/8 complete
+nvidia_nvjitlink_cu12-12.8.61-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl: part 1/8 complete
+nvidia_nvjitlink_cu12-12.8.61-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl: part 8/8 complete
+nvidia_nvjitlink_cu12-12.8.61-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl: part 7/8 complete
+nvidia_nvjitlink_cu12-12.8.61-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl: part 3/8 complete
+nvidia_nvjitlink_cu12-12.8.61-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl: part 4/8 complete
+nvidia_nvjitlink_cu12-12.8.61-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl: part 2/8 complete
+Saved vendor/wheels/nvidia_nvjitlink_cu12-12.8.61-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl
+Verified nvidia-nvjitlink-cu12==12.8.61
+Downloading nvidia_cufile_cu12-1.13.0.11-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: 0.00 GB in 8 parts
+nvidia_cufile_cu12-1.13.0.11-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 3/8 complete
+nvidia_cufile_cu12-1.13.0.11-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 8/8 complete
+nvidia_cufile_cu12-1.13.0.11-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 7/8 complete
+nvidia_cufile_cu12-1.13.0.11-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 4/8 complete
+nvidia_cufile_cu12-1.13.0.11-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 1/8 complete
+nvidia_cufile_cu12-1.13.0.11-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 2/8 complete
+nvidia_cufile_cu12-1.13.0.11-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 6/8 complete
+nvidia_cufile_cu12-1.13.0.11-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: part 5/8 complete
+Saved vendor/wheels/nvidia_cufile_cu12-1.13.0.11-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Verified nvidia-cufile-cu12==1.13.0.11
+Downloading triton-3.3.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl: 0.16 GB in 8 parts
+triton-3.3.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl: part 1/8 complete
+triton-3.3.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl: part 2/8 complete
+triton-3.3.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl: part 7/8 complete
+triton-3.3.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl: part 5/8 complete
+triton-3.3.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl: part 8/8 complete
+triton-3.3.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl: part 3/8 complete
+triton-3.3.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl: part 6/8 complete
+triton-3.3.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl: part 4/8 complete
+Saved vendor/wheels/triton-3.3.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+Verified triton==3.3.0

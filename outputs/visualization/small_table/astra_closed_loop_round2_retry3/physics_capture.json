@@ -1,0 +1,13 @@
+{
+  "status": "api_call_budget_reached",
+  "physics_simulated": true,
+  "physics_engine": "Isaac Sim / PhysX",
+  "samples": 1261,
+  "physics_steps": 5040,
+  "duration_s": 10.5,
+  "reference": "outputs/visualization/small_tabel/g1_wuji_lowered_20cm_left_10cm_orbit_left_30deg_forward_10cm_turn_right_20deg_head_camera",
+  "free_standing_balance_tested": false,
+  "success": false,
+  "object_state_overwrites_after_initialization": 0,
+  "robot_joint_state_overwrites_after_initialization": 0
+}

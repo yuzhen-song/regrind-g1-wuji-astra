@@ -1,0 +1,56 @@
+{
+  "decision_id": "g1_scissors_0003_short_ring_alignment",
+  "episode_id": "4aa3249660db4835a831fd66713695f0",
+  "observation_id": "4aa3249660db4835a831fd66713695f0:360",
+  "step_id": 360,
+  "trajectory_version": 2,
+  "action": "replace",
+  "reason": "上一段已执行180步，仍无手物接触和穿环匹配；手指跟踪误差已较小，但右肩误差约0.108弧度。实测食指末节位于下环中心的−x、+y侧，拇指也仍偏向+ y。采用更小的慢速水平对准，保持开放手形，不增加拇指基关节目标，也不进入参考撤离段。",
+  "expected_effect": "用1.5秒使腕部向+x移动1.5厘米、−y移动2.5厘米并略抬高4毫米，缩小指端与环孔的水平偏差，同时避免直接向桌面压入。随后核验实际腕部跟踪、接触和双环匹配；本段不视为已穿环或提起。",
+  "execute_steps": 180,
+  "duration_s": 1.5,
+  "transition_s": null,
+  "delta_position_world_m": null,
+  "delta_rotation_world_rotvec_rad": null,
+  "finger_delta_rad": null,
+  "keyframes": [
+    {
+      "t_s": 1.5,
+      "position_world_m": [
+        0.0235322764,
+        -0.0693060473,
+        0.8421348252
+      ],
+      "quaternion_wxyz": [
+        0.2635469139,
+        0.5642470717,
+        0.4318776429,
+        0.6524185538
+      ],
+      "finger_positions_rad": [
+        0.0475,
+        0.198566,
+        0.099599,
+        0.039796,
+        0.039565,
+        -0.038695,
+        0.029586,
+        0.009812,
+        0.117981,
+        0.038635,
+        0.098174,
+        0.039108,
+        0.143779,
+        0.120784,
+        0.097522,
+        0.039633,
+        0.15884,
+        0.197068,
+        0.075895,
+        0.02614
+      ]
+    }
+  ],
+  "reference_end_s": 0.4545454545454546,
+  "evidence_request": null
+}

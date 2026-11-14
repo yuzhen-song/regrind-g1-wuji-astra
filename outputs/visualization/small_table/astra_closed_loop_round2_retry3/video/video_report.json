@@ -1,0 +1,23 @@
+{
+  "status": "complete",
+  "fps": 24,
+  "width": 1280,
+  "height": 720,
+  "duration_s": 89.0,
+  "actual_physics_duration_s": 10.5,
+  "unique_rendered_states": 246,
+  "physics_engine": "Isaac Sim / PhysX",
+  "rendering_only": "MuJoCo EGL",
+  "additional_physics_steps": 0,
+  "api_calls": 0,
+  "max_body_position_alignment_error_m": 9.526029560988945e-07,
+  "max_body_rotation_alignment_error_rad": 1.34104577889793e-06,
+  "gpu_before": {
+    "index": 1,
+    "free_mib": 97244,
+    "utilization_percent": 0,
+    "temperature_c": 40,
+    "safe_to_start": true
+  },
+  "chinese_subtitles": "default MP4 mov_text + SRT + VTT + full HTML explanations"
+}

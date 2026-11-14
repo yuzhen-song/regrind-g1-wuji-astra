@@ -1,0 +1,32 @@
+[
+  {
+    "camera": "head",
+    "path": "/home/yujia/yuzhen/REGRIND/outputs/visualization/small_table/astra_closed_loop_round2_retry3/observation_0004/frames/000_head.png",
+    "time_s": 3.0
+  },
+  {
+    "camera": "hand_closeup",
+    "path": "/home/yujia/yuzhen/REGRIND/outputs/visualization/small_table/astra_closed_loop_round2_retry3/observation_0004/frames/000_hand_closeup.png",
+    "time_s": 3.0
+  },
+  {
+    "camera": "head",
+    "path": "/home/yujia/yuzhen/REGRIND/outputs/visualization/small_table/astra_closed_loop_round2_retry3/observation_0004/frames/001_head.png",
+    "time_s": 3.75
+  },
+  {
+    "camera": "hand_closeup",
+    "path": "/home/yujia/yuzhen/REGRIND/outputs/visualization/small_table/astra_closed_loop_round2_retry3/observation_0004/frames/001_hand_closeup.png",
+    "time_s": 3.75
+  },
+  {
+    "camera": "head",
+    "path": "/home/yujia/yuzhen/REGRIND/outputs/visualization/small_table/astra_closed_loop_round2_retry3/observation_0004/frames/002_head.png",
+    "time_s": 4.5
+  },
+  {
+    "camera": "hand_closeup",
+    "path": "/home/yujia/yuzhen/REGRIND/outputs/visualization/small_table/astra_closed_loop_round2_retry3/observation_0004/frames/002_hand_closeup.png",
+    "time_s": 4.5
+  }
+]

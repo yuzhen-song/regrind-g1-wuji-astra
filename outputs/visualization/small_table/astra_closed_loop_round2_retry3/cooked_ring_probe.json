@@ -1,0 +1,55 @@
+{
+  "verified": true,
+  "rings": [
+    {
+      "body": "bottom",
+      "visual_free_cells": 1659,
+      "cooked_free_cells": 1599,
+      "positive_control_hits": 29,
+      "max_clearance_m": 0.0105,
+      "verified": true,
+      "center_local_m": [
+        -0.06527016608,
+        -0.01650872636,
+        0.001499108535
+      ],
+      "center_world_m": [
+        0.10361466323485449,
+        -0.19847404573213367,
+        0.7609040744766399
+      ],
+      "normal_world": [
+        0.01667723881120612,
+        0.013853496015545134,
+        0.999764947552064
+      ],
+      "swept_cell_radius_m": 0.0005803300858899107
+    },
+    {
+      "body": "top",
+      "visual_free_cells": 1038,
+      "cooked_free_cells": 1038,
+      "positive_control_hits": 7,
+      "max_clearance_m": 0.01248248773281993,
+      "verified": true,
+      "center_local_m": [
+        -0.06738901165,
+        0.028942104110000002,
+        0.00367334634
+      ],
+      "center_world_m": [
+        0.11952092737230494,
+        -0.1082855350505961,
+        0.76156376981946
+      ],
+      "normal_world": [
+        0.016677076857399734,
+        0.013853350897412874,
+        0.9997649522644838
+      ],
+      "swept_cell_radius_m": 0.0005803300858899107
+    }
+  ],
+  "physics_steps": 0,
+  "method": "Read-only scene queries; same-link solid positive controls; conservative grid cells"
+}

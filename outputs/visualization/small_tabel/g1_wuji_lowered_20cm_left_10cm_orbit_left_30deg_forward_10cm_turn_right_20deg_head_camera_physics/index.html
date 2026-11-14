@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>G1 + Wuji · 实际物理轨迹</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#101720;color:#e9eff5}
+body{max-width:1280px;padding:28px 20px;margin:auto}h1{font-size:27px}
+p{color:#b7c7d8;line-height:1.7}video{display:block;width:100%;background:#070b10;border-radius:10px}
+a{color:#84ccff;text-underline-offset:3px}select{font:inherit;color:#e9eff5;background:#223649;padding:8px;border-radius:6px}
+</style>
+<h1>G1 + Wuji 手 · 实际物理轨迹</h1>
+<p>沿用原地右转 20° 那版的站位、桌子、关节目标、镜头和录像布局。身体及手指由 PD 关节驱动响应，剪刀在重力和碰撞接触下自由运动。骨盆受支撑并跟随原有 IK 位姿，这版没有验证自由站立平衡。</p>
+<video controls playsinline preload="metadata" poster="preview.png"><source src="g1_wuji_whole_body_physics.mp4" type="video/mp4"></video>
+<p><label>播放速度 <select id="speed"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option></select></label> · <a href="g1_wuji_whole_body_physics.mp4" download>下载物理轨迹视频</a> · <a href="../g1_wuji_lowered_20cm_left_10cm_orbit_left_30deg_forward_10cm_turn_right_20deg_head_camera/index.html">对照原 IK 回放</a> · <a href="keyframes.jpg">物理轨迹关键帧</a></p>
+<p>剪刀根部相对初始位置的最大上移：0.00 厘米。这是实际仿真结果，不作为稳定抓取成功的判定。</p>
+<h2>头部相机画面</h2>
+<video controls playsinline preload="metadata" poster="head_camera_preview.png"><source src="g1_head_rgb.mp4" type="video/mp4"></video>
+<p>在 641 个轨迹采样点中，有 641 个能看到剪刀。<a href="head_visibility_check.jpg">视野检查画面</a> · <a href="head_visibility.json">逐帧视野结果</a> · <a href="g1_head_rgb.mp4" download>下载头部 RGB 视频</a></p>
+<p>物理计算使用 Isaac Sim / PhysX；MuJoCo 根据保存的实际状态生成画面。全身与头部视频同步。没有强化学习或视觉反馈控制。</p>
+<p><a href="report.json">结果与参数</a> · <a href="physics_capture.json">物理记录</a> · <a href="render_pose_validation.json">显示位姿核验</a></p>
+<script>document.querySelector('#speed').onchange=e=>document.querySelectorAll('video').forEach(v=>v.playbackRate=Number(e.target.value));</script>
+</html>

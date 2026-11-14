@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "model": "gpt-6.1-sol",
+  "reference": "outputs/visualization/small_tabel/g1_wuji_lowered_20cm_left_10cm_orbit_left_30deg_forward_10cm_turn_right_20deg_head_camera",
+  "baseline_physics": "outputs/visualization/small_table/astra_observer_round1_retry1/physics",
+  "baseline_observer_dir": "outputs/visualization/small_table/astra_observer_round1_retry1",
+  "output": "outputs/visualization/small_table/sol_closed_loop_round3",
+  "api_config": "configs/astra_api.local.json",
+  "budget_file": "configs/astra_round3_budget.json",
+  "max_segment_steps": 180,
+  "history_length": 12,
+  "evidence_frames": 3,
+  "reference_horizon_s": 2.0,
+  "progress_stagnation_segments": 3,
+  "render_timeout_s": 60,
+  "joint_tracking_stop_rad": 1.0,
+  "verify_collision_geometry_at_runtime": true,
+  "collision_geometry_verified": false,
+  "motion_limits": {"stance_mode": "measured_hold"},
+  "evaluation": {"closed_angle_rad": 0.4, "open_angle_rad": 0.8},
+  "ring_calibration": null,
+  "prior_trial_receipt_limit": 12,
+  "prior_trial_dirs": [
+    "outputs/visualization/small_table/astra_closed_loop_round2_retry1",
+    "outputs/visualization/small_table/astra_closed_loop_round2_retry2",
+    "outputs/visualization/small_table/astra_closed_loop_round2_retry3"
+  ],
+  "notes": "Round 3 preparation only. Complete task: insert fingers, lift scissors, two actual air snips, stable hold. Reuse round-1 observer analysis plus explicit measured transition memory from all three round-2 attempts. The model chooses pace, reference-segment retries, local edits or replacement motion. Progress hints are advisory, not a timetable or motion veto. Run only after funding and shared-GPU authorization, using the explicit execution wrapper."
+}

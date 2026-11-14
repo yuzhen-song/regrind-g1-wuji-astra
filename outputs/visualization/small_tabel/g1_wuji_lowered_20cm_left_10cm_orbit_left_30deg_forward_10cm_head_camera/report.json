@@ -1,0 +1,142 @@
+{
+  "mode": "whole_body_ik_reference_replay",
+  "physics_simulated": false,
+  "rl_started": false,
+  "hand_mount_parent": "right_wrist_yaw_link",
+  "g1_joints": 29,
+  "wuji_finger_joints": 20,
+  "g1_model_source": "https://github.com/unitreerobotics/unitree_mujoco",
+  "g1_model_commit": "1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d",
+  "input": "data/retargeted_traj/wujihand/scissors/retargeted_120fps.h5",
+  "input_sha256": "ed34df7d989be6cd26a1e4279810ab510bf5d3bb367080f7a5d11077bf61d70e",
+  "frames": 161,
+  "fps": 30,
+  "duration_s": 5.366666666666666,
+  "resolution": [
+    1280,
+    720
+  ],
+  "table_size_m": [
+    0.35,
+    0.35,
+    0.4
+  ],
+  "table_pos_m": [
+    0.16,
+    -0.16,
+    0.552
+  ],
+  "lower_by_m": 0.2,
+  "scene_translation_m": [
+    0.0,
+    0.0,
+    -0.2
+  ],
+  "g1_left_shift_m": 0.1,
+  "g1_left_translation_before_orbit_world_m": [
+    0.05226872289306592,
+    0.08525245220595058,
+    0.0
+  ],
+  "g1_stance_translation_world_m": [
+    0.3745526842097716,
+    0.11720183370747067,
+    0.0
+  ],
+  "g1_nominal_base_xy_m": [
+    0.12455268420977159,
+    0.3172018337074707
+  ],
+  "g1_nominal_base_yaw_rad": -1.073598775598299,
+  "g1_base_xy_before_orbit_m": [
+    -0.19773127710693408,
+    0.2852524522059506
+  ],
+  "g1_base_xy_before_forward_m": [
+    0.07685625631103264,
+    0.40509410165921034
+  ],
+  "g1_forward_shift_m": 0.1,
+  "g1_forward_translation_world_m": [
+    0.04769642789873895,
+    -0.08789226795173964,
+    0.0
+  ],
+  "orbit_left_deg": 30.0,
+  "orbit_yaw_delta_deg": -29.999999999999996,
+  "orbit_center_xy_m": [
+    0.1631900519132614,
+    -0.167214035987854
+  ],
+  "orbit_center_source": "initial_scissors_reference_position",
+  "table_top_height_m": 0.752,
+  "wrist_position_error_max_m": 1.3368128898744781e-05,
+  "wrist_orientation_error_max_deg": 0.000795163264637389,
+  "foot_position_drift_max_m": 6.41300750203019e-07,
+  "finger_joint_error_max_rad": 0.0,
+  "head_camera": {
+    "name": "g1_head_rgb",
+    "parent_body": "torso_link",
+    "position_m": [
+      0.0576235,
+      0.01753,
+      0.41987
+    ],
+    "mount_rpy_rad": [
+      0.0,
+      0.8307767239493009,
+      0.0
+    ],
+    "vertical_fov_deg": 42.0,
+    "resolution": [
+      1280,
+      720
+    ],
+    "mount_source": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_description/g1_29dof.urdf",
+    "mount_source_joint": "d435_joint",
+    "mount_source_checked_date": "2026-10-09",
+    "intrinsics_calibrated": false,
+    "intrinsics_note": "Pinhole visualization with an approximate RGB field of view; no real-device intrinsics, distortion or sensor noise calibration.",
+    "rgb_video": "g1_head_rgb.mp4",
+    "fps": 30,
+    "frames": 161,
+    "inset_rectangle_px": [
+      878,
+      118,
+      384,
+      216
+    ],
+    "synchronized_with_whole_body": true,
+    "auto_tracks_object": false
+  },
+  "ik_states_sha256": "fae282c31c4a2deca128e99fe71b09bf94ccd07309ba9c5771316e535a14d946",
+  "head_visibility": {
+    "version": "outputs/visualization/small_tabel/g1_wuji_lowered_20cm_left_10cm_orbit_left_30deg_forward_10cm_head_camera",
+    "samples": 641,
+    "dt_s": 0.008333333333333333,
+    "camera": "g1_head_rgb",
+    "analysis_resolution": [
+      640,
+      360
+    ],
+    "vertical_fov_deg": 42.0,
+    "visible_pixel_threshold": 64,
+    "visible_frames": 641,
+    "any_scissors_pixels_frames": 641,
+    "visible_pixel_count_min": 1355,
+    "visible_pixel_count_mean": 2133.204368174727,
+    "all_samples_have_visible_scissors": true,
+    "full_geometry_in_frame_frames": 614,
+    "all_samples_full_geometry_in_frame": false,
+    "missing_visibility_intervals": [],
+    "clipped_geometry_intervals": [
+      {
+        "first_frame": 144,
+        "last_frame": 170,
+        "start_s": 1.2,
+        "end_s": 1.4166666666666667
+      }
+    ],
+    "note": "Pixel visibility includes real rendered occlusion. Full geometry checks image bounds; it does not imply no hand occlusion or successful visual pose estimation."
+  }
+}

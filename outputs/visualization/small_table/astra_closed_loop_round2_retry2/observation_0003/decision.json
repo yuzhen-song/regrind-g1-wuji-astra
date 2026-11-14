@@ -1,0 +1,19 @@
+{
+  "decision_id": "9e64bdf6-5b8e-4c11-a267-83991e967b46",
+  "episode_id": "bd2b1f4616bf48cab5be5afa9a44fd24",
+  "observation_id": "bd2b1f4616bf48cab5be5afa9a44fd24:120",
+  "step_id": 120,
+  "trajectory_version": 1,
+  "action": "request_evidence",
+  "reason": "上一提案被拒，执行零步。第一指基关节实测0.04749569，比下限0.0475低约4.31微弧度，可能导致所有从实测状态起步的轨迹被拒；同时该关节跟踪误差约0.303弧度，原因未明。目前无手部接触或穿环证据，不继续叠加位移或屈指。",
+  "expected_effect": "先区分数值边界校验问题与真实关节阻碍，确认可合法执行的慢速接近方案；本次不推进物理状态或参考时间。",
+  "execute_steps": null,
+  "duration_s": null,
+  "transition_s": null,
+  "delta_position_world_m": null,
+  "delta_rotation_world_rotvec_rad": null,
+  "finger_delta_rad": null,
+  "keyframes": null,
+  "reference_end_s": null,
+  "evidence_request": "请提供上次拒绝的具体关节、数值、轨迹时刻及其属于实测起点还是候选目标，并说明实测起点的限位数值容差及合法恢复机制，不放宽物理限位。另请提供right_finger1_joint1的驱动目标、力矩/饱和状态、限位与自碰撞接触记录，以判断其持续跟踪不足的原因。"
+}

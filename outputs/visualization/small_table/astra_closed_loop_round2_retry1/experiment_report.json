@@ -1,0 +1,49 @@
+{
+  "status": "model_stopped",
+  "episode_id": "941a74963de74be09b80a395b07bc9c8",
+  "success": false,
+  "task_evaluation": {
+    "success": false,
+    "phase": "acquire_grasp",
+    "completed_cycles": 0,
+    "cycle_state": "seek_open",
+    "reasons": [
+      "insufficient_whole_object_clearance",
+      "hand_contact_missing",
+      "finger_ring_insertion_unverified"
+    ],
+    "diagnostics": {
+      "min_object_z_m": 0.7515207389372968,
+      "clearance_m": -0.0004792610627032401,
+      "table_top_z_m": 0.752,
+      "contact_source_available": true,
+      "hand_contact_bodies": [],
+      "ring_finger_matches": {
+        "bottom": [],
+        "top": []
+      },
+      "scissors_angle_rad": 0.7616990208625793,
+      "hold_duration_s": 0.0
+    },
+    "geometry_errors": [],
+    "unsafe": false
+  },
+  "actual_control_steps": 120,
+  "actual_physics_steps": 480,
+  "physical_time_s": 1.0,
+  "physics_paused_for_api": true,
+  "reference": "outputs/visualization/small_tabel/g1_wuji_lowered_20cm_left_10cm_orbit_left_30deg_forward_10cm_turn_right_20deg_head_camera",
+  "budget": {
+    "api_calls": 5,
+    "total_tokens": 84544,
+    "cost_usd": 1.1582375,
+    "cost_status": "configured_prices",
+    "sim_time_s": 1.0,
+    "wall_time_s": 74.94292330741882,
+    "blocked": false
+  },
+  "free_standing_balance_tested": false,
+  "object_state_overwrites_after_initialization": 0,
+  "robot_joint_state_overwrites_after_initialization": 0,
+  "note": "Full completed-step states retained; if a backend substep failed, the run is terminal."
+}

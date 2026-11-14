@@ -1,0 +1,40 @@
+{
+  "mode": "whole_body_ik_reference_replay",
+  "physics_simulated": false,
+  "rl_started": false,
+  "hand_mount_parent": "right_wrist_yaw_link",
+  "g1_joints": 29,
+  "wuji_finger_joints": 20,
+  "g1_model_source": "https://github.com/unitreerobotics/unitree_mujoco",
+  "g1_model_commit": "1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d",
+  "input": "data/retargeted_traj/wujihand/scissors/retargeted_120fps.h5",
+  "input_sha256": "ed34df7d989be6cd26a1e4279810ab510bf5d3bb367080f7a5d11077bf61d70e",
+  "frames": 161,
+  "fps": 30,
+  "duration_s": 5.366666666666666,
+  "resolution": [
+    1280,
+    720
+  ],
+  "table_size_m": [
+    0.35,
+    0.35,
+    0.4
+  ],
+  "table_pos_m": [
+    0.16,
+    -0.16,
+    0.652
+  ],
+  "lower_by_m": 0.1,
+  "scene_translation_m": [
+    0.0,
+    0.0,
+    -0.1
+  ],
+  "table_top_height_m": 0.8520000000000001,
+  "wrist_position_error_max_m": 8.399575843335847e-06,
+  "wrist_orientation_error_max_deg": 0.0011037028959967098,
+  "foot_position_drift_max_m": 6.150717828722085e-07,
+  "finger_joint_error_max_rad": 0.0
+}

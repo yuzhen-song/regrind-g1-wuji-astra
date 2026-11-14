@@ -1,0 +1,138 @@
+{
+  "success": false,
+  "api_calls": 16,
+  "cost_usd": 4.1011425,
+  "total_tokens": 291165,
+  "physical_time_s": 12.5,
+  "video_duration_s": 202.5,
+  "physics_engine": "Isaac Sim / PhysX CPU",
+  "graphics_gpu": 1,
+  "api_waits_condensed": true,
+  "motion_playback_speed": 1,
+  "task": "Fingers through rings, lift scissors, two snips, stable hold",
+  "attempts": [
+    {
+      "attempt": 1,
+      "source": "outputs/visualization/small_table/astra_closed_loop_round2_retry1",
+      "status": "model_stopped",
+      "success": false,
+      "api_calls": 5,
+      "cost_usd": 1.1582375,
+      "physical_time_s": 1.0,
+      "video_duration_s": 62.5,
+      "executed_segments": 1,
+      "rejected_proposals": 2,
+      "first_hand_contact_time_s": null,
+      "max_whole_object_clearance_m": -2.780906395916105e-05,
+      "max_object_root_rise_m": 0.0,
+      "final_evaluation": {
+        "success": false,
+        "phase": "acquire_grasp",
+        "completed_cycles": 0,
+        "cycle_state": "seek_open",
+        "reasons": [
+          "insufficient_whole_object_clearance",
+          "hand_contact_missing",
+          "finger_ring_insertion_unverified"
+        ],
+        "diagnostics": {
+          "min_object_z_m": 0.7515207389372968,
+          "clearance_m": -0.0004792610627032401,
+          "table_top_z_m": 0.752,
+          "contact_source_available": true,
+          "hand_contact_bodies": [],
+          "ring_finger_matches": {
+            "bottom": [],
+            "top": []
+          },
+          "scissors_angle_rad": 0.7616990208625793,
+          "hold_duration_s": 0.0
+        },
+        "geometry_errors": [],
+        "unsafe": false
+      }
+    },
+    {
+      "attempt": 2,
+      "source": "outputs/visualization/small_table/astra_closed_loop_round2_retry2",
+      "status": "model_stopped",
+      "success": false,
+      "api_calls": 4,
+      "cost_usd": 0.955595,
+      "physical_time_s": 1.0,
+      "video_duration_s": 51.0,
+      "executed_segments": 1,
+      "rejected_proposals": 1,
+      "first_hand_contact_time_s": null,
+      "max_whole_object_clearance_m": -2.780906395916105e-05,
+      "max_object_root_rise_m": 0.0,
+      "final_evaluation": {
+        "success": false,
+        "phase": "acquire_grasp",
+        "completed_cycles": 0,
+        "cycle_state": "seek_open",
+        "reasons": [
+          "insufficient_whole_object_clearance",
+          "hand_contact_missing",
+          "finger_ring_insertion_unverified"
+        ],
+        "diagnostics": {
+          "min_object_z_m": 0.7515207389372968,
+          "clearance_m": -0.0004792610627032401,
+          "table_top_z_m": 0.752,
+          "contact_source_available": true,
+          "hand_contact_bodies": [],
+          "ring_finger_matches": {
+            "bottom": [],
+            "top": []
+          },
+          "scissors_angle_rad": 0.7616990208625793,
+          "hold_duration_s": 0.0
+        },
+        "geometry_errors": [],
+        "unsafe": false
+      }
+    },
+    {
+      "attempt": 3,
+      "source": "outputs/visualization/small_table/astra_closed_loop_round2_retry3",
+      "status": "api_call_budget_reached",
+      "success": false,
+      "api_calls": 7,
+      "cost_usd": 1.98731,
+      "physical_time_s": 10.5,
+      "video_duration_s": 89.0,
+      "executed_segments": 7,
+      "rejected_proposals": 0,
+      "first_hand_contact_time_s": null,
+      "max_whole_object_clearance_m": -2.780906395916105e-05,
+      "max_object_root_rise_m": 0.0,
+      "final_evaluation": {
+        "success": false,
+        "phase": "acquire_grasp",
+        "completed_cycles": 0,
+        "cycle_state": "seek_open",
+        "reasons": [
+          "insufficient_whole_object_clearance",
+          "hand_contact_missing",
+          "finger_ring_insertion_unverified"
+        ],
+        "diagnostics": {
+          "min_object_z_m": 0.7516099790797613,
+          "clearance_m": -0.000390020920238654,
+          "table_top_z_m": 0.752,
+          "contact_source_available": true,
+          "hand_contact_bodies": [],
+          "ring_finger_matches": {
+            "bottom": [],
+            "top": []
+          },
+          "scissors_angle_rad": 0.765392541885376,
+          "hold_duration_s": 0.0
+        },
+        "geometry_errors": [],
+        "unsafe": false
+      }
+    }
+  ]
+}

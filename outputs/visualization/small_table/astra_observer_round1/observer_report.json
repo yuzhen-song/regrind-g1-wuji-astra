@@ -1,0 +1,17 @@
+{
+  "status": "stopped_on_error",
+  "mode": "observe_only",
+  "fresh_physics_requested": true,
+  "physics_source": "/home/yujia/yuzhen/REGRIND/outputs/visualization/small_tabel/g1_wuji_lowered_20cm_left_10cm_orbit_left_30deg_forward_10cm_turn_right_20deg_head_camera_physics",
+  "motion_modified": false,
+  "model_actions_executed": 0,
+  "budget": {
+    "api_calls": 0,
+    "total_tokens": 0,
+    "cost_usd": 0,
+    "cost_status": "configured_prices",
+    "sim_time_s": 0.0,
+    "wall_time_s": 0.07141280174255371,
+    "blocked": false
+  }
+}

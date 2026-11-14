@@ -1,0 +1,172 @@
+{
+  "waist_yaw_joint": {
+    "original": {
+      "min_deg": -5.4452661146124015,
+      "max_deg": 27.661113537606905,
+      "mean_abs_deg": 15.072476541492316
+    },
+    "lowered_10cm": {
+      "min_deg": -2.6668357069120825,
+      "max_deg": 29.47102944635149,
+      "mean_abs_deg": 16.842551441770272
+    },
+    "lowered_20cm_left_10cm": {
+      "min_deg": -3.219365489193733,
+      "max_deg": 24.986254840309314,
+      "mean_abs_deg": 9.89028031615882
+    }
+  },
+  "waist_roll_joint": {
+    "original": {
+      "min_deg": -28.086626598408543,
+      "max_deg": 13.105922730808796,
+      "mean_abs_deg": 8.1601789154529
+    },
+    "lowered_10cm": {
+      "min_deg": -22.157161909406202,
+      "max_deg": 18.598215458737904,
+      "mean_abs_deg": 6.8467625083934145
+    },
+    "lowered_20cm_left_10cm": {
+      "min_deg": -15.18733864432772,
+      "max_deg": 26.806633435808468,
+      "mean_abs_deg": 8.485647275235982
+    }
+  },
+  "waist_pitch_joint": {
+    "original": {
+      "min_deg": -21.225669031828875,
+      "max_deg": 3.4857744269501456,
+      "mean_abs_deg": 9.036530081782573
+    },
+    "lowered_10cm": {
+      "min_deg": -14.908761263573334,
+      "max_deg": 7.631371576673436,
+      "mean_abs_deg": 2.80692954294328
+    },
+    "lowered_20cm_left_10cm": {
+      "min_deg": 0.1792816570541761,
+      "max_deg": 18.7051552803878,
+      "mean_abs_deg": 8.30464094579656
+    }
+  },
+  "right_shoulder_pitch_joint": {
+    "original": {
+      "min_deg": -70.29101868459412,
+      "max_deg": -55.994665090382156,
+      "mean_abs_deg": 64.38050158426361
+    },
+    "lowered_10cm": {
+      "min_deg": -60.66428066466118,
+      "max_deg": -42.771195174002784,
+      "mean_abs_deg": 52.621972653957755
+    },
+    "lowered_20cm_left_10cm": {
+      "min_deg": -55.095181009366684,
+      "max_deg": -35.26019329021875,
+      "mean_abs_deg": 43.41821689984196
+    }
+  },
+  "right_shoulder_roll_joint": {
+    "original": {
+      "min_deg": -36.594366958920766,
+      "max_deg": 31.17898132164355,
+      "mean_abs_deg": 21.944841147808862
+    },
+    "lowered_10cm": {
+      "min_deg": -27.936399098949693,
+      "max_deg": 29.206768860215504,
+      "mean_abs_deg": 21.60539660531223
+    },
+    "lowered_20cm_left_10cm": {
+      "min_deg": -41.31870220523046,
+      "max_deg": 15.672260270260285,
+      "mean_abs_deg": 17.07692306880422
+    }
+  },
+  "right_shoulder_yaw_joint": {
+    "original": {
+      "min_deg": -43.86994698311761,
+      "max_deg": 4.462099966103749,
+      "mean_abs_deg": 27.53844458359968
+    },
+    "lowered_10cm": {
+      "min_deg": -36.2128870855511,
+      "max_deg": 1.6296624216202353,
+      "mean_abs_deg": 22.42432013738762
+    },
+    "lowered_20cm_left_10cm": {
+      "min_deg": -30.945875055985848,
+      "max_deg": -0.20137797763453877,
+      "mean_abs_deg": 20.5778945000224
+    }
+  },
+  "right_elbow_joint": {
+    "original": {
+      "min_deg": 36.465370534252216,
+      "max_deg": 73.07821500476057,
+      "mean_abs_deg": 54.383948184852905
+    },
+    "lowered_10cm": {
+      "min_deg": 35.785772706388634,
+      "max_deg": 68.81521251402735,
+      "mean_abs_deg": 50.69060253602237
+    },
+    "lowered_20cm_left_10cm": {
+      "min_deg": 38.80131481627342,
+      "max_deg": 64.67253398818481,
+      "mean_abs_deg": 49.98997849910878
+    }
+  },
+  "right_wrist_roll_joint": {
+    "original": {
+      "min_deg": -41.387208127707,
+      "max_deg": -2.706989393496077,
+      "mean_abs_deg": 18.31849772881347
+    },
+    "lowered_10cm": {
+      "min_deg": -40.96389590520493,
+      "max_deg": -5.985264602264344,
+      "mean_abs_deg": 21.487373230424698
+    },
+    "lowered_20cm_left_10cm": {
+      "min_deg": -42.150363372990526,
+      "max_deg": -1.8514323281107348,
+      "mean_abs_deg": 22.960875765687856
+    }
+  },
+  "right_wrist_pitch_joint": {
+    "original": {
+      "min_deg": -1.5047246564954482,
+      "max_deg": 55.93655850679843,
+      "mean_abs_deg": 34.16409767677495
+    },
+    "lowered_10cm": {
+      "min_deg": -16.865964974137892,
+      "max_deg": 54.67296935307301,
+      "mean_abs_deg": 24.414859555636895
+    },
+    "lowered_20cm_left_10cm": {
+      "min_deg": -19.833500861237482,
+      "max_deg": 36.24884996011626,
+      "mean_abs_deg": 13.841703048609743
+    }
+  },
+  "right_wrist_yaw_joint": {
+    "original": {
+      "min_deg": -78.93565950109416,
+      "max_deg": 25.494756822589146,
+      "mean_abs_deg": 53.5804025575729
+    },
+    "lowered_10cm": {
+      "min_deg": -74.81737167182354,
+      "max_deg": 6.090067207200068,
+      "mean_abs_deg": 46.55850154306296
+    },
+    "lowered_20cm_left_10cm": {
+      "min_deg": -56.00530538740641,
+      "max_deg": 13.553875223877359,
+      "mean_abs_deg": 33.509786201973554
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "status": "observer_complete",
+  "mode": "observe_only",
+  "fresh_physics_requested": true,
+  "physics_source": "/home/yujia/yuzhen/REGRIND/outputs/visualization/small_table/astra_observer_round1_retry1/physics",
+  "motion_modified": false,
+  "model_actions_executed": 0,
+  "budget": {
+    "api_calls": 1,
+    "total_tokens": 12560,
+    "cost_usd": 0.22356,
+    "cost_status": "configured_prices",
+    "sim_time_s": 5.333333333333333,
+    "wall_time_s": 52.93361139297485,
+    "blocked": false
+  }
+}

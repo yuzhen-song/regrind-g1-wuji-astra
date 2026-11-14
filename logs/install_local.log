@@ -1,0 +1,718 @@
+Processing ./vendor/wheels/nvidia_cuda_nvrtc_cu12-12.8.61-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl (from -r /home/yujia/yuzhen/REGRIND/.runtime/cuda_wheels.txt (line 1))
+Processing ./vendor/wheels/nvidia_cuda_runtime_cu12-12.8.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from -r /home/yujia/yuzhen/REGRIND/.runtime/cuda_wheels.txt (line 2))
+Processing ./vendor/wheels/nvidia_cuda_cupti_cu12-12.8.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from -r /home/yujia/yuzhen/REGRIND/.runtime/cuda_wheels.txt (line 3))
+Processing ./vendor/wheels/nvidia_cudnn_cu12-9.7.1.26-py3-none-manylinux_2_27_x86_64.whl (from -r /home/yujia/yuzhen/REGRIND/.runtime/cuda_wheels.txt (line 4))
+Processing ./vendor/wheels/nvidia_cublas_cu12-12.8.3.14-py3-none-manylinux_2_27_x86_64.whl (from -r /home/yujia/yuzhen/REGRIND/.runtime/cuda_wheels.txt (line 5))
+Processing ./vendor/wheels/nvidia_cufft_cu12-11.3.3.41-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from -r /home/yujia/yuzhen/REGRIND/.runtime/cuda_wheels.txt (line 6))
+Processing ./vendor/wheels/nvidia_curand_cu12-10.3.9.55-py3-none-manylinux_2_27_x86_64.whl (from -r /home/yujia/yuzhen/REGRIND/.runtime/cuda_wheels.txt (line 7))
+Processing ./vendor/wheels/nvidia_cusolver_cu12-11.7.2.55-py3-none-manylinux_2_27_x86_64.whl (from -r /home/yujia/yuzhen/REGRIND/.runtime/cuda_wheels.txt (line 8))
+Processing ./vendor/wheels/nvidia_cusparse_cu12-12.5.7.53-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from -r /home/yujia/yuzhen/REGRIND/.runtime/cuda_wheels.txt (line 9))
+Processing ./vendor/wheels/nvidia_cusparselt_cu12-0.6.3-py3-none-manylinux2014_x86_64.whl (from -r /home/yujia/yuzhen/REGRIND/.runtime/cuda_wheels.txt (line 10))
+Processing ./vendor/wheels/nvidia_nccl_cu12-2.26.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from -r /home/yujia/yuzhen/REGRIND/.runtime/cuda_wheels.txt (line 11))
+Processing ./vendor/wheels/nvidia_nvtx_cu12-12.8.55-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from -r /home/yujia/yuzhen/REGRIND/.runtime/cuda_wheels.txt (line 12))
+Processing ./vendor/wheels/nvidia_nvjitlink_cu12-12.8.61-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl (from -r /home/yujia/yuzhen/REGRIND/.runtime/cuda_wheels.txt (line 13))
+Processing ./vendor/wheels/nvidia_cufile_cu12-1.13.0.11-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from -r /home/yujia/yuzhen/REGRIND/.runtime/cuda_wheels.txt (line 14))
+Processing ./vendor/wheels/triton-3.3.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from -r /home/yujia/yuzhen/REGRIND/.runtime/cuda_wheels.txt (line 15))
+Processing ./vendor/wheels/torch-2.7.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl (from -r /home/yujia/yuzhen/REGRIND/.runtime/cuda_wheels.txt (line 16))
+Processing ./vendor/wheels/torchvision-0.22.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl (from -r /home/yujia/yuzhen/REGRIND/.runtime/cuda_wheels.txt (line 17))
+Processing ./vendor/wheels/torchaudio-2.7.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl (from -r /home/yujia/yuzhen/REGRIND/.runtime/cuda_wheels.txt (line 18))
+nvidia-cuda-nvrtc-cu12 is already installed with the same version as the provided wheel. Use --force-reinstall to force an installation of the wheel.
+nvidia-cuda-runtime-cu12 is already installed with the same version as the provided wheel. Use --force-reinstall to force an installation of the wheel.
+nvidia-cuda-cupti-cu12 is already installed with the same version as the provided wheel. Use --force-reinstall to force an installation of the wheel.
+nvidia-cudnn-cu12 is already installed with the same version as the provided wheel. Use --force-reinstall to force an installation of the wheel.
+nvidia-cublas-cu12 is already installed with the same version as the provided wheel. Use --force-reinstall to force an installation of the wheel.
+nvidia-cufft-cu12 is already installed with the same version as the provided wheel. Use --force-reinstall to force an installation of the wheel.
+nvidia-curand-cu12 is already installed with the same version as the provided wheel. Use --force-reinstall to force an installation of the wheel.
+nvidia-cusolver-cu12 is already installed with the same version as the provided wheel. Use --force-reinstall to force an installation of the wheel.
+nvidia-cusparse-cu12 is already installed with the same version as the provided wheel. Use --force-reinstall to force an installation of the wheel.
+nvidia-cusparselt-cu12 is already installed with the same version as the provided wheel. Use --force-reinstall to force an installation of the wheel.
+nvidia-nccl-cu12 is already installed with the same version as the provided wheel. Use --force-reinstall to force an installation of the wheel.
+nvidia-nvtx-cu12 is already installed with the same version as the provided wheel. Use --force-reinstall to force an installation of the wheel.
+nvidia-nvjitlink-cu12 is already installed with the same version as the provided wheel. Use --force-reinstall to force an installation of the wheel.
+nvidia-cufile-cu12 is already installed with the same version as the provided wheel. Use --force-reinstall to force an installation of the wheel.
+triton is already installed with the same version as the provided wheel. Use --force-reinstall to force an installation of the wheel.
+torch is already installed with the same version as the provided wheel. Use --force-reinstall to force an installation of the wheel.
+torchvision is already installed with the same version as the provided wheel. Use --force-reinstall to force an installation of the wheel.
+torchaudio is already installed with the same version as the provided wheel. Use --force-reinstall to force an installation of the wheel.
+Already downloaded isaacsim_extscache_kit-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl
+Already downloaded isaacsim_extscache_kit_sdk-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl
+Already downloaded isaacsim_extscache_physics-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl
+Processing ./vendor/wheels/isaacsim_extscache_kit-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl
+Processing ./vendor/wheels/isaacsim_extscache_kit_sdk-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl
+Processing ./vendor/wheels/isaacsim_extscache_physics-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl
+isaacsim-extscache-kit is already installed with the same version as the provided wheel. Use --force-reinstall to force an installation of the wheel.
+isaacsim-extscache-kit-sdk is already installed with the same version as the provided wheel. Use --force-reinstall to force an installation of the wheel.
+isaacsim-extscache-physics is already installed with the same version as the provided wheel. Use --force-reinstall to force an installation of the wheel.
+Requirement already satisfied: torch==2.7.0 in ./.venv/lib/python3.11/site-packages (2.7.0+cu128)
+Requirement already satisfied: torchvision==0.22.0 in ./.venv/lib/python3.11/site-packages (0.22.0+cu128)
+Requirement already satisfied: torchaudio==2.7.0 in ./.venv/lib/python3.11/site-packages (2.7.0+cu128)
+Requirement already satisfied: filelock in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (3.13.1)
+Requirement already satisfied: typing-extensions>=4.10.0 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (4.12.2)
+Requirement already satisfied: sympy>=1.13.3 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (1.13.3)
+Requirement already satisfied: networkx in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (3.3)
+Requirement already satisfied: jinja2 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (3.1.6)
+Requirement already satisfied: fsspec in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (2024.6.1)
+Requirement already satisfied: nvidia-cuda-nvrtc-cu12==12.8.61 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (12.8.61)
+Requirement already satisfied: nvidia-cuda-runtime-cu12==12.8.57 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (12.8.57)
+Requirement already satisfied: nvidia-cuda-cupti-cu12==12.8.57 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (12.8.57)
+Requirement already satisfied: nvidia-cudnn-cu12==9.7.1.26 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (9.7.1.26)
+Requirement already satisfied: nvidia-cublas-cu12==12.8.3.14 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (12.8.3.14)
+Requirement already satisfied: nvidia-cufft-cu12==11.3.3.41 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (11.3.3.41)
+Requirement already satisfied: nvidia-curand-cu12==10.3.9.55 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (10.3.9.55)
+Requirement already satisfied: nvidia-cusolver-cu12==11.7.2.55 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (11.7.2.55)
+Requirement already satisfied: nvidia-cusparse-cu12==12.5.7.53 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (12.5.7.53)
+Requirement already satisfied: nvidia-cusparselt-cu12==0.6.3 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (0.6.3)
+Requirement already satisfied: nvidia-nccl-cu12==2.26.2 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (2.26.2)
+Requirement already satisfied: nvidia-nvtx-cu12==12.8.55 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (12.8.55)
+Requirement already satisfied: nvidia-nvjitlink-cu12==12.8.61 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (12.8.61)
+Requirement already satisfied: nvidia-cufile-cu12==1.13.0.11 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (1.13.0.11)
+Requirement already satisfied: triton==3.3.0 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (3.3.0)
+Requirement already satisfied: numpy in ./.venv/lib/python3.11/site-packages (from torchvision==0.22.0) (1.26.0)
+Requirement already satisfied: pillow!=8.3.*,>=5.3.0 in ./.venv/lib/python3.11/site-packages (from torchvision==0.22.0) (11.3.0)
+Requirement already satisfied: setuptools>=40.8.0 in ./.venv/lib/python3.11/site-packages (from triton==3.3.0->torch==2.7.0) (80.10.2)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in ./.venv/lib/python3.11/site-packages (from sympy>=1.13.3->torch==2.7.0) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.0 in ./.venv/lib/python3.11/site-packages (from jinja2->torch==2.7.0) (2.1.3)
+Looking in indexes: https://pypi.org/simple, https://pypi.nvidia.com
+Looking in links: /home/yujia/yuzhen/REGRIND/vendor/wheels
+Requirement already satisfied: isaacsim==5.1.0 in ./.venv/lib/python3.11/site-packages (from isaacsim[all,extscache]==5.1.0) (5.1.0.0)
+Requirement already satisfied: isaacsim-kernel==5.1.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (5.1.0.0)
+Requirement already satisfied: aiohttp==3.11.11 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (3.11.11)
+Requirement already satisfied: pycares==4.8.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (4.8.0)
+Requirement already satisfied: aiodns==3.1.1 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (3.1.1)
+Requirement already satisfied: Pillow==11.3.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (11.3.0)
+Requirement already satisfied: toml==0.10.2 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (0.10.2)
+Requirement already satisfied: numpy==1.26.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (1.26.0)
+Requirement already satisfied: click==8.1.7 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (8.1.7)
+Requirement already satisfied: websockets==12.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (12.0)
+Requirement already satisfied: fastapi==0.115.7 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (0.115.7)
+Requirement already satisfied: attrs==25.1.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (25.1.0)
+Requirement already satisfied: multidict==6.1.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (6.1.0)
+Requirement already satisfied: async_timeout==5.0.1 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (5.0.1)
+Requirement already satisfied: yarl==1.18.3 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (1.18.3)
+Requirement already satisfied: idna==3.10 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (3.10)
+Requirement already satisfied: idna-ssl==1.1.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (1.1.0)
+Requirement already satisfied: typing_extensions==4.12.2 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (4.12.2)
+Requirement already satisfied: aiofiles==23.2.1 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (23.2.1)
+Requirement already satisfied: aiosignal==1.3.2 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (1.3.2)
+Requirement already satisfied: uvicorn==0.29.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (0.29.0)
+Requirement already satisfied: httptools==0.6.1 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (0.6.1)
+Requirement already satisfied: asteval==1.0.6 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (1.0.6)
+Requirement already satisfied: python-multipart==0.0.20 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (0.0.20)
+Requirement already satisfied: wrapt==1.16.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (1.16.0)
+Requirement already satisfied: aioitertools==0.11.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (0.11.0)
+Requirement already satisfied: coverage==7.4.4 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (7.4.4)
+Requirement already satisfied: watchdog==4.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (4.0.0)
+Requirement already satisfied: sentry-sdk==2.29.1 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (2.29.1)
+Requirement already satisfied: charset_normalizer==3.3.2 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (3.3.2)
+Requirement already satisfied: frozenlist==1.5.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (1.5.0)
+Requirement already satisfied: pytz==2024.1 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (2024.1)
+Requirement already satisfied: qrcode==7.4.2 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (7.4.2)
+Requirement already satisfied: Jinja2==3.1.6 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (3.1.6)
+Requirement already satisfied: aiohappyeyeballs==2.4.4 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (2.4.4)
+Requirement already satisfied: propcache==0.2.1 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (0.2.1)
+Requirement already satisfied: psutil==5.9.8 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (5.9.8)
+Requirement already satisfied: requests==2.32.3 in ./.venv/lib/python3.11/site-packages (from isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (2.32.3)
+Requirement already satisfied: starlette<0.46.0,>=0.40.0 in ./.venv/lib/python3.11/site-packages (from fastapi==0.115.7->isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (0.45.3)
+Requirement already satisfied: pydantic!=1.8,!=1.8.1,!=2.0.0,!=2.0.1,!=2.1.0,<3.0.0,>=1.7.4 in ./.venv/lib/python3.11/site-packages (from fastapi==0.115.7->isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (2.11.10)
+Requirement already satisfied: isaacsim-extscache-kit==5.1.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim[all,extscache]==5.1.0) (5.1.0.0)
+Requirement already satisfied: isaacsim-extscache-kit-sdk==5.1.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim[all,extscache]==5.1.0) (5.1.0.0)
+Requirement already satisfied: isaacsim-extscache-physics==5.1.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim[all,extscache]==5.1.0) (5.1.0.0)
+Requirement already satisfied: isaacsim-app==5.1.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim[all,extscache]==5.1.0) (5.1.0.0)
+Requirement already satisfied: isaacsim-asset==5.1.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim[all,extscache]==5.1.0) (5.1.0.0)
+Requirement already satisfied: isaacsim-benchmark==5.1.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim[all,extscache]==5.1.0) (5.1.0.0)
+Requirement already satisfied: isaacsim-code-editor==5.1.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim[all,extscache]==5.1.0) (5.1.0.0)
+Requirement already satisfied: isaacsim-core==5.1.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim[all,extscache]==5.1.0) (5.1.0.0)
+Requirement already satisfied: isaacsim-cortex==5.1.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim[all,extscache]==5.1.0) (5.1.0.0)
+Requirement already satisfied: isaacsim-example==5.1.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim[all,extscache]==5.1.0) (5.1.0.0)
+Requirement already satisfied: isaacsim-gui==5.1.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim[all,extscache]==5.1.0) (5.1.0.0)
+Requirement already satisfied: isaacsim-replicator==5.1.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim[all,extscache]==5.1.0) (5.1.0.0)
+Requirement already satisfied: isaacsim-rl==5.1.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim[all,extscache]==5.1.0) (5.1.0.0)
+Requirement already satisfied: isaacsim-robot==5.1.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim[all,extscache]==5.1.0) (5.1.0.0)
+Requirement already satisfied: isaacsim-robot-motion==5.1.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim[all,extscache]==5.1.0) (5.1.0.0)
+Requirement already satisfied: isaacsim-robot-setup==5.1.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim[all,extscache]==5.1.0) (5.1.0.0)
+Requirement already satisfied: isaacsim-ros1==5.1.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim[all,extscache]==5.1.0) (5.1.0.0)
+Requirement already satisfied: isaacsim-ros2==5.1.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim[all,extscache]==5.1.0) (5.1.0.0)
+Requirement already satisfied: isaacsim-sensor==5.1.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim[all,extscache]==5.1.0) (5.1.0.0)
+Requirement already satisfied: isaacsim-storage==5.1.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim[all,extscache]==5.1.0) (5.1.0.0)
+Requirement already satisfied: isaacsim-template==5.1.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim[all,extscache]==5.1.0) (5.1.0.0)
+Requirement already satisfied: isaacsim-test==5.1.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim[all,extscache]==5.1.0) (5.1.0.0)
+Requirement already satisfied: isaacsim-utils==5.1.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim[all,extscache]==5.1.0) (5.1.0.0)
+Requirement already satisfied: numba==0.59.1 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (0.59.1)
+Requirement already satisfied: llvmlite==0.42.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (0.42.0)
+Requirement already satisfied: nest_asyncio==1.5.6 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (1.5.6)
+Requirement already satisfied: markupsafe==2.1.3 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (2.1.3)
+Requirement already satisfied: matplotlib==3.10.3 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (3.10.3)
+Requirement already satisfied: contourpy==1.3.1 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (1.3.1)
+Requirement already satisfied: fonttools==4.55.3 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (4.55.3)
+Requirement already satisfied: pyparsing==3.0.9 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (3.0.9)
+Requirement already satisfied: cycler==0.11.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (0.11.0)
+Requirement already satisfied: kiwisolver==1.4.4 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (1.4.4)
+Requirement already satisfied: pint==0.20.1 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (0.20.1)
+Requirement already satisfied: packaging==23.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (23.0)
+Requirement already satisfied: gunicorn==23.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (23.0.0)
+Requirement already satisfied: osqp==0.6.7.post3 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (0.6.7.post3)
+Requirement already satisfied: qdldl==0.1.7.post5 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (0.1.7.post5)
+Requirement already satisfied: tornado==6.5.1 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (6.5.1)
+Requirement already satisfied: pyperclip==1.8.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (1.8.0)
+Requirement already satisfied: python-dateutil==2.9.0.post0 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (2.9.0.post0)
+Requirement already satisfied: six==1.17.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (1.17.0)
+Requirement already satisfied: imageio==2.37.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (2.37.0)
+Requirement already satisfied: scipy==1.15.3 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (1.15.3)
+Requirement already satisfied: pyyaml==6.0.2 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (6.0.2)
+Requirement already satisfied: opencv-python-headless==4.11.0.86 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (4.11.0.86)
+Requirement already satisfied: trimesh==4.5.1 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (4.5.1)
+Requirement already satisfied: rtree==1.3.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (1.3.0)
+Requirement already satisfied: aioboto3==15.1.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (15.1.0)
+Requirement already satisfied: aiobotocore==2.24.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (2.24.0)
+Requirement already satisfied: boto3==1.39.11 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (1.39.11)
+Requirement already satisfied: botocore==1.39.11 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (1.39.11)
+Requirement already satisfied: awscrt==0.23.8 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (0.23.8)
+Requirement already satisfied: s3transfer==0.13.1 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (0.13.1)
+Requirement already satisfied: azure-storage-blob==12.17.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (12.17.0)
+Requirement already satisfied: azure-identity==1.13.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (1.13.0)
+Requirement already satisfied: oauthlib==3.2.2 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (3.2.2)
+Requirement already satisfied: requests-oauthlib==1.3.1 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (1.3.1)
+Requirement already satisfied: isodate==0.6.1 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (0.6.1)
+Requirement already satisfied: cryptography==44.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (44.0.0)
+Requirement already satisfied: azure-core==1.28.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (1.28.0)
+Requirement already satisfied: msal==1.27.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (1.27.0)
+Requirement already satisfied: msal-extensions==1.0.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (1.0.0)
+Requirement already satisfied: portalocker==2.7.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (2.7.0)
+Requirement already satisfied: jmespath==1.0.1 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (1.0.1)
+Requirement already satisfied: torch==2.7.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (2.7.0+cu128)
+Requirement already satisfied: torchvision==0.22.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (0.22.0+cu128)
+Requirement already satisfied: torchaudio==2.7.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (2.7.0+cu128)
+Requirement already satisfied: filelock==3.13.1 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (3.13.1)
+Requirement already satisfied: fsspec==2024.6.1 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (2024.6.1)
+Requirement already satisfied: mpmath==1.3.0 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (1.3.0)
+Requirement already satisfied: networkx==3.3 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (3.3)
+Requirement already satisfied: sympy==1.13.3 in ./.venv/lib/python3.11/site-packages (from isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (1.13.3)
+Requirement already satisfied: urllib3!=2.2.0,<3,>=1.25.4 in ./.venv/lib/python3.11/site-packages (from botocore==1.39.11->isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (2.8.0)
+Requirement already satisfied: PyJWT<3,>=1.0.0 in ./.venv/lib/python3.11/site-packages (from PyJWT[crypto]<3,>=1.0.0->msal==1.27.0->isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (2.15.1)
+Requirement already satisfied: cffi>=1.12 in ./.venv/lib/python3.11/site-packages (from cryptography==44.0.0->isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (2.1.1)
+Requirement already satisfied: certifi>=2017.4.17 in ./.venv/lib/python3.11/site-packages (from requests==2.32.3->isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (2026.7.22)
+Requirement already satisfied: pypng in ./.venv/lib/python3.11/site-packages (from qrcode==7.4.2->isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (0.20220715.0)
+Requirement already satisfied: nvidia-cuda-nvrtc-cu12==12.8.61 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0->isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (12.8.61)
+Requirement already satisfied: nvidia-cuda-runtime-cu12==12.8.57 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0->isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (12.8.57)
+Requirement already satisfied: nvidia-cuda-cupti-cu12==12.8.57 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0->isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (12.8.57)
+Requirement already satisfied: nvidia-cudnn-cu12==9.7.1.26 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0->isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (9.7.1.26)
+Requirement already satisfied: nvidia-cublas-cu12==12.8.3.14 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0->isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (12.8.3.14)
+Requirement already satisfied: nvidia-cufft-cu12==11.3.3.41 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0->isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (11.3.3.41)
+Requirement already satisfied: nvidia-curand-cu12==10.3.9.55 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0->isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (10.3.9.55)
+Requirement already satisfied: nvidia-cusolver-cu12==11.7.2.55 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0->isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (11.7.2.55)
+Requirement already satisfied: nvidia-cusparse-cu12==12.5.7.53 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0->isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (12.5.7.53)
+Requirement already satisfied: nvidia-cusparselt-cu12==0.6.3 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0->isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (0.6.3)
+Requirement already satisfied: nvidia-nccl-cu12==2.26.2 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0->isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (2.26.2)
+Requirement already satisfied: nvidia-nvtx-cu12==12.8.55 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0->isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (12.8.55)
+Requirement already satisfied: nvidia-nvjitlink-cu12==12.8.61 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0->isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (12.8.61)
+Requirement already satisfied: nvidia-cufile-cu12==1.13.0.11 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0->isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (1.13.0.11)
+Requirement already satisfied: triton==3.3.0 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0->isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (3.3.0)
+Requirement already satisfied: setuptools>=40.8.0 in ./.venv/lib/python3.11/site-packages (from triton==3.3.0->torch==2.7.0->isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (80.10.2)
+Requirement already satisfied: h11>=0.8 in ./.venv/lib/python3.11/site-packages (from uvicorn==0.29.0->isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (0.16.0)
+Requirement already satisfied: annotated-types>=0.6.0 in ./.venv/lib/python3.11/site-packages (from pydantic!=1.8,!=1.8.1,!=2.0.0,!=2.0.1,!=2.1.0,<3.0.0,>=1.7.4->fastapi==0.115.7->isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (0.8.0)
+Requirement already satisfied: pydantic-core==2.33.2 in ./.venv/lib/python3.11/site-packages (from pydantic!=1.8,!=1.8.1,!=2.0.0,!=2.0.1,!=2.1.0,<3.0.0,>=1.7.4->fastapi==0.115.7->isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (2.33.2)
+Requirement already satisfied: typing-inspection>=0.4.0 in ./.venv/lib/python3.11/site-packages (from pydantic!=1.8,!=1.8.1,!=2.0.0,!=2.0.1,!=2.1.0,<3.0.0,>=1.7.4->fastapi==0.115.7->isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (0.4.2)
+Requirement already satisfied: anyio<5,>=3.6.2 in ./.venv/lib/python3.11/site-packages (from starlette<0.46.0,>=0.40.0->fastapi==0.115.7->isaacsim-kernel==5.1.0.0->isaacsim==5.1.0->isaacsim[all,extscache]==5.1.0) (4.14.2)
+Requirement already satisfied: pycparser in ./.venv/lib/python3.11/site-packages (from cffi>=1.12->cryptography==44.0.0->isaacsim-core==5.1.0.0->isaacsim[all,extscache]==5.1.0) (3.1)
+Obtaining file:///home/yujia/yuzhen/REGRIND/vendor/IsaacLab/source/isaaclab
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Obtaining file:///home/yujia/yuzhen/REGRIND/vendor/IsaacLab/source/isaaclab_assets
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Obtaining file:///home/yujia/yuzhen/REGRIND/vendor/IsaacLab/source/isaaclab_tasks
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Obtaining file:///home/yujia/yuzhen/REGRIND/vendor/IsaacLab/source/isaaclab_rl
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Obtaining file:///home/yujia/yuzhen/REGRIND/source/regrind
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Requirement already satisfied: torch==2.7.0 in ./.venv/lib/python3.11/site-packages (2.7.0+cu128)
+Requirement already satisfied: torchvision==0.22.0 in ./.venv/lib/python3.11/site-packages (0.22.0+cu128)
+Requirement already satisfied: setuptools<81 in ./.venv/lib/python3.11/site-packages (80.10.2)
+Requirement already satisfied: imageio-ffmpeg in ./.venv/lib/python3.11/site-packages (0.6.0)
+Requirement already satisfied: numpy<2 in ./.venv/lib/python3.11/site-packages (from isaaclab==0.47.2) (1.26.0)
+Collecting onnx>=1.18.0 (from isaaclab==0.47.2)
+  Using cached onnx-1.23.2-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (8.7 kB)
+Collecting prettytable==3.3.0 (from isaaclab==0.47.2)
+  Using cached prettytable-3.3.0-py3-none-any.whl.metadata (24 kB)
+Requirement already satisfied: toml in ./.venv/lib/python3.11/site-packages (from isaaclab==0.47.2) (0.10.2)
+Collecting hidapi==0.14.0.post2 (from isaaclab==0.47.2)
+  Using cached hidapi-0.14.0.post2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (3.6 kB)
+Collecting gymnasium==1.2.0 (from isaaclab==0.47.2)
+  Using cached gymnasium-1.2.0-py3-none-any.whl.metadata (9.9 kB)
+Requirement already satisfied: trimesh in ./.venv/lib/python3.11/site-packages (from isaaclab==0.47.2) (4.5.1)
+Collecting pyglet<2 (from isaaclab==0.47.2)
+  Using cached pyglet-1.5.31-py3-none-any.whl.metadata (7.6 kB)
+Collecting transformers (from isaaclab==0.47.2)
+  Using cached transformers-5.19.0-py3-none-any.whl.metadata (32 kB)
+Collecting einops (from isaaclab==0.47.2)
+  Using cached einops-0.8.2-py3-none-any.whl.metadata (13 kB)
+Collecting warp-lang (from isaaclab==0.47.2)
+  Using cached warp_lang-1.18.0-py3-none-manylinux_2_28_x86_64.whl.metadata (26 kB)
+Requirement already satisfied: pillow==11.3.0 in ./.venv/lib/python3.11/site-packages (from isaaclab==0.47.2) (11.3.0)
+Requirement already satisfied: starlette==0.45.3 in ./.venv/lib/python3.11/site-packages (from isaaclab==0.47.2) (0.45.3)
+Collecting pytest (from isaaclab==0.47.2)
+  Using cached pytest-9.1.1-py3-none-any.whl.metadata (7.6 kB)
+Collecting pytest-mock (from isaaclab==0.47.2)
+  Using cached pytest_mock-3.16.0-py3-none-any.whl.metadata (3.9 kB)
+Collecting junitparser (from isaaclab==0.47.2)
+  Using cached junitparser-5.0.3-py3-none-any.whl.metadata (9.6 kB)
+Collecting flatdict==4.0.1 (from isaaclab==0.47.2)
+  Using cached flatdict-4.0.1.tar.gz (8.3 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting flaky (from isaaclab==0.47.2)
+  Downloading flaky-3.8.1-py2.py3-none-any.whl.metadata (7.4 kB)
+Collecting pin-pink==3.1.0 (from isaaclab==0.47.2)
+  Downloading pin_pink-3.1.0-py3-none-any.whl.metadata (11 kB)
+Collecting dex-retargeting==0.4.6 (from isaaclab==0.47.2)
+  Downloading dex_retargeting-0.4.6-py3-none-any.whl.metadata (6.6 kB)
+Collecting protobuf!=5.26.0,>=4.25.8 (from isaaclab_tasks==0.11.6)
+  Downloading protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl.metadata (595 bytes)
+Collecting tensorboard (from isaaclab_tasks==0.11.6)
+  Downloading tensorboard-2.21.0-py3-none-any.whl.metadata (1.8 kB)
+Requirement already satisfied: numba in ./.venv/lib/python3.11/site-packages (from isaaclab_tasks==0.11.6) (0.59.1)
+Collecting hydra-core (from isaaclab_rl==0.4.4)
+  Downloading hydra_core-1.3.7-py3-none-any.whl.metadata (5.7 kB)
+Requirement already satisfied: h5py in ./.venv/lib/python3.11/site-packages (from isaaclab_rl==0.4.4) (3.16.0)
+Collecting moviepy (from isaaclab_rl==0.4.4)
+  Downloading moviepy-2.2.1-py3-none-any.whl.metadata (6.9 kB)
+Requirement already satisfied: packaging<24 in ./.venv/lib/python3.11/site-packages (from isaaclab_rl==0.4.4) (23.0)
+Requirement already satisfied: psutil in ./.venv/lib/python3.11/site-packages (from regrind==0.1.0) (5.9.8)
+Collecting wandb==0.21.1 (from regrind==0.1.0)
+  Downloading wandb-0.21.1-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (10 kB)
+Collecting git-lfs (from regrind==0.1.0)
+  Downloading git_lfs-1.6-py2.py3-none-any.whl.metadata (1.2 kB)
+Collecting rsl-rl-lib==3.0.1 (from isaaclab_rl==0.4.4)
+  Downloading rsl_rl_lib-3.0.1-py3-none-any.whl.metadata (5.4 kB)
+Collecting onnxscript>=0.5 (from isaaclab_rl==0.4.4)
+  Downloading onnxscript-0.7.2-py3-none-any.whl.metadata (13 kB)
+Requirement already satisfied: filelock in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (3.13.1)
+Requirement already satisfied: typing-extensions>=4.10.0 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (4.12.2)
+Requirement already satisfied: sympy>=1.13.3 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (1.13.3)
+Requirement already satisfied: networkx in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (3.3)
+Requirement already satisfied: jinja2 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (3.1.6)
+Requirement already satisfied: fsspec in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (2024.6.1)
+Requirement already satisfied: nvidia-cuda-nvrtc-cu12==12.8.61 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (12.8.61)
+Requirement already satisfied: nvidia-cuda-runtime-cu12==12.8.57 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (12.8.57)
+Requirement already satisfied: nvidia-cuda-cupti-cu12==12.8.57 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (12.8.57)
+Requirement already satisfied: nvidia-cudnn-cu12==9.7.1.26 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (9.7.1.26)
+Requirement already satisfied: nvidia-cublas-cu12==12.8.3.14 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (12.8.3.14)
+Requirement already satisfied: nvidia-cufft-cu12==11.3.3.41 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (11.3.3.41)
+Requirement already satisfied: nvidia-curand-cu12==10.3.9.55 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (10.3.9.55)
+Requirement already satisfied: nvidia-cusolver-cu12==11.7.2.55 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (11.7.2.55)
+Requirement already satisfied: nvidia-cusparse-cu12==12.5.7.53 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (12.5.7.53)
+Requirement already satisfied: nvidia-cusparselt-cu12==0.6.3 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (0.6.3)
+Requirement already satisfied: nvidia-nccl-cu12==2.26.2 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (2.26.2)
+Requirement already satisfied: nvidia-nvtx-cu12==12.8.55 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (12.8.55)
+Requirement already satisfied: nvidia-nvjitlink-cu12==12.8.61 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (12.8.61)
+Requirement already satisfied: nvidia-cufile-cu12==1.13.0.11 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (1.13.0.11)
+Requirement already satisfied: triton==3.3.0 in ./.venv/lib/python3.11/site-packages (from torch==2.7.0) (3.3.0)
+Collecting pytransform3d>=3.5.0 (from dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading pytransform3d-3.17.0-py3-none-any.whl.metadata (10 kB)
+Collecting pin>=2.7.0 (from dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading pin-4.1.0-0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (26 kB)
+Collecting nlopt<2.8.0,>=2.6.1 (from dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading nlopt-2.7.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.0 kB)
+Collecting anytree>=2.12.0 (from dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading anytree-2.13.0-py3-none-any.whl.metadata (8.0 kB)
+Requirement already satisfied: pyyaml>=6.0.0 in ./.venv/lib/python3.11/site-packages (from dex-retargeting==0.4.6->isaaclab==0.47.2) (6.0.2)
+Collecting lxml>=5.2.2 (from dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading lxml-6.1.3-cp311-cp311-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (3.3 kB)
+Collecting cloudpickle>=1.2.0 (from gymnasium==1.2.0->isaaclab==0.47.2)
+  Downloading cloudpickle-3.1.2-py3-none-any.whl.metadata (7.1 kB)
+Collecting farama-notifications>=0.0.1 (from gymnasium==1.2.0->isaaclab==0.47.2)
+  Downloading farama_notifications-0.0.6-py3-none-any.whl.metadata (729 bytes)
+Collecting loop-rate-limiters>=0.1.0 (from pin-pink==3.1.0->isaaclab==0.47.2)
+  Downloading loop_rate_limiters-1.2.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting qpsolvers>=4.3.1 (from pin-pink==3.1.0->isaaclab==0.47.2)
+  Downloading qpsolvers-4.13.0-py3-none-any.whl.metadata (14 kB)
+Collecting quadprog>=0.1.11 (from pin-pink==3.1.0->isaaclab==0.47.2)
+  Downloading quadprog-0.1.13-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (1.2 kB)
+Collecting wcwidth (from prettytable==3.3.0->isaaclab==0.47.2)
+  Downloading wcwidth-0.9.2-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (23 kB)
+Collecting tensordict>=0.7.0 (from rsl-rl-lib==3.0.1->isaaclab_rl==0.4.4)
+  Downloading tensordict-0.14.3-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (13 kB)
+Collecting GitPython (from rsl-rl-lib==3.0.1->isaaclab_rl==0.4.4)
+  Downloading gitpython-3.2.0-py3-none-any.whl.metadata (13 kB)
+Requirement already satisfied: anyio<5,>=3.6.2 in ./.venv/lib/python3.11/site-packages (from starlette==0.45.3->isaaclab==0.47.2) (4.14.2)
+Requirement already satisfied: click!=8.0.0,>=7.1 in ./.venv/lib/python3.11/site-packages (from wandb==0.21.1->regrind==0.1.0) (8.1.7)
+Collecting platformdirs (from wandb==0.21.1->regrind==0.1.0)
+  Downloading platformdirs-4.12.4-py3-none-any.whl.metadata (5.5 kB)
+Collecting protobuf!=5.26.0,>=4.25.8 (from isaaclab_tasks==0.11.6)
+  Downloading protobuf-6.33.6-cp39-abi3-manylinux2014_x86_64.whl.metadata (593 bytes)
+Requirement already satisfied: pydantic<3 in ./.venv/lib/python3.11/site-packages (from wandb==0.21.1->regrind==0.1.0) (2.11.10)
+Requirement already satisfied: requests<3,>=2.0.0 in ./.venv/lib/python3.11/site-packages (from wandb==0.21.1->regrind==0.1.0) (2.32.3)
+Requirement already satisfied: sentry-sdk>=2.0.0 in ./.venv/lib/python3.11/site-packages (from wandb==0.21.1->regrind==0.1.0) (2.29.1)
+Requirement already satisfied: idna>=2.8 in ./.venv/lib/python3.11/site-packages (from anyio<5,>=3.6.2->starlette==0.45.3->isaaclab==0.47.2) (3.10)
+Requirement already satisfied: annotated-types>=0.6.0 in ./.venv/lib/python3.11/site-packages (from pydantic<3->wandb==0.21.1->regrind==0.1.0) (0.8.0)
+Requirement already satisfied: pydantic-core==2.33.2 in ./.venv/lib/python3.11/site-packages (from pydantic<3->wandb==0.21.1->regrind==0.1.0) (2.33.2)
+Requirement already satisfied: typing-inspection>=0.4.0 in ./.venv/lib/python3.11/site-packages (from pydantic<3->wandb==0.21.1->regrind==0.1.0) (0.4.2)
+Requirement already satisfied: charset-normalizer<4,>=2 in ./.venv/lib/python3.11/site-packages (from requests<3,>=2.0.0->wandb==0.21.1->regrind==0.1.0) (3.3.2)
+Requirement already satisfied: urllib3<3,>=1.21.1 in ./.venv/lib/python3.11/site-packages (from requests<3,>=2.0.0->wandb==0.21.1->regrind==0.1.0) (2.8.0)
+Requirement already satisfied: certifi>=2017.4.17 in ./.venv/lib/python3.11/site-packages (from requests<3,>=2.0.0->wandb==0.21.1->regrind==0.1.0) (2026.7.22)
+Collecting gitdb<5,>=4.0.1 (from GitPython->rsl-rl-lib==3.0.1->isaaclab_rl==0.4.4)
+  Downloading gitdb-4.0.12-py3-none-any.whl.metadata (1.2 kB)
+Collecting smmap<6,>=3.0.1 (from gitdb<5,>=4.0.1->GitPython->rsl-rl-lib==3.0.1->isaaclab_rl==0.4.4)
+  Downloading smmap-5.0.3-py3-none-any.whl.metadata (4.6 kB)
+Collecting ml_dtypes>=0.5.4 (from onnx>=1.18.0->isaaclab==0.47.2)
+  Downloading ml_dtypes-0.6.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (8.8 kB)
+INFO: pip is looking at multiple versions of ml-dtypes to determine which version is compatible with other requirements. This could take a while.
+  Downloading ml_dtypes-0.5.4-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (8.9 kB)
+Collecting onnx_ir<2,>=0.1.16 (from onnxscript>=0.5->isaaclab_rl==0.4.4)
+  Downloading onnx_ir-1.0.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting cmeel (from pin>=2.7.0->dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading cmeel-0.61.0-py3-none-any.whl.metadata (4.8 kB)
+Collecting cmeel-boost~=1.90.0 (from pin>=2.7.0->dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading cmeel_boost-1.90.0-0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (823 bytes)
+Collecting cmeel-urdfdom>=6 (from pin>=2.7.0->dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading cmeel_urdfdom-6.0.0-0-py3-none-manylinux_2_28_x86_64.whl.metadata (10 kB)
+Collecting coal<4,>=3.0.3 (from pin>=2.7.0->dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading coal-3.0.3-0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (14 kB)
+Collecting libpinocchio==4.1.0 (from pin>=2.7.0->dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading libpinocchio-4.1.0-0-py3-none-manylinux_2_28_x86_64.whl.metadata (26 kB)
+Collecting libcoal<4,>=3.0.3 (from libpinocchio==4.1.0->pin>=2.7.0->dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading libcoal-3.0.3-0-py3-none-manylinux_2_28_x86_64.whl.metadata (14 kB)
+INFO: pip is looking at multiple versions of cmeel-boost to determine which version is compatible with other requirements. This could take a while.
+Collecting pin>=2.7.0 (from dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading pin-4.0.0-0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (26 kB)
+Collecting libpinocchio==4.0.0 (from pin>=2.7.0->dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading libpinocchio-4.0.0-0-py3-none-manylinux_2_28_x86_64.whl.metadata (26 kB)
+Collecting pin>=2.7.0 (from dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading pin-3.9.0-0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (24 kB)
+Collecting cmeel-boost~=1.89.0 (from pin>=2.7.0->dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading cmeel_boost-1.89.0-1-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (1.0 kB)
+Collecting libpinocchio==3.9.0 (from pin>=2.7.0->dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading libpinocchio-3.9.0-1-py3-none-manylinux_2_28_x86_64.whl.metadata (24 kB)
+Collecting pin>=2.7.0 (from dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading pin-3.8.0-0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (23 kB)
+Collecting libpinocchio==3.8.0 (from pin>=2.7.0->dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading libpinocchio-3.8.0-0-py3-none-manylinux_2_28_x86_64.whl.metadata (22 kB)
+Collecting pin>=2.7.0 (from dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading pin-3.7.0-0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (24 kB)
+Collecting cmeel-boost~=1.87.0 (from pin>=2.7.0->dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading cmeel_boost-1.87.0.1-0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (1.0 kB)
+Collecting pin>=2.7.0 (from dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading pin-3.4.0-0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (24 kB)
+Collecting coal-library<4,>=3 (from pin>=2.7.0->dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading coal_library-3.0.1-0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (14 kB)
+Collecting pin>=2.7.0 (from dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading pin-3.3.1-1-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (24 kB)
+Collecting cmeel-urdfdom<4,>=3.1.1.1 (from pin>=2.7.0->dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading cmeel_urdfdom-3.1.1.1-0-py3-none-manylinux_2_28_x86_64.whl.metadata (2.8 kB)
+Collecting pin>=2.7.0 (from dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading pin-2.7.0-2-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (20 kB)
+Collecting cmeel-boost~=1.83.0 (from pin>=2.7.0->dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading cmeel_boost-1.83.0-0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (1000 bytes)
+Collecting hpp-fcl<4,>=2.3.4 (from pin>=2.7.0->dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading hpp_fcl-2.4.4-3-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (5.8 kB)
+Collecting cmeel-console-bridge (from cmeel-urdfdom<4,>=3.1.1.1->pin>=2.7.0->dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading cmeel_console_bridge-1.0.2.3-0-py3-none-manylinux_2_28_x86_64.whl.metadata (1.0 kB)
+Collecting cmeel-tinyxml (from cmeel-urdfdom<4,>=3.1.1.1->pin>=2.7.0->dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading cmeel_tinyxml-2.6.2.3-0-py3-none-manylinux_2_28_x86_64.whl.metadata (389 bytes)
+Collecting cmeel-assimp<6,>=5.3.1 (from hpp-fcl<4,>=2.3.4->pin>=2.7.0->dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading cmeel_assimp-5.4.3.1-0-py3-none-manylinux_2_28_x86_64.whl.metadata (968 bytes)
+Collecting cmeel-octomap<2,>=1.9.8.2 (from hpp-fcl<4,>=2.3.4->pin>=2.7.0->dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading cmeel_octomap-1.10.0-5-py3-none-manylinux_2_28_x86_64.whl.metadata (983 bytes)
+Collecting cmeel-qhull<8.0.3,>=8.0.2.1 (from hpp-fcl<4,>=2.3.4->pin>=2.7.0->dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading cmeel_qhull-8.0.2.1-1-py3-none-manylinux_2_28_x86_64.whl.metadata (838 bytes)
+Collecting eigenpy<4,>=3.1 (from hpp-fcl<4,>=2.3.4->pin>=2.7.0->dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading eigenpy-3.13.0-0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (5.5 kB)
+Collecting cmeel-zlib (from cmeel-assimp<6,>=5.3.1->hpp-fcl<4,>=2.3.4->pin>=2.7.0->dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading cmeel_zlib-1.3.2-0-py3-none-manylinux_2_28_x86_64.whl.metadata (707 bytes)
+INFO: pip is looking at multiple versions of eigenpy to determine which version is compatible with other requirements. This could take a while.
+Collecting eigenpy<4,>=3.1 (from hpp-fcl<4,>=2.3.4->pin>=2.7.0->dex-retargeting==0.4.6->isaaclab==0.47.2)
+  Downloading eigenpy-3.12.0-1-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (5.5 kB)
+  Downloading eigenpy-3.10.3-0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (5.3 kB)
+  Downloading eigenpy-3.10.1-1-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (6.1 kB)
+  Downloading eigenpy-3.5.1-0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (5.0 kB)
+Requirement already satisfied: scipy in ./.venv/lib/python3.11/site-packages (from pytransform3d>=3.5.0->dex-retargeting==0.4.6->isaaclab==0.47.2) (1.15.3)
+Requirement already satisfied: matplotlib in ./.venv/lib/python3.11/site-packages (from pytransform3d>=3.5.0->dex-retargeting==0.4.6->isaaclab==0.47.2) (3.10.3)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in ./.venv/lib/python3.11/site-packages (from sympy>=1.13.3->torch==2.7.0) (1.3.0)
+Collecting importlib_metadata (from tensordict>=0.7.0->rsl-rl-lib==3.0.1->isaaclab_rl==0.4.4)
+  Downloading importlib_metadata-9.0.1-py3-none-any.whl.metadata (4.5 kB)
+Collecting orjson (from tensordict>=0.7.0->rsl-rl-lib==3.0.1->isaaclab_rl==0.4.4)
+  Downloading orjson-3.13.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (42 kB)
+Collecting pyvers<0.3.0,>=0.2.0 (from tensordict>=0.7.0->rsl-rl-lib==3.0.1->isaaclab_rl==0.4.4)
+  Downloading pyvers-0.2.3-py3-none-any.whl.metadata (5.8 kB)
+Collecting omegaconf<2.4,>=2.2 (from hydra-core->isaaclab_rl==0.4.4)
+  Downloading omegaconf-2.3.1-py3-none-any.whl.metadata (4.5 kB)
+Collecting antlr4-python3-runtime==4.9.* (from hydra-core->isaaclab_rl==0.4.4)
+  Downloading antlr4-python3-runtime-4.9.3.tar.gz (117 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting zipp>=3.20 (from importlib_metadata->tensordict>=0.7.0->rsl-rl-lib==3.0.1->isaaclab_rl==0.4.4)
+  Downloading zipp-4.1.1-py3-none-any.whl.metadata (3.6 kB)
+Requirement already satisfied: MarkupSafe>=2.0 in ./.venv/lib/python3.11/site-packages (from jinja2->torch==2.7.0) (2.1.3)
+Requirement already satisfied: contourpy>=1.0.1 in ./.venv/lib/python3.11/site-packages (from matplotlib->pytransform3d>=3.5.0->dex-retargeting==0.4.6->isaaclab==0.47.2) (1.3.1)
+Requirement already satisfied: cycler>=0.10 in ./.venv/lib/python3.11/site-packages (from matplotlib->pytransform3d>=3.5.0->dex-retargeting==0.4.6->isaaclab==0.47.2) (0.11.0)
+Requirement already satisfied: fonttools>=4.22.0 in ./.venv/lib/python3.11/site-packages (from matplotlib->pytransform3d>=3.5.0->dex-retargeting==0.4.6->isaaclab==0.47.2) (4.55.3)
+Requirement already satisfied: kiwisolver>=1.3.1 in ./.venv/lib/python3.11/site-packages (from matplotlib->pytransform3d>=3.5.0->dex-retargeting==0.4.6->isaaclab==0.47.2) (1.4.4)
+Requirement already satisfied: pyparsing>=2.3.1 in ./.venv/lib/python3.11/site-packages (from matplotlib->pytransform3d>=3.5.0->dex-retargeting==0.4.6->isaaclab==0.47.2) (3.0.9)
+Requirement already satisfied: python-dateutil>=2.7 in ./.venv/lib/python3.11/site-packages (from matplotlib->pytransform3d>=3.5.0->dex-retargeting==0.4.6->isaaclab==0.47.2) (2.9.0.post0)
+Requirement already satisfied: six>=1.5 in ./.venv/lib/python3.11/site-packages (from python-dateutil>=2.7->matplotlib->pytransform3d>=3.5.0->dex-retargeting==0.4.6->isaaclab==0.47.2) (1.17.0)
+Collecting decorator<6.0,>=4.0.2 (from moviepy->isaaclab_rl==0.4.4)
+  Downloading decorator-5.3.1-py3-none-any.whl.metadata (3.9 kB)
+Requirement already satisfied: imageio<3.0,>=2.5 in ./.venv/lib/python3.11/site-packages (from moviepy->isaaclab_rl==0.4.4) (2.37.0)
+Collecting proglog<=1.0.0 (from moviepy->isaaclab_rl==0.4.4)
+  Downloading proglog-0.1.12-py3-none-any.whl.metadata (794 bytes)
+Collecting python-dotenv>=0.10 (from moviepy->isaaclab_rl==0.4.4)
+  Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+Collecting tqdm (from proglog<=1.0.0->moviepy->isaaclab_rl==0.4.4)
+  Downloading tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)
+Requirement already satisfied: llvmlite<0.43,>=0.42.0dev0 in ./.venv/lib/python3.11/site-packages (from numba->isaaclab_tasks==0.11.6) (0.42.0)
+Collecting iniconfig>=1.0.1 (from pytest->isaaclab==0.47.2)
+  Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting pluggy<2,>=1.5 (from pytest->isaaclab==0.47.2)
+  Downloading pluggy-1.6.0-py3-none-any.whl.metadata (4.8 kB)
+Collecting pygments>=2.7.2 (from pytest->isaaclab==0.47.2)
+  Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting absl-py>=0.4 (from tensorboard->isaaclab_tasks==0.11.6)
+  Downloading absl_py-2.5.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting grpcio<2.0,>=1.74.0 (from tensorboard->isaaclab_tasks==0.11.6)
+  Downloading grpcio-1.84.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (3.8 kB)
+Collecting markdown>=2.6.8 (from tensorboard->isaaclab_tasks==0.11.6)
+  Downloading markdown-3.11-py3-none-any.whl.metadata (5.1 kB)
+Collecting tensorboard-data-server<0.8.0,>=0.7.0 (from tensorboard->isaaclab_tasks==0.11.6)
+  Downloading tensorboard_data_server-0.7.2-py3-none-manylinux_2_31_x86_64.whl.metadata (1.1 kB)
+Collecting werkzeug>=1.0.1 (from tensorboard->isaaclab_tasks==0.11.6)
+  Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+Collecting huggingface-hub<3.0,>=1.31.0 (from transformers->isaaclab==0.47.2)
+  Downloading huggingface_hub-2.2.0-py3-none-any.whl.metadata (16 kB)
+Collecting regex>=2025.10.22 (from transformers->isaaclab==0.47.2)
+  Downloading regex-2026.9.29-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (40 kB)
+Collecting tokenizers<0.24.0,>=0.23.1 (from transformers->isaaclab==0.47.2)
+  Downloading tokenizers-0.23.2-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (9.8 kB)
+Collecting typer (from transformers->isaaclab==0.47.2)
+  Downloading typer-0.27.3-py3-none-any.whl.metadata (16 kB)
+Collecting safetensors>=0.8.0 (from transformers->isaaclab==0.47.2)
+  Downloading safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.2 kB)
+Collecting click!=8.0.0,>=7.1 (from wandb==0.21.1->regrind==0.1.0)
+  Downloading click-8.5.0-py3-none-any.whl.metadata (2.6 kB)
+Collecting hf-xet<2.0.0,>=1.6.0 (from huggingface-hub<3.0,>=1.31.0->transformers->isaaclab==0.47.2)
+  Downloading hf_xet-1.7.0-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (4.9 kB)
+Collecting httpx2<3,>=2.0.0 (from huggingface-hub<3.0,>=1.31.0->transformers->isaaclab==0.47.2)
+  Downloading httpx2-2.13.1-py3-none-any.whl.metadata (9.8 kB)
+Collecting httpcore2==2.13.1 (from httpx2<3,>=2.0.0->huggingface-hub<3.0,>=1.31.0->transformers->isaaclab==0.47.2)
+  Downloading httpcore2-2.13.1-py3-none-any.whl.metadata (26 kB)
+Collecting idna>=2.8 (from anyio<5,>=3.6.2->starlette==0.45.3->isaaclab==0.47.2)
+  Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+Collecting truststore>=0.10 (from httpx2<3,>=2.0.0->huggingface-hub<3.0,>=1.31.0->transformers->isaaclab==0.47.2)
+  Downloading truststore-0.10.4-py3-none-any.whl.metadata (4.4 kB)
+Requirement already satisfied: h11>=0.16 in ./.venv/lib/python3.11/site-packages (from httpcore2==2.13.1->httpx2<3,>=2.0.0->huggingface-hub<3.0,>=1.31.0->transformers->isaaclab==0.47.2) (0.16.0)
+Collecting huggingface-hub<3.0,>=1.31.0 (from transformers->isaaclab==0.47.2)
+  Downloading huggingface_hub-1.33.0-py3-none-any.whl.metadata (16 kB)
+Collecting httpx<1,>=0.23.0 (from huggingface-hub<3.0,>=1.31.0->transformers->isaaclab==0.47.2)
+  Downloading httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+Collecting httpcore==1.* (from httpx<1,>=0.23.0->huggingface-hub<3.0,>=1.31.0->transformers->isaaclab==0.47.2)
+  Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+Collecting shellingham>=1.3.0 (from typer->transformers->isaaclab==0.47.2)
+  Downloading shellingham-1.5.4-py2.py3-none-any.whl.metadata (3.5 kB)
+Collecting rich>=13.8.0 (from typer->transformers->isaaclab==0.47.2)
+  Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+Collecting annotated-doc>=0.0.2 (from typer->transformers->isaaclab==0.47.2)
+  Downloading annotated_doc-0.0.5-py3-none-any.whl.metadata (6.5 kB)
+Collecting markdown-it-py>=2.2.0 (from rich>=13.8.0->typer->transformers->isaaclab==0.47.2)
+  Downloading markdown_it_py-4.2.0-py3-none-any.whl.metadata (7.4 kB)
+Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=13.8.0->typer->transformers->isaaclab==0.47.2)
+  Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+Downloading dex_retargeting-0.4.6-py3-none-any.whl (54 kB)
+Downloading gymnasium-1.2.0-py3-none-any.whl (944 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 944.3/944.3 kB 3.1 MB/s  0:00:00
+Downloading hidapi-0.14.0.post2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (705 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 705.4/705.4 kB 4.1 MB/s  0:00:00
+Downloading pin_pink-3.1.0-py3-none-any.whl (53 kB)
+Downloading prettytable-3.3.0-py3-none-any.whl (26 kB)
+Downloading rsl_rl_lib-3.0.1-py3-none-any.whl (48 kB)
+Downloading wandb-0.21.1-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (22.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 22.4/22.4 MB 10.0 MB/s  0:00:02
+Downloading nlopt-2.7.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (426 kB)
+Downloading protobuf-6.33.6-cp39-abi3-manylinux2014_x86_64.whl (323 kB)
+Downloading pyglet-1.5.31-py3-none-any.whl (1.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.1/1.1 MB 11.3 MB/s  0:00:00
+Downloading anytree-2.13.0-py3-none-any.whl (45 kB)
+Downloading cloudpickle-3.1.2-py3-none-any.whl (22 kB)
+Downloading farama_notifications-0.0.6-py3-none-any.whl (2.9 kB)
+Downloading gitpython-3.2.0-py3-none-any.whl (228 kB)
+Downloading gitdb-4.0.12-py3-none-any.whl (62 kB)
+Downloading smmap-5.0.3-py3-none-any.whl (24 kB)
+Downloading loop_rate_limiters-1.2.0-py3-none-any.whl (10 kB)
+Downloading lxml-6.1.3-cp311-cp311-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (5.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.2/5.2 MB 10.4 MB/s  0:00:00
+Downloading onnx-1.23.2-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (8.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.9/8.9 MB 10.7 MB/s  0:00:00
+Downloading ml_dtypes-0.5.4-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (5.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.0/5.0 MB 10.4 MB/s  0:00:00
+Downloading onnxscript-0.7.2-py3-none-any.whl (754 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 754.2/754.2 kB 9.1 MB/s  0:00:00
+Downloading onnx_ir-1.0.0-py3-none-any.whl (185 kB)
+Downloading pin-2.7.0-2-cp311-cp311-manylinux_2_28_x86_64.whl (6.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.1/6.1 MB 9.8 MB/s  0:00:00
+Downloading cmeel_boost-1.83.0-0-cp311-cp311-manylinux_2_28_x86_64.whl (34.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 34.7/34.7 MB 11.1 MB/s  0:00:03
+Downloading cmeel_urdfdom-3.1.1.1-0-py3-none-manylinux_2_28_x86_64.whl (405 kB)
+Downloading hpp_fcl-2.4.4-3-cp311-cp311-manylinux_2_28_x86_64.whl (2.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.4/2.4 MB 11.4 MB/s  0:00:00
+Downloading cmeel_assimp-5.4.3.1-0-py3-none-manylinux_2_28_x86_64.whl (14.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14.4/14.4 MB 11.2 MB/s  0:00:01
+Downloading cmeel_octomap-1.10.0-5-py3-none-manylinux_2_28_x86_64.whl (1.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.1/1.1 MB 11.0 MB/s  0:00:00
+Downloading cmeel_qhull-8.0.2.1-1-py3-none-manylinux_2_28_x86_64.whl (3.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.3/3.3 MB 11.3 MB/s  0:00:00
+Downloading eigenpy-3.5.1-0-cp311-cp311-manylinux_2_28_x86_64.whl (4.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.7/4.7 MB 11.1 MB/s  0:00:00
+Downloading pytransform3d-3.17.0-py3-none-any.whl (172 kB)
+Downloading qpsolvers-4.13.0-py3-none-any.whl (107 kB)
+Downloading quadprog-0.1.13-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (548 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 548.4/548.4 kB 11.1 MB/s  0:00:00
+Downloading tensordict-0.14.3-cp311-cp311-manylinux_2_28_x86_64.whl (601 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 601.1/601.1 kB 10.8 MB/s  0:00:00
+Downloading pyvers-0.2.3-py3-none-any.whl (11 kB)
+Downloading cmeel-0.61.0-py3-none-any.whl (20 kB)
+Downloading cmeel_console_bridge-1.0.2.3-0-py3-none-manylinux_2_28_x86_64.whl (24 kB)
+Downloading cmeel_tinyxml-2.6.2.3-0-py3-none-manylinux_2_28_x86_64.whl (62 kB)
+Downloading cmeel_zlib-1.3.2-0-py3-none-manylinux_2_28_x86_64.whl (1.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.1/1.1 MB 10.2 MB/s  0:00:00
+Downloading einops-0.8.2-py3-none-any.whl (65 kB)
+Downloading flaky-3.8.1-py2.py3-none-any.whl (19 kB)
+Downloading git_lfs-1.6-py2.py3-none-any.whl (5.6 kB)
+Downloading hydra_core-1.3.7-py3-none-any.whl (168 kB)
+Downloading omegaconf-2.3.1-py3-none-any.whl (79 kB)
+Downloading importlib_metadata-9.0.1-py3-none-any.whl (27 kB)
+Downloading zipp-4.1.1-py3-none-any.whl (10 kB)
+Downloading junitparser-5.0.3-py3-none-any.whl (15 kB)
+Downloading moviepy-2.2.1-py3-none-any.whl (129 kB)
+Downloading decorator-5.3.1-py3-none-any.whl (10 kB)
+Downloading proglog-0.1.12-py3-none-any.whl (6.3 kB)
+Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+Downloading orjson-3.13.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (130 kB)
+Downloading platformdirs-4.12.4-py3-none-any.whl (32 kB)
+Downloading pytest-9.1.1-py3-none-any.whl (386 kB)
+Downloading pluggy-1.6.0-py3-none-any.whl (20 kB)
+Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 10.5 MB/s  0:00:00
+Downloading pytest_mock-3.16.0-py3-none-any.whl (10 kB)
+Downloading tensorboard-2.21.0-py3-none-any.whl (5.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.5/5.5 MB 10.3 MB/s  0:00:00
+Downloading grpcio-1.84.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (7.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.2/7.2 MB 10.3 MB/s  0:00:00
+Downloading tensorboard_data_server-0.7.2-py3-none-manylinux_2_31_x86_64.whl (6.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.6/6.6 MB 10.3 MB/s  0:00:00
+Downloading absl_py-2.5.0-py3-none-any.whl (137 kB)
+Downloading markdown-3.11-py3-none-any.whl (111 kB)
+Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+Downloading transformers-5.19.0-py3-none-any.whl (12.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.6/12.6 MB 10.4 MB/s  0:00:01
+Downloading click-8.5.0-py3-none-any.whl (125 kB)
+Downloading hf_xet-1.7.0-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.2/4.2 MB 11.2 MB/s  0:00:00
+Downloading idna-3.20-py3-none-any.whl (69 kB)
+Downloading tokenizers-0.23.2-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.4/3.4 MB 10.7 MB/s  0:00:00
+Downloading huggingface_hub-1.33.0-py3-none-any.whl (846 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 846.4/846.4 kB 9.8 MB/s  0:00:00
+Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+Downloading regex-2026.9.29-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (804 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 805.0/805.0 kB 9.6 MB/s  0:00:00
+Downloading safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (516 kB)
+Downloading typer-0.27.3-py3-none-any.whl (123 kB)
+Downloading annotated_doc-0.0.5-py3-none-any.whl (5.3 kB)
+Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+Downloading markdown_it_py-4.2.0-py3-none-any.whl (91 kB)
+Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Downloading shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+Downloading warp_lang-1.18.0-py3-none-manylinux_2_28_x86_64.whl (148.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 148.8/148.8 MB 9.7 MB/s  0:00:15
+Downloading wcwidth-0.9.2-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (769 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 769.8/769.8 kB 9.2 MB/s  0:00:00
+Building wheels for collected packages: isaaclab, isaaclab_assets, isaaclab_tasks, isaaclab_rl, regrind, flatdict, antlr4-python3-runtime
+  Building editable for isaaclab (pyproject.toml): started
+  Building editable for isaaclab (pyproject.toml): finished with status 'done'
+  Created wheel for isaaclab: filename=isaaclab-0.47.2-0.editable-py3-none-any.whl size=3498 sha256=ccb752d47eaa99778535d85dc0f0f8cfdbecb7d3fa9eeb72d703ae5af20c857d
+  Stored in directory: /home/yujia/yuzhen/REGRIND/.runtime/tmp/pip-ephem-wheel-cache-9c6a85f4/wheels/b9/72/d9/eed54e7c9cc0750318a78f29c6c57012e24b92e966493e1fc3
+  Building editable for isaaclab_assets (pyproject.toml): started
+  Building editable for isaaclab_assets (pyproject.toml): finished with status 'done'
+  Created wheel for isaaclab_assets: filename=isaaclab_assets-0.2.3-0.editable-py3-none-any.whl size=3049 sha256=476297271e4991ee73c24c0d29a4ac1f858dba673eb6ec44a6a63600d9449583
+  Stored in directory: /home/yujia/yuzhen/REGRIND/.runtime/tmp/pip-ephem-wheel-cache-9c6a85f4/wheels/fd/2f/c2/a8e14ef7967293c3df5433168aece7fc9a13c80d7d5a4a1fe3
+  Building editable for isaaclab_tasks (pyproject.toml): started
+  Building editable for isaaclab_tasks (pyproject.toml): finished with status 'done'
+  Created wheel for isaaclab_tasks: filename=isaaclab_tasks-0.11.6-0.editable-py3-none-any.whl size=3394 sha256=ac867c7141838bd396c4baf0ddcc466f96b34e1b4e3f65c6cec14db14cc401cb
+  Stored in directory: /home/yujia/yuzhen/REGRIND/.runtime/tmp/pip-ephem-wheel-cache-9c6a85f4/wheels/ff/6f/b4/6d1e581f5d7cf4114cf9dc5694bcb43069daee4ea3fc3c6343
+  Building editable for isaaclab_rl (pyproject.toml): started
+  Building editable for isaaclab_rl (pyproject.toml): finished with status 'done'
+  Created wheel for isaaclab_rl: filename=isaaclab_rl-0.4.4-0.editable-py3-none-any.whl size=3564 sha256=7a4a2af3f7f361d606079e2abd7df2d88286a6aae98f7901d6583fdca842de4e
+  Stored in directory: /home/yujia/yuzhen/REGRIND/.runtime/tmp/pip-ephem-wheel-cache-9c6a85f4/wheels/ac/a6/1c/f7730daa4014d83d54386e8821f9282e3d33b44f5dcf598a08
+  Building editable for regrind (pyproject.toml): started
+  Building editable for regrind (pyproject.toml): finished with status 'done'
+  Created wheel for regrind: filename=regrind-0.1.0-0.editable-py3-none-any.whl size=2994 sha256=f938616171792826674bbc4b5204c1ee2a74018338eb255ef69748a318769eee
+  Stored in directory: /home/yujia/yuzhen/REGRIND/.runtime/tmp/pip-ephem-wheel-cache-9c6a85f4/wheels/a6/c3/f2/d7f474c4da15f954ec39560a0ad6975bac897827e9379a2daf
+  Building wheel for flatdict (pyproject.toml): started
+  Building wheel for flatdict (pyproject.toml): finished with status 'done'
+  Created wheel for flatdict: filename=flatdict-4.0.1-py3-none-any.whl size=6971 sha256=0002f3e75549a88589e482618fe4df63c3b2098b835fb5434c5e13e994d122aa
+  Stored in directory: /home/yujia/yuzhen/REGRIND/.runtime/cache/pip/wheels/3a/66/5c/7a2661201007e06038abe35c490e77883bf5ec574a2c8c301e
+  Building wheel for antlr4-python3-runtime (pyproject.toml): started
+  Building wheel for antlr4-python3-runtime (pyproject.toml): finished with status 'done'
+  Created wheel for antlr4-python3-runtime: filename=antlr4_python3_runtime-4.9.3-py3-none-any.whl size=144591 sha256=972c143df57e8d1f6d4f6ceeedabeb746b14f0f7e651c83ab7a0f5eb31dff697
+  Stored in directory: /home/yujia/yuzhen/REGRIND/.runtime/cache/pip/wheels/1a/97/32/461f837398029ad76911109f07047fde1d7b661a147c7c56d1
+Successfully built isaaclab isaaclab_assets isaaclab_tasks isaaclab_rl regrind flatdict antlr4-python3-runtime
+Installing collected packages: pyglet, git-lfs, flatdict, farama-notifications, antlr4-python3-runtime, zipp, werkzeug, wcwidth, warp-lang, tqdm, tensorboard-data-server, smmap, shellingham, safetensors, regex, quadprog, pyvers, python-dotenv, pygments, protobuf, pluggy, platformdirs, orjson, omegaconf, nlopt, ml_dtypes, mdurl, markdown, lxml, loop-rate-limiters, junitparser, isaaclab_assets, iniconfig, idna, httpcore, hidapi, hf-xet, grpcio, flaky, einops, decorator, cmeel, cloudpickle, click, anytree, annotated-doc, absl-py, tensorboard, qpsolvers, pytest, proglog, prettytable, onnx, markdown-it-py, importlib_metadata, hydra-core, gymnasium, gitdb, cmeel-zlib, cmeel-tinyxml, cmeel-qhull, cmeel-octomap, cmeel-console-bridge, cmeel-boost, rich, pytransform3d, pytest-mock, onnx_ir, moviepy, httpx, GitPython, eigenpy, cmeel-urdfdom, cmeel-assimp, wandb, typer, tensordict, onnxscript, huggingface-hub, hpp-fcl, tokenizers, rsl-rl-lib, regrind, pin, isaaclab_tasks, isaaclab_rl, transformers, pin-pink, dex-retargeting, isaaclab
+  Attempting uninstall: idna
+    Found existing installation: idna 3.10
+    Uninstalling idna-3.10:
+      Successfully uninstalled idna-3.10
+  Attempting uninstall: click
+    Found existing installation: click 8.1.7
+    Uninstalling click-8.1.7:
+      Successfully uninstalled click-8.1.7
+
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+isaacsim-kernel 5.1.0.0 requires click==8.1.7, but you have click 8.5.0 which is incompatible.
+isaacsim-kernel 5.1.0.0 requires idna==3.10, but you have idna 3.20 which is incompatible.
+Successfully installed GitPython-3.2.0 absl-py-2.5.0 annotated-doc-0.0.5 antlr4-python3-runtime-4.9.3 anytree-2.13.0 click-8.5.0 cloudpickle-3.1.2 cmeel-0.61.0 cmeel-assimp-5.4.3.1 cmeel-boost-1.83.0 cmeel-console-bridge-1.0.2.3 cmeel-octomap-1.10.0 cmeel-qhull-8.0.2.1 cmeel-tinyxml-2.6.2.3 cmeel-urdfdom-3.1.1.1 cmeel-zlib-1.3.2 decorator-5.3.1 dex-retargeting-0.4.6 eigenpy-3.5.1 einops-0.8.2 farama-notifications-0.0.6 flaky-3.8.1 flatdict-4.0.1 git-lfs-1.6 gitdb-4.0.12 grpcio-1.84.0 gymnasium-1.2.0 hf-xet-1.7.0 hidapi-0.14.0.post2 hpp-fcl-2.4.4 httpcore-1.0.9 httpx-0.28.1 huggingface-hub-1.33.0 hydra-core-1.3.7 idna-3.20 importlib_metadata-9.0.1 iniconfig-2.3.1 isaaclab-0.47.2 isaaclab_assets-0.2.3 isaaclab_rl-0.4.4 isaaclab_tasks-0.11.6 junitparser-5.0.3 loop-rate-limiters-1.2.0 lxml-6.1.3 markdown-3.11 markdown-it-py-4.2.0 mdurl-0.1.2 ml_dtypes-0.5.4 moviepy-2.2.1 nlopt-2.7.1 omegaconf-2.3.1 onnx-1.23.2 onnx_ir-1.0.0 onnxscript-0.7.2 orjson-3.13.0 pin-2.7.0 pin-pink-3.1.0 platformdirs-4.12.4 pluggy-1.6.0 prettytable-3.3.0 proglog-0.1.12 protobuf-6.33.6 pyglet-1.5.31 pygments-2.21.0 pytest-9.1.1 pytest-mock-3.16.0 python-dotenv-1.2.4 pytransform3d-3.17.0 pyvers-0.2.3 qpsolvers-4.13.0 quadprog-0.1.13 regex-2026.9.29 regrind-0.1.0 rich-15.0.0 rsl-rl-lib-3.0.1 safetensors-0.8.0 shellingham-1.5.4 smmap-5.0.3 tensorboard-2.21.0 tensorboard-data-server-0.7.2 tensordict-0.14.3 tokenizers-0.23.2 tqdm-4.70.1 transformers-5.19.0 typer-0.27.3 wandb-0.21.1 warp-lang-1.18.0 wcwidth-0.9.2 werkzeug-3.1.9 zipp-4.1.1
+wheel 0.48.0 has requirement packaging>=24.0, but you have packaging 23.0.
+isaacsim-kernel 5.1.0.0 has requirement click==8.1.7, but you have click 8.5.0.
+isaacsim-kernel 5.1.0.0 has requirement idna==3.10, but you have idna 3.20.

@@ -1,0 +1,22 @@
+Collecting mujoco==3.3.7
+  Downloading mujoco-3.3.7-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (41 kB)
+Collecting PyOpenGL==3.1.10
+  Downloading pyopengl-3.1.10-py3-none-any.whl.metadata (3.3 kB)
+Requirement already satisfied: absl-py in ./.venv/lib/python3.11/site-packages (from mujoco==3.3.7) (2.5.0)
+Collecting etils[epath] (from mujoco==3.3.7)
+  Downloading etils-1.14.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting glfw (from mujoco==3.3.7)
+  Downloading glfw-2.10.2-py2.py3-none-manylinux_2_28_x86_64.whl.metadata (5.5 kB)
+Requirement already satisfied: numpy in ./.venv/lib/python3.11/site-packages (from mujoco==3.3.7) (1.26.0)
+Requirement already satisfied: fsspec in ./.venv/lib/python3.11/site-packages (from etils[epath]->mujoco==3.3.7) (2024.6.1)
+Requirement already satisfied: typing_extensions in ./.venv/lib/python3.11/site-packages (from etils[epath]->mujoco==3.3.7) (4.12.2)
+Requirement already satisfied: zipp in ./.venv/lib/python3.11/site-packages (from etils[epath]->mujoco==3.3.7) (4.1.1)
+Downloading mujoco-3.3.7-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (6.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.8/6.8 MB 11.3 MB/s  0:00:00
+Downloading pyopengl-3.1.10-py3-none-any.whl (3.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.2/3.2 MB 11.5 MB/s  0:00:00
+Downloading etils-1.14.0-py3-none-any.whl (172 kB)
+Downloading glfw-2.10.2-py2.py3-none-manylinux_2_28_x86_64.whl (248 kB)
+Installing collected packages: PyOpenGL, glfw, etils, mujoco
+
+Successfully installed PyOpenGL-3.1.10 etils-1.14.0 glfw-2.10.2 mujoco-3.3.7

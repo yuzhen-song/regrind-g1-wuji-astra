@@ -198,6 +198,8 @@ def decision_json_schema():
         "delta_rotation_world_rotvec_rad":nullable(vector(3)), "finger_delta_rad":nullable(vector(20)),
         "keyframes":nullable({"type":"array", "items":{"type":"object", "properties":key,
             "required":list(key), "additionalProperties":False}}),
+        "reference_start_s":nullable({"type":"number"}),
+        "motion_base_version":nullable({"type":"integer"}),
         "reference_end_s":nullable({"type":"number"}), "evidence_request":nullable({"type":"string"}),
     }
     return {"type":"object", "properties":props, "required":list(props), "additionalProperties":False}
@@ -211,16 +213,17 @@ def action_spec(reference, limits):
         "finger_names":list(reference.finger_names), "dt":reference.dt,
         "reference_duration_s":reference.duration_s,
         "sampling":"duration_s must be an integer multiple of dt; targets start at dt; t=0 is measured state",
-        "keep_edit":"reference_time advances by executed_steps*dt; transition_s smoothly joins measured state",
+        "keep_edit":"Preserve working-template wrist/finger curves. Edit offsets are incremental and persist across the entire template, including future fingers: use replace for interval-local changes or insert for temporary moves. Null reference_start_s starts at the current cursor; an explicit start selects an earlier/later segment. Null reference_end_s uses native template timing; an explicit end retimes over duration_s. transition_s joins measured state; physics never rewinds.",
         "keyframes":"insert/replace: complete 3+4+20 channels at each point; strictly increasing t_s>0; last t_s=duration_s",
         "insert":"reference cursor pauses; transition_s and reference_end_s must be null",
         "replace":"reference_end_s explicitly maps the whole candidate duration linearly to reference time",
-        "commit":"only measured executed prefix advances state; unused suffix is discarded; next turn must reconfirm",
+        "commit":"Only executed prefix advances physical state and reference cursor. After nonzero execution, edit saves incremental offsets across the working template; replace saves its planned reference interval. Unexecuted targets are not measurements and must be checked again. insert is temporary.",
+        "motion_base_version":"Null uses latest working template; integer selects a saved template version, including 0 for original. Reverting never rewinds physical state. Deltas apply to the selected template, not always original.",
         "limits":{"workspace_lower":limits.workspace_lower.tolist(), "workspace_upper":limits.workspace_upper.tolist(),
             "finger_lower":limits.finger_lower.tolist(), "finger_upper":limits.finger_upper.tolist(),
             "finger_speed_rad_s":limits.finger_speed_rad_s.tolist(), "wrist_speed_m_s":limits.wrist_speed_m_s,
             "wrist_angular_speed_rad_s":limits.wrist_angular_speed_rad_s, "max_candidate_steps":limits.max_candidate_steps},
-        "validation":"reject rather than clip/retime; keep has no deltas; edit needs at least one non-null delta; unused fields null",
+        "validation":"reject violations; no automatic retiming. Explicit reference_start_s selects keep/edit reference slices; reference_end_s may retime keep/edit/replace. keep has no deltas; edit needs at least one non-null delta; unused fields null",
         "numerical_finger_limits":{
             "max_projection_rad":FINGER_LIMIT_NUMERICAL_TOLERANCE_RAD,
             "policy":"Raw measurements unchanged. Only sub-tolerance finger command excursions are projected to exact limits and recorded in receipt; larger excursions reject."},
@@ -258,6 +261,14 @@ class MotionSession:
         self._seen_decisions = set()
         self._pending = None
         self.stopped = False
+        self.motion_versions = [reference]
+        self.motion_version_details = [dict(version=0, parent=None, action="original", decision_id=None)]
+
+    def working_motion(self):
+        return {"current_version": len(self.motion_versions)-1,
+                "available_versions": list(range(len(self.motion_versions))),
+                "version_details": list(self.motion_version_details),
+                "policy": "Null motion_base_version uses the latest saved motion. Select an earlier version to revert the motion template, never the physical state. Saved targets are plans, not proof of grasp."}
 
     def _observation(self, obs):
         for key in ("observation_id","episode_id","step_id","actual_time_s","wrist_position",
@@ -306,9 +317,19 @@ class MotionSession:
         action = decision["action"]
         if action not in ("keep","edit","replace","insert","stop","request_evidence"):
             raise MotionError("unknown action")
-        common = {"decision_id","episode_id","observation_id","step_id","trajectory_version","action","reason","expected_effect"}
-        allowed = {"keep":{"duration_s","transition_s","execute_steps"},
-                   "edit":{"duration_s","transition_s","execute_steps","delta_position_world_m","delta_rotation_world_rotvec_rad","finger_delta_rad"},
+        common = {"decision_id","episode_id","observation_id","step_id","trajectory_version","action","reason","expected_effect","motion_base_version"}
+        base_version = decision["motion_base_version"]
+        if base_version is None:
+            base_version = len(self.motion_versions)-1
+        base_version = _integer(base_version, "motion_base_version")
+        if base_version >= len(self.motion_versions):
+            raise MotionError("unknown motion_base_version")
+        base = self.motion_versions[base_version]
+        next_reference = base
+        if action in ("insert", "stop", "request_evidence") and decision["motion_base_version"] is not None:
+            raise MotionError("motion_base_version must be null for temporary insert, stop or evidence")
+        allowed = {"keep":{"duration_s","transition_s","execute_steps","reference_start_s","reference_end_s"},
+                   "edit":{"duration_s","transition_s","execute_steps","reference_start_s","reference_end_s","delta_position_world_m","delta_rotation_world_rotvec_rad","finger_delta_rad"},
                    "insert":{"duration_s","execute_steps","keyframes"},
                    "replace":{"duration_s","execute_steps","keyframes","reference_end_s"},
                    "stop":set(), "request_evidence":{"evidence_request"}}[action]
@@ -318,6 +339,7 @@ class MotionSession:
         receipt = {"decision_id":decision["decision_id"], "episode_id":self.episode_id, "action":action,
                    "trajectory_version":self.trajectory_version, "reference_start_s":self.reference_time_s,
                    "actual_start_s":obs["actual_time_s"], "retimed":False, "clipped":False}
+        receipt["motion_base_version"] = base_version
         if action in ("stop","request_evidence"):
             if action == "request_evidence" and (not isinstance(decision["evidence_request"],str) or not decision["evidence_request"]):
                 raise MotionError("request_evidence needs a non-empty evidence_request")
@@ -341,19 +363,46 @@ class MotionSession:
             transition = _number(decision["transition_s"], "transition_s", positive=True)
             if transition > duration:
                 raise MotionError("transition_s exceeds duration_s")
-            ref_times = self.reference_time_s + times
-            p,q,f = self.reference.sample(ref_times)
+            start = self.reference_time_s if decision["reference_start_s"] is None else _number(
+                decision["reference_start_s"], "reference_start_s")
+            if not 0 <= start < self.reference.duration_s:
+                raise MotionError("keep/edit reference_start_s must select a valid reference segment")
+            receipt.update(reference_start_s=start, previous_reference_cursor_s=self.reference_time_s,
+                           reference_reselected=abs(start-self.reference_time_s) > 1e-9)
+            end = decision["reference_end_s"]
+            if end is None:
+                ref_times = start + times
+            else:
+                end = _number(end, "reference_end_s")
+                if end <= start or end > self.reference.duration_s + 1e-9:
+                    raise MotionError("keep/edit reference_end_s must be after the selected start within reference duration")
+                ref_times = start + (end-start)*times/duration
+                receipt["retimed"] = abs(end-start-duration) > 1e-9
+            p,q,f = base.sample(ref_times)
             if action == "edit":
+                saved_p, saved_q, saved_f = base.positions.copy(), base.quaternions_wxyz.copy(), base.finger_positions.copy()
                 edits = ("delta_position_world_m","delta_rotation_world_rotvec_rad","finger_delta_rad")
                 if all(decision[x] is None for x in edits):
                     raise MotionError("edit needs at least one non-null change")
                 if decision[edits[0]] is not None:
                     p += _array(decision[edits[0]], (3,), edits[0])
+                    saved_p += _array(decision[edits[0]], (3,), edits[0])
                 if decision[edits[1]] is not None:
                     delta_q = _rotvec(_array(decision[edits[1]], (3,), edits[1]))
                     q = np.array([_multiply(delta_q, x) for x in q])
+                    saved_q = np.array([_multiply(delta_q, x) for x in saved_q])
                 if decision[edits[2]] is not None:
                     f += _array(decision[edits[2]], (20,), edits[2])
+                    saved_f += _array(decision[edits[2]], (20,), edits[2])
+                next_reference = MotionReference(saved_p, saved_q, saved_f, base.finger_names, base.dt)
+                # Global offsets must not poison an unseen future part of the
+                # saved template. Timing feasibility is checked per proposal.
+                if (np.any(saved_p < self.limits.workspace_lower-1e-9) or
+                        np.any(saved_p > self.limits.workspace_upper+1e-9)):
+                    raise MotionError("persistent edit puts another template interval outside wrist workspace; use local replace")
+                if (np.any(saved_f < self.limits.finger_lower-FINGER_LIMIT_NUMERICAL_TOLERANCE_RAD) or
+                        np.any(saved_f > self.limits.finger_upper+FINGER_LIMIT_NUMERICAL_TOLERANCE_RAD)):
+                    raise MotionError("persistent edit puts another template interval outside finger joint limits; use local replace")
             u = np.minimum(times/transition, 1.)
             weight = u*u*(3-2*u)
             p += (1-weight[:,None])*(obs["wrist_position"]-p[0]).copy()
@@ -387,6 +436,14 @@ class MotionSession:
                 if end <= self.reference_time_s or end > self.reference.duration_s+1e-9:
                     raise MotionError("replace reference_end_s must advance within reference duration")
                 ref_times = self.reference_time_s+(end-self.reference_time_s)*times/duration
+                receipt["retimed"] = abs(end-self.reference_time_s-duration) > 1e-9
+                grid = np.arange(len(base.positions))*base.dt
+                mask = (grid > self.reference_time_s) & (grid <= end)
+                mapped = (grid[mask]-self.reference_time_s)*duration/(end-self.reference_time_s)
+                saved_p, saved_q, saved_f = base.positions.copy(), base.quaternions_wxyz.copy(), base.finger_positions.copy()
+                patch = _interpolate(times, p, q, f, mapped)
+                saved_p[mask], saved_q[mask], saved_f[mask] = patch
+                next_reference = MotionReference(saved_p, saved_q, saved_f, base.finger_names, base.dt)
         self._validate(p,q,f,np.full(n,self.reference.dt))
         bounded_f = np.clip(f[1:],self.limits.finger_lower,self.limits.finger_upper)
         projection_max = float(np.max(np.abs(bounded_f-f[1:])))
@@ -398,9 +455,10 @@ class MotionSession:
                        clipped=projection_max > 0, numerical_finger_projection_max_rad=projection_max,
                        numerical_finger_projection_limit_rad=FINGER_LIMIT_NUMERICAL_TOLERANCE_RAD,
                        raw_measurement_preserved=True,
+                       retiming_policy="explicit_request_only; physical time is never reset",
                        proposed_steps=n, permitted_execution_steps=execute, reference_end_s=float(ref_times[-1]),
                        joins_measured_state=True, quaternion_policy="unit-normalized, shortest-arc SLERP",
-                       suffix_policy="discard unexecuted suffix after commit; replan from measured state")
+                       suffix_policy="discard executable suffix; saved template targets remain unverified plans; replan and validate from measured state")
         arrays = [p[1:],q[1:],f[1:],times[1:],ref_times[1:]]
         arrays = [np.frombuffer(a.tobytes(),dtype=a.dtype).reshape(a.shape) for a in arrays]
         candidate = PreparedSegment(decision["decision_id"],*arrays,self.reference.dt,execute,receipt)
@@ -408,6 +466,8 @@ class MotionSession:
         self._latest_observation = obs
         self.actual_time_s = obs["actual_time_s"]
         self._pending = (candidate, obs)
+        self._pending_reference = next_reference
+        self._pending_base_version = base_version
         return candidate
 
     def _validate(self, positions, quaternions, fingers, intervals):
@@ -447,6 +507,15 @@ class MotionSession:
         if not count and not self._same_observation(obs,start):
             raise MotionError("zero-step commit must preserve measured physical state")
         if count:
+            # Persist only after actual execution; rejected/zero-step proposals
+            # cannot change the working template. Every next segment is checked.
+            if self._pending_reference is not self.reference:
+                self.reference = self._pending_reference
+                self.motion_versions.append(self.reference)
+                self.motion_version_details.append(dict(version=len(self.motion_versions)-1,
+                    parent=self._pending_base_version, action=candidate.receipt["action"],
+                    decision_id=candidate.candidate_id, executed_steps=count,
+                    unexecuted_targets_are_plans=True))
             self.reference_time_s = float(candidate.reference_times_s[count-1])
             self.candidate_time_s += count*self.reference.dt
             self.trajectory_version += 1
@@ -457,4 +526,5 @@ class MotionSession:
                 "discarded_suffix_steps":candidate.n_steps-count,
                 "trajectory_version":self.trajectory_version,"reference_time_s":self.reference_time_s,
                 "candidate_time_s":self.candidate_time_s,"actual_time_s":self.actual_time_s,
+                "working_motion":self.working_motion(),
                 "observation_id":obs["observation_id"], "step_id":obs["step_id"]}

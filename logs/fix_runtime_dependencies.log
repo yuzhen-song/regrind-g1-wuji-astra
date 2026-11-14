@@ -1,0 +1,27 @@
+Collecting wheel<0.46
+  Downloading wheel-0.45.1-py3-none-any.whl.metadata (2.3 kB)
+Collecting click==8.1.7
+  Downloading click-8.1.7-py3-none-any.whl.metadata (3.0 kB)
+Collecting idna==3.10
+  Downloading idna-3.10-py3-none-any.whl.metadata (10 kB)
+Downloading click-8.1.7-py3-none-any.whl (97 kB)
+Downloading idna-3.10-py3-none-any.whl (70 kB)
+Downloading wheel-0.45.1-py3-none-any.whl (72 kB)
+Installing collected packages: wheel, idna, click
+  Attempting uninstall: wheel
+    Found existing installation: wheel 0.48.0
+    Uninstalling wheel-0.48.0:
+      Successfully uninstalled wheel-0.48.0
+  Attempting uninstall: idna
+    Found existing installation: idna 3.20
+    Uninstalling idna-3.20:
+      Successfully uninstalled idna-3.20
+  Attempting uninstall: click
+    Found existing installation: click 8.5.0
+    Uninstalling click-8.5.0:
+      Successfully uninstalled click-8.5.0
+
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+huggingface-hub 1.33.0 requires click<9.0.0,>=8.4.2, but you have click 8.1.7 which is incompatible.
+Successfully installed click-8.1.7 idna-3.10 wheel-0.45.1
+huggingface-hub 1.33.0 has requirement click<9.0.0,>=8.4.2, but you have click 8.1.7.

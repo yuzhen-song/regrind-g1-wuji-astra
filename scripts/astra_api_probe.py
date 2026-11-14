@@ -1,4 +1,4 @@
-"""Workspace-local GPT-6 Astra connection probe; no simulator or GPU imports."""
+"""Workspace-local model connection probe; no simulator or GPU imports."""
 from __future__ import annotations
 
 import argparse
@@ -9,9 +9,11 @@ import sys
 import urllib.error
 import urllib.request
 
+from astra_models import DEFAULT_MODEL, SUPPORTED_MODELS
+
 ROOT = Path(__file__).resolve().parents[1]
 ENDPOINT = "https://api.openai.com/v1/responses"
-MODEL = "gpt-6-astra"
+MODEL = DEFAULT_MODEL
 
 
 def load_key(config: Path) -> str:
@@ -36,13 +38,14 @@ def load_key(config: Path) -> str:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config", type=Path, default=ROOT / "configs/astra_api.local.json")
+    parser.add_argument("--model", choices=SUPPORTED_MODELS, default=MODEL)
     parser.add_argument("--send", action="store_true", help="Send exactly one small API request; no retries")
     parser.add_argument("--self-test", action="store_true", help="Validate local request structure without network or credentials")
     args = parser.parse_args()
     if args.send and args.self_test:
         parser.error("--send and --self-test are mutually exclusive")
     payload = {
-        "model": MODEL,
+        "model": args.model,
         "input": "Reply with exactly OK. This is an API connectivity test.",
         "reasoning": {"effort": "low"},
         "max_output_tokens": 1024,
@@ -51,10 +54,10 @@ def main() -> int:
     encoded = json.dumps(payload).encode("utf-8")
     if args.self_test:
         decoded = json.loads(encoded)
-        assert decoded["model"] == MODEL
+        assert decoded["model"] == args.model
         assert decoded["store"] is False
         assert decoded["max_output_tokens"] == 1024
-        print(json.dumps({"status": "local_check_passed", "model": MODEL, "network_used": False}))
+        print(json.dumps({"status": "local_check_passed", "model": args.model, "network_used": False}))
         return 0
     try:
         key = load_key(args.config)
@@ -62,7 +65,7 @@ def main() -> int:
         print("Configuration error: check the workspace JSON file and api_key field.", file=sys.stderr)
         return 2
     if not args.send:
-        print(json.dumps({"status": "configured" if key else "missing_api_key", "model": MODEL,
+        print(json.dumps({"status": "configured" if key else "missing_api_key", "model": args.model,
                           "key_present": bool(key), "network_used": False}))
         return 0 if key else 2
     if not key:
@@ -96,10 +99,11 @@ def main() -> int:
     output = "".join(part.get("text", "") for item in result.get("output", [])
                      if item.get("type") == "message" for part in item.get("content", [])
                      if part.get("type") == "output_text")
-    success = result.get("status") == "completed" and output.strip() == "OK"
+    success = result.get("status") == "completed" and output.strip() == "OK" and result.get("model") == args.model
     print(json.dumps({"status": "connection_verified" if success else "unexpected_response",
                       "response_status": result.get("status"), "id": result.get("id"),
                       "model": result.get("model"), "expected_reply_received": output.strip() == "OK",
+                      "expected_model_received": result.get("model") == args.model,
                       "usage": result.get("usage")}, ensure_ascii=False))
     return 0 if success else 4
 

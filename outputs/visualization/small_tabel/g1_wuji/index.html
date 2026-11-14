@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>G1 + Wuji · 全身 IK 回放</title>
+<style>
+  :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #101720; color: #e9eff5; }
+  body { max-width: 1280px; padding: 28px 20px; margin: auto; }
+  h1 { font-size: 27px; }
+  p { color: #b7c7d8; line-height: 1.7; }
+  video { display: block; width: 100%; background: #070b10; border-radius: 10px; }
+  a { color: #84ccff; text-underline-offset: 3px; }
+  select { font: inherit; color: #e9eff5; background: #223649; padding: 8px; border-radius: 6px; }
+</style>
+<h1>G1 + Wuji 手 · 全身 IK 回放</h1>
+<p>Wuji 右手连接在 G1 右腕上。原始手指、手腕和剪刀轨迹保持不变；G1 的腿、腰和右臂共同求解手腕目标，同时约束双脚位置和身体重心投影。桌子仍为 35 × 35 × 40 厘米，桌面高度 95.2 厘米。</p>
+<video controls playsinline preload="metadata" poster="preview.png"><source src="g1_wuji_whole_body_ik.mp4" type="video/mp4"></video>
+<p>这是运动学回放：剪刀按原参考轨迹显示。没有进行重力、接触或自由站立验证，也没有强化学习。右下角是手和剪刀的近景。</p>
+<p><label>播放速度 <select id="speed"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option></select></label> · <a href="g1_wuji_whole_body_ik.mp4" download>下载 MP4</a> · <a href="report.json">轨迹跟踪结果</a> · <a href="keyframes.jpg">关键帧</a></p>
+<script>document.querySelector('#speed').onchange = e => document.querySelector('video').playbackRate = Number(e.target.value);</script>
+</html>

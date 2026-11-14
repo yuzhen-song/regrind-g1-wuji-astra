@@ -1,0 +1,32 @@
+[
+  {
+    "matched_bodies": 55,
+    "max_body_position_error_m": 6.61460042473842e-07,
+    "max_body_rotation_error_rad": 5.116382240806028e-07,
+    "time_s": 0.0
+  },
+  {
+    "matched_bodies": 55,
+    "max_body_position_error_m": 7.382390976010208e-07,
+    "max_body_rotation_error_rad": 5.297583543765592e-07,
+    "time_s": 1.5083333333333333
+  },
+  {
+    "matched_bodies": 55,
+    "max_body_position_error_m": 7.731027695309296e-07,
+    "max_body_rotation_error_rad": 6.16244603862116e-07,
+    "time_s": 1.8666666666666667
+  },
+  {
+    "matched_bodies": 55,
+    "max_body_position_error_m": 6.648765442533707e-07,
+    "max_body_rotation_error_rad": 6.501429865970921e-07,
+    "time_s": 3.2916666666666665
+  },
+  {
+    "matched_bodies": 55,
+    "max_body_position_error_m": 6.899827930112863e-07,
+    "max_body_rotation_error_rad": 5.696094044163587e-07,
+    "time_s": 5.333333333333333
+  }
+]

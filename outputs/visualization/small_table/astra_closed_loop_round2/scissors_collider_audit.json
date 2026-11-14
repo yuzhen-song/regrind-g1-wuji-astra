@@ -1,0 +1,34 @@
+{
+  "colliders": [
+    {
+      "path": "/World/Scissors/bottom/bottom/collisions/bottom/bottom_xform/bottom",
+      "type": "Mesh",
+      "mesh_approximation": "convexDecomposition",
+      "applied_schemas": [
+        "PhysicsCollisionAPI",
+        "PhysicsMeshCollisionAPI",
+        "PhysxConvexDecompositionCollisionAPI"
+      ]
+    },
+    {
+      "path": "/World/Scissors/bottom/top/collisions/top/top_xform/top",
+      "type": "Mesh",
+      "mesh_approximation": "convexDecomposition",
+      "applied_schemas": [
+        "PhysicsCollisionAPI",
+        "PhysicsMeshCollisionAPI",
+        "PhysxConvexDecompositionCollisionAPI"
+      ]
+    }
+  ],
+  "revolute_joints": [
+    {
+      "path": "/World/Scissors/joints/scissors_joint",
+      "axis": "X",
+      "lower_limit_deg": 0.0,
+      "upper_limit_deg": 114.59156036376953
+    }
+  ],
+  "ring_holes_verified": false,
+  "note": "Authoring metadata is diagnostic; cooked collider hole topology needs inspection."
+}

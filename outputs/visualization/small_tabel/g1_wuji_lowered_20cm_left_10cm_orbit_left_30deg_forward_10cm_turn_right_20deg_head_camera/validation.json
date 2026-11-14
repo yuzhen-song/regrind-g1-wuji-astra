@@ -1,0 +1,76 @@
+{
+  "samples": 641,
+  "turn_right_deg": 20,
+  "turn_center_xy_m": [
+    0.14263984493519613,
+    0.28387184135793403
+  ],
+  "center_shift_m": 8.326672684688674e-17,
+  "foot_spacing_before_m": 0.23701291000000002,
+  "foot_spacing_after_m": 0.23701291000000002,
+  "nominal_yaw_delta_deg": -20.000000000000004,
+  "initial_torso_yaw_before_after_deg": [
+    -78.55845444148483,
+    -82.96435136291889
+  ],
+  "foot_target_transform_error_m": 1.1102230246251565e-16,
+  "wrist_fk_position_max_m": 1.3967024651626025e-05,
+  "wrist_fk_orientation_max_deg": 0.0008013944096279588,
+  "foot_fk_position_max_m": 5.232071522461371e-07,
+  "foot_fk_orientation_max_deg": 5.459396411050141e-05,
+  "unchanged_arrays": [
+    "dt",
+    "finger_joint_names",
+    "finger_joint_positions",
+    "g1_joint_names",
+    "wrist_target_pos",
+    "wrist_target_quat",
+    "object_target_pos",
+    "object_target_quat",
+    "object_target_joint",
+    "table_size_m",
+    "table_pos_m",
+    "lower_by_m",
+    "base_left_by_m",
+    "base_forward_by_m",
+    "orbit_left_deg",
+    "orbit_yaw_delta_rad",
+    "orbit_center_xy_m"
+  ],
+  "scene_model_identical": true,
+  "all_29_g1_joint_limits_passed": true,
+  "fingers_identical": true,
+  "scissors_reference_identical": true,
+  "preserved_files_checked": 112,
+  "preserved_files_unchanged": true,
+  "videos": {
+    "g1_wuji_whole_body_ik.mp4": {
+      "frames": 161,
+      "fps": 30.0,
+      "resolution": [
+        1280,
+        720
+      ],
+      "all_frames_decoded": true,
+      "size_bytes": 1798749
+    },
+    "g1_head_rgb.mp4": {
+      "frames": 161,
+      "fps": 30.0,
+      "resolution": [
+        1280,
+        720
+      ],
+      "all_frames_decoded": true,
+      "size_bytes": 2978908
+    }
+  },
+  "head_video_synchronized": true,
+  "camera_config_unchanged": true,
+  "all_page_links_exist": true,
+  "page_links_checked": 12,
+  "initial_waist_yaw_before_after_deg": [
+    -16.626293424161734,
+    -1.4811468371288108
+  ]
+}

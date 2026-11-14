@@ -1,0 +1,6 @@
+WARN `isaacsim==5.1.0.0` needs to be downloaded from a registry
+WARN isaacsim needs to be downloaded from a registry
+error: No solution found when resolving dependencies
+  cause: Because isaacsim==5.1.0.0 needs to be downloaded from a registry and you require isaacsim[all]==5.1.0, we can conclude that your requirements are unsatisfiable.
+
+hint: Packages were unavailable because the network was disabled. When the network is disabled, registry packages may only be read from the cache.

@@ -1,0 +1,859 @@
+{
+  "mode": "observe_only",
+  "actions_allowed": false,
+  "source_kind": "actual_physics_capture",
+  "samples": 641,
+  "duration_s": 5.333333333333333,
+  "dt_s": 0.008333333333333333,
+  "wrist_frame": "Wuji root body, world frame; matches reference wrist target",
+  "finger_names": [
+    "right_finger1_joint1",
+    "right_finger1_joint2",
+    "right_finger1_joint3",
+    "right_finger1_joint4",
+    "right_finger2_joint1",
+    "right_finger2_joint2",
+    "right_finger2_joint3",
+    "right_finger2_joint4",
+    "right_finger3_joint1",
+    "right_finger3_joint2",
+    "right_finger3_joint3",
+    "right_finger3_joint4",
+    "right_finger4_joint1",
+    "right_finger4_joint2",
+    "right_finger4_joint3",
+    "right_finger4_joint4",
+    "right_finger5_joint1",
+    "right_finger5_joint2",
+    "right_finger5_joint3",
+    "right_finger5_joint4"
+  ],
+  "object_joint_names": [
+    "scissors_joint"
+  ],
+  "selected_events": [
+    {
+      "frame_index": 0,
+      "time_s": 0.0,
+      "events": [
+        "start"
+      ],
+      "measured_wrist_position_world_m": [
+        -0.013502590358257294,
+        -0.026166453957557678,
+        0.8880677223205566
+      ],
+      "measured_wrist_quaternion_wxyz": [
+        0.4082537293434143,
+        0.3766633868217468,
+        0.473518967628479,
+        0.6835447549819946
+      ],
+      "target_wrist_position_world_m": [
+        -0.013505652838830717,
+        -0.026167234998785004,
+        0.8880656901767785
+      ],
+      "target_wrist_quaternion_wxyz": [
+        0.4082520561878829,
+        0.37666140273049076,
+        0.47352129326692244,
+        0.6835451931908277
+      ],
+      "measured_finger_positions_rad": [
+        0.1020144447684288,
+        0.14814335107803345,
+        0.07144450396299362,
+        0.029011208564043045,
+        0.0008902947884052992,
+        -0.0027582107577472925,
+        0.0010470700217410922,
+        0.00037100992631167173,
+        0.032641369849443436,
+        -0.010730001144111156,
+        0.021471483632922173,
+        0.008191157132387161,
+        0.025131575763225555,
+        0.04635069891810417,
+        0.015347889624536037,
+        0.006265738513320684,
+        0.04515834525227547,
+        0.09356162697076797,
+        0.019606508314609528,
+        0.005240059923380613
+      ],
+      "target_finger_positions_rad": [
+        0.10201444798026421,
+        0.14814335699961106,
+        0.07144450543580447,
+        0.029011207869604826,
+        0.0008902947744454487,
+        -0.00275821072117294,
+        0.0010470700497223645,
+        0.000371009924844335,
+        0.03264137035914235,
+        -0.01073000144479169,
+        0.02147148381871346,
+        0.008191156701795505,
+        0.025131576493897627,
+        0.046350699270355004,
+        0.01534788917422225,
+        0.0062657385391850584,
+        0.04515834709541091,
+        0.09356162597198853,
+        0.019606509045030928,
+        0.005240060126893174
+      ],
+      "measured_object_root_pose_world_wxyz": [
+        0.1631900519132614,
+        -0.167214035987854,
+        0.7579776644706726,
+        0.9930090308189392,
+        -0.005898899864405394,
+        0.009095558896660805,
+        0.11753945052623749
+      ],
+      "measured_object_joint_positions_rad": [
+        0.7619545459747314
+      ],
+      "wrist_to_object_root_distance_m": 0.26084120338027544,
+      "wrist_position_error_m": 3.7574487350345607e-06,
+      "wrist_rotation_error_rad": 7.024502849662094e-06,
+      "measured_finger_speed_l2_rad_s": 0.0
+    },
+    {
+      "frame_index": 181,
+      "time_s": 1.5083333333333333,
+      "events": [
+        "closest_wrist_to_object"
+      ],
+      "measured_wrist_position_world_m": [
+        0.03330715745687485,
+        -0.13402289152145386,
+        0.8453001379966736
+      ],
+      "measured_wrist_quaternion_wxyz": [
+        0.5173447132110596,
+        0.37805110216140747,
+        0.25529035925865173,
+        0.724057137966156
+      ],
+      "target_wrist_position_world_m": [
+        -0.00595811576370542,
+        -0.0815992480550142,
+        0.8593018950108458
+      ],
+      "target_wrist_quaternion_wxyz": [
+        0.3322037424484556,
+        0.12316217655525842,
+        -0.1373033986764615,
+        0.9249970424175984
+      ],
+      "measured_finger_positions_rad": [
+        0.5019266605377197,
+        -0.06659387797117233,
+        0.17398510873317719,
+        0.22079797089099884,
+        0.6868006587028503,
+        0.12195108085870743,
+        0.3991263210773468,
+        0.1260315477848053,
+        0.8208498358726501,
+        0.12459102272987366,
+        0.7307651042938232,
+        0.20042505860328674,
+        0.7866994738578796,
+        0.19217629730701447,
+        0.6750547289848328,
+        0.2893201410770416,
+        0.9170528054237366,
+        0.2771727740764618,
+        0.7049327492713928,
+        0.06593790650367737
+      ],
+      "target_finger_positions_rad": [
+        0.8383820315049935,
+        -0.07393849688736327,
+        0.17850127602574947,
+        0.23694901356339385,
+        0.6636331088026649,
+        0.061070306065416226,
+        0.4002406297588635,
+        0.12649621016548723,
+        0.8541108374879548,
+        0.12704021298666174,
+        0.7332579491277201,
+        0.1993957311768226,
+        0.8594672577083132,
+        0.21024594498052857,
+        0.6741383455846237,
+        0.2853969369936173,
+        0.9463852237324144,
+        0.3094339914630142,
+        0.718141056265324,
+        0.056212451881749524
+      ],
+      "measured_object_root_pose_world_wxyz": [
+        0.16372880339622498,
+        -0.16973935067653656,
+        0.7565835118293762,
+        0.8552923798561096,
+        -0.0350683256983757,
+        0.008618254214525223,
+        0.5168858766555786
+      ],
+      "measured_object_joint_positions_rad": [
+        0.9564421772956848
+      ],
+      "wrist_to_object_root_distance_m": 0.16172850998699606,
+      "wrist_position_error_m": 0.06697797604337652,
+      "wrist_rotation_error_rad": 1.0977044671196843,
+      "measured_finger_speed_l2_rad_s": 4.846271126558591
+    },
+    {
+      "frame_index": 224,
+      "time_s": 1.8666666666666667,
+      "events": [
+        "peak_wrist_position_tracking_error"
+      ],
+      "measured_wrist_position_world_m": [
+        -0.14324824512004852,
+        0.07273799180984497,
+        0.7728381156921387
+      ],
+      "measured_wrist_quaternion_wxyz": [
+        0.7815777659416199,
+        0.06372248381376266,
+        -0.2701323926448822,
+        0.5586629509925842
+      ],
+      "target_wrist_position_world_m": [
+        0.02535005491001455,
+        0.019294016101351345,
+        0.8561870978862507
+      ],
+      "target_wrist_quaternion_wxyz": [
+        0.4818646007756499,
+        -0.06642979063941358,
+        -0.23566232449902347,
+        0.8413422955293786
+      ],
+      "measured_finger_positions_rad": [
+        0.5333501696586609,
+        -0.1341112107038498,
+        0.33553701639175415,
+        0.3688774108886719,
+        0.5994899272918701,
+        0.105628602206707,
+        0.40152400732040405,
+        0.14256255328655243,
+        0.7829725742340088,
+        0.12750568985939026,
+        0.6714127659797668,
+        0.20119023323059082,
+        0.7931763529777527,
+        0.19745191931724548,
+        0.5482500791549683,
+        0.2511553466320038,
+        0.899435818195343,
+        0.2734646201133728,
+        0.7377679347991943,
+        -0.0710914358496666
+      ],
+      "target_finger_positions_rad": [
+        0.916645909412438,
+        -0.13468068441901015,
+        0.3387633285117396,
+        0.3731525991218976,
+        0.5945489221670244,
+        0.053747077315104926,
+        0.412670115314992,
+        0.14778158717470305,
+        0.8288231214451802,
+        0.14131455628561748,
+        0.676872514086076,
+        0.2101621987183707,
+        0.865394709754256,
+        0.22551062402902258,
+        0.5637438629062117,
+        0.25882011881651956,
+        0.8422609633633428,
+        0.2981799434198349,
+        0.764729060870217,
+        -0.08004357281206557
+      ],
+      "measured_object_root_pose_world_wxyz": [
+        0.16372615098953247,
+        -0.16974429786205292,
+        0.756580650806427,
+        0.8553182482719421,
+        -0.03472675010561943,
+        0.00805363804101944,
+        0.5168753266334534
+      ],
+      "measured_object_joint_positions_rad": [
+        0.9564220309257507
+      ],
+      "wrist_to_object_root_distance_m": 0.39152936778213493,
+      "wrist_position_error_m": 0.1955216053160152,
+      "wrist_rotation_error_rad": 0.8737972358738745,
+      "measured_finger_speed_l2_rad_s": 1.9468664170350267
+    },
+    {
+      "frame_index": 395,
+      "time_s": 3.2916666666666665,
+      "events": [
+        "peak_measured_finger_speed"
+      ],
+      "measured_wrist_position_world_m": [
+        -0.07470272481441498,
+        0.09627702832221985,
+        0.7865092158317566
+      ],
+      "measured_wrist_quaternion_wxyz": [
+        0.7229757905006409,
+        0.29205307364463806,
+        -0.14010532200336456,
+        0.6102308034896851
+      ],
+      "target_wrist_position_world_m": [
+        0.04080037582366684,
+        0.05427602437488408,
+        0.842355441113158
+      ],
+      "target_wrist_quaternion_wxyz": [
+        0.6079831858954917,
+        0.2058804853228838,
+        -0.06822581795163969,
+        0.7637505543018687
+      ],
+      "measured_finger_positions_rad": [
+        0.6061513423919678,
+        -0.10060831904411316,
+        0.044104985892772675,
+        -0.4099603593349457,
+        0.7308570146560669,
+        0.09384029358625412,
+        0.7389094233512878,
+        0.29937082529067993,
+        0.968539834022522,
+        0.09221740812063217,
+        1.0282293558120728,
+        0.11088939756155014,
+        0.9768929481506348,
+        0.1389048844575882,
+        0.9356662034988403,
+        0.26051339507102966,
+        1.0465052127838135,
+        0.20221295952796936,
+        1.2119641304016113,
+        -0.46777743101119995
+      ],
+      "target_finger_positions_rad": [
+        0.9943589018310764,
+        -0.09446521061715969,
+        0.026519587826096876,
+        -0.41836250580638057,
+        0.7269675826931733,
+        0.05830426206691811,
+        0.7499027952789039,
+        0.3040085659956381,
+        1.0019356603601985,
+        0.12465981449953091,
+        1.001138162582797,
+        0.10722066252491488,
+        1.013861229317268,
+        0.19080498222768902,
+        0.9833366955204278,
+        0.2629253293131837,
+        1.0976457182917003,
+        0.28335217454475436,
+        1.2060400168858199,
+        -0.46829999205748435
+      ],
+      "measured_object_root_pose_world_wxyz": [
+        0.16372612118721008,
+        -0.1697443723678589,
+        0.7565803527832031,
+        0.8553365468978882,
+        -0.03472473472356796,
+        0.00804861355572939,
+        0.516845166683197
+      ],
+      "measured_object_joint_positions_rad": [
+        0.9563539624214172
+      ],
+      "wrist_to_object_root_distance_m": 0.3584849188936086,
+      "wrist_position_error_m": 0.13499574610992748,
+      "wrist_rotation_error_rad": 0.44536981661615976,
+      "measured_finger_speed_l2_rad_s": 20.141945312823307
+    },
+    {
+      "frame_index": 640,
+      "time_s": 5.333333333333333,
+      "events": [
+        "end"
+      ],
+      "measured_wrist_position_world_m": [
+        -0.05994929373264313,
+        0.10317591577768326,
+        0.7859712839126587
+      ],
+      "measured_wrist_quaternion_wxyz": [
+        0.7049556374549866,
+        0.310418963432312,
+        -0.11869946122169495,
+        0.6265685558319092
+      ],
+      "target_wrist_position_world_m": [
+        0.04826919967276137,
+        0.0515386400687394,
+        0.8390219177100968
+      ],
+      "target_wrist_quaternion_wxyz": [
+        0.5245539291725007,
+        0.20049976475925346,
+        -0.0491746355021861,
+        0.8259690520500161
+      ],
+      "measured_finger_positions_rad": [
+        0.2841968536376953,
+        -0.13867205381393433,
+        0.12301842123270035,
+        -0.4686695337295532,
+        0.5282142162322998,
+        -0.046263065189123154,
+        0.8977695107460022,
+        0.4125976860523224,
+        0.9141020178794861,
+        0.017301253974437714,
+        0.9842779040336609,
+        0.06183191388845444,
+        0.9482753276824951,
+        0.07654248923063278,
+        0.941064178943634,
+        -0.03821567818522453,
+        0.8078300952911377,
+        0.12888509035110474,
+        1.45107901096344,
+        -0.46828708052635193
+      ],
+      "target_finger_positions_rad": [
+        0.7186188609869197,
+        -0.13869997266819148,
+        0.15970813790776556,
+        -0.4682926425989481,
+        0.5188250988928976,
+        -0.05791301326597134,
+        0.8932794758120058,
+        0.4127774816031769,
+        0.8926821175834017,
+        -0.01980934536968917,
+        0.9745573714802113,
+        0.054291646236655944,
+        0.9409017871895923,
+        0.06230803677682319,
+        0.917160144831089,
+        -0.02699249468536743,
+        0.7404255986743178,
+        0.1483051050993493,
+        1.46207357645834,
+        -0.468299845170305
+      ],
+      "measured_object_root_pose_world_wxyz": [
+        0.16372619569301605,
+        -0.1697443127632141,
+        0.7565804719924927,
+        0.8553637862205505,
+        -0.03472857549786568,
+        0.00805242545902729,
+        0.5167999267578125
+      ],
+      "measured_object_joint_positions_rad": [
+        0.9562485218048096
+      ],
+      "wrist_to_object_root_distance_m": 0.3540903776466545,
+      "wrist_position_error_m": 0.13111834465049865,
+      "wrist_rotation_error_rad": 0.5996420177602234,
+      "measured_finger_speed_l2_rad_s": 10.915700232594684
+    }
+  ],
+  "preliminary_segment_hypotheses": [
+    {
+      "start_s": 0.0,
+      "end_s": 1.5083333333333333,
+      "intent_hypothesis": "possible_approach",
+      "is_hypothesis": true,
+      "evidence": {
+        "measured_wrist_object_distance_change_m": -0.09911269339327938,
+        "target_wrist_vertical_change_m": -0.02876379516593275,
+        "measured_object_root_vertical_change_m": -0.0013941526412963867,
+        "measured_peak_finger_speed_l2_rad_s": 9.658865034089178
+      }
+    },
+    {
+      "start_s": 1.5083333333333333,
+      "end_s": 1.8666666666666667,
+      "intent_hypothesis": "possible_hand_object_interaction",
+      "is_hypothesis": true,
+      "evidence": {
+        "measured_wrist_object_distance_change_m": 0.22980085779513887,
+        "target_wrist_vertical_change_m": -0.003114797124595059,
+        "measured_object_root_vertical_change_m": -2.86102294921875e-06,
+        "measured_peak_finger_speed_l2_rad_s": 6.394787012398843
+      }
+    },
+    {
+      "start_s": 1.8666666666666667,
+      "end_s": 3.2916666666666665,
+      "intent_hypothesis": "possible_approach",
+      "is_hypothesis": true,
+      "evidence": {
+        "measured_wrist_object_distance_change_m": -0.03304444888852631,
+        "target_wrist_vertical_change_m": -0.013831656773092726,
+        "measured_object_root_vertical_change_m": -2.980232238769531e-07,
+        "measured_peak_finger_speed_l2_rad_s": 20.141945312823307
+      }
+    },
+    {
+      "start_s": 3.2916666666666665,
+      "end_s": 5.333333333333333,
+      "intent_hypothesis": "possible_reposition_or_hold",
+      "is_hypothesis": true,
+      "evidence": {
+        "measured_wrist_object_distance_change_m": -0.004394541246954098,
+        "target_wrist_vertical_change_m": -0.003333523403061145,
+        "measured_object_root_vertical_change_m": 1.1920928955078125e-07,
+        "measured_peak_finger_speed_l2_rad_s": 20.141945312823307
+      }
+    }
+  ],
+  "tracking": {
+    "max_joint_error": {
+      "joint_name": "right_wrist_yaw_joint",
+      "time_s": 1.4583333333333333,
+      "frame_index": 175,
+      "abs_error_rad": 0.8734457821489362,
+      "commanded_rad": 0.9192814634085683,
+      "measured_rad": 0.04583568125963211
+    },
+    "joint_max_errors_by_name": [
+      {
+        "joint_name": "right_wrist_yaw_joint",
+        "max_abs_error_rad": 0.8734457821489362,
+        "time_s": 1.4583333333333333
+      },
+      {
+        "joint_name": "right_finger1_joint1",
+        "max_abs_error_rad": 0.5370089211526743,
+        "time_s": 4.933333333333334
+      },
+      {
+        "joint_name": "right_wrist_roll_joint",
+        "max_abs_error_rad": 0.3881603497321844,
+        "time_s": 1.5333333333333332
+      },
+      {
+        "joint_name": "right_shoulder_roll_joint",
+        "max_abs_error_rad": 0.3762821890015528,
+        "time_s": 1.8333333333333333
+      },
+      {
+        "joint_name": "right_finger1_joint2",
+        "max_abs_error_rad": 0.2545179061687892,
+        "time_s": 0.041666666666666664
+      },
+      {
+        "joint_name": "right_shoulder_yaw_joint",
+        "max_abs_error_rad": 0.2449202175149195,
+        "time_s": 1.575
+      },
+      {
+        "joint_name": "right_wrist_pitch_joint",
+        "max_abs_error_rad": 0.2287285938024154,
+        "time_s": 1.6583333333333332
+      },
+      {
+        "joint_name": "waist_roll_joint",
+        "max_abs_error_rad": 0.20735208334607347,
+        "time_s": 1.8083333333333333
+      },
+      {
+        "joint_name": "right_shoulder_pitch_joint",
+        "max_abs_error_rad": 0.19902774038118443,
+        "time_s": 4.233333333333333
+      },
+      {
+        "joint_name": "waist_pitch_joint",
+        "max_abs_error_rad": 0.17950736682313817,
+        "time_s": 1.575
+      },
+      {
+        "joint_name": "waist_yaw_joint",
+        "max_abs_error_rad": 0.1780511533505531,
+        "time_s": 1.55
+      },
+      {
+        "joint_name": "right_finger5_joint2",
+        "max_abs_error_rad": 0.14816025019040308,
+        "time_s": 0.03333333333333333
+      },
+      {
+        "joint_name": "right_elbow_joint",
+        "max_abs_error_rad": 0.1306684596401647,
+        "time_s": 1.95
+      },
+      {
+        "joint_name": "right_finger5_joint1",
+        "max_abs_error_rad": 0.1265302348661208,
+        "time_s": 3.6999999999999997
+      },
+      {
+        "joint_name": "right_finger4_joint1",
+        "max_abs_error_rad": 0.11406901095199307,
+        "time_s": 4.933333333333334
+      },
+      {
+        "joint_name": "right_finger1_joint3",
+        "max_abs_error_rad": 0.09970889203718908,
+        "time_s": 0.03333333333333333
+      },
+      {
+        "joint_name": "right_finger4_joint3",
+        "max_abs_error_rad": 0.09748975585068598,
+        "time_s": 4.266666666666667
+      },
+      {
+        "joint_name": "right_finger2_joint2",
+        "max_abs_error_rad": 0.08402119501238098,
+        "time_s": 3.6083333333333334
+      },
+      {
+        "joint_name": "right_finger3_joint3",
+        "max_abs_error_rad": 0.08291035378818479,
+        "time_s": 2.325
+      },
+      {
+        "joint_name": "right_finger4_joint2",
+        "max_abs_error_rad": 0.08071869923876512,
+        "time_s": 0.85
+      },
+      {
+        "joint_name": "right_finger5_joint3",
+        "max_abs_error_rad": 0.07745392594834677,
+        "time_s": 2.2583333333333333
+      },
+      {
+        "joint_name": "right_finger1_joint4",
+        "max_abs_error_rad": 0.07444394866605861,
+        "time_s": 2.2666666666666666
+      },
+      {
+        "joint_name": "right_ankle_pitch_joint",
+        "max_abs_error_rad": 0.06402324039193681,
+        "time_s": 1.4
+      },
+      {
+        "joint_name": "right_finger3_joint1",
+        "max_abs_error_rad": 0.06387525695793694,
+        "time_s": 2.25
+      },
+      {
+        "joint_name": "right_finger2_joint1",
+        "max_abs_error_rad": 0.06191852156798561,
+        "time_s": 1.625
+      },
+      {
+        "joint_name": "left_ankle_pitch_joint",
+        "max_abs_error_rad": 0.06188223045177836,
+        "time_s": 1.3916666666666666
+      },
+      {
+        "joint_name": "right_finger3_joint2",
+        "max_abs_error_rad": 0.0602816038401659,
+        "time_s": 4.3
+      },
+      {
+        "joint_name": "right_knee_joint",
+        "max_abs_error_rad": 0.055857610882762004,
+        "time_s": 1.4333333333333333
+      },
+      {
+        "joint_name": "left_shoulder_roll_joint",
+        "max_abs_error_rad": 0.05325274431519819,
+        "time_s": 1.9166666666666667
+      },
+      {
+        "joint_name": "left_knee_joint",
+        "max_abs_error_rad": 0.051141604122263956,
+        "time_s": 1.4166666666666667
+      },
+      {
+        "joint_name": "left_shoulder_pitch_joint",
+        "max_abs_error_rad": 0.050255313693606786,
+        "time_s": 3.2666666666666666
+      },
+      {
+        "joint_name": "left_elbow_joint",
+        "max_abs_error_rad": 0.04847512140799437,
+        "time_s": 1.625
+      },
+      {
+        "joint_name": "right_ankle_roll_joint",
+        "max_abs_error_rad": 0.04597773052614382,
+        "time_s": 1.6416666666666666
+      },
+      {
+        "joint_name": "right_hip_roll_joint",
+        "max_abs_error_rad": 0.04396335057475771,
+        "time_s": 1.6416666666666666
+      },
+      {
+        "joint_name": "left_ankle_roll_joint",
+        "max_abs_error_rad": 0.04386081381312679,
+        "time_s": 1.6416666666666666
+      },
+      {
+        "joint_name": "left_hip_roll_joint",
+        "max_abs_error_rad": 0.04283711124360022,
+        "time_s": 1.6416666666666666
+      },
+      {
+        "joint_name": "right_hip_pitch_joint",
+        "max_abs_error_rad": 0.04273775163471552,
+        "time_s": 1.7416666666666667
+      },
+      {
+        "joint_name": "left_hip_pitch_joint",
+        "max_abs_error_rad": 0.04235292479473941,
+        "time_s": 1.7666666666666666
+      },
+      {
+        "joint_name": "right_finger5_joint4",
+        "max_abs_error_rad": 0.03833087581386263,
+        "time_s": 2.2583333333333333
+      },
+      {
+        "joint_name": "right_finger2_joint3",
+        "max_abs_error_rad": 0.03800228110193893,
+        "time_s": 4.366666666666666
+      },
+      {
+        "joint_name": "right_finger4_joint4",
+        "max_abs_error_rad": 0.035355166650019754,
+        "time_s": 3.05
+      },
+      {
+        "joint_name": "right_finger3_joint4",
+        "max_abs_error_rad": 0.025219456431206003,
+        "time_s": 4.983333333333333
+      },
+      {
+        "joint_name": "right_finger2_joint4",
+        "max_abs_error_rad": 0.018231625083807268,
+        "time_s": 4.366666666666666
+      },
+      {
+        "joint_name": "left_shoulder_yaw_joint",
+        "max_abs_error_rad": 0.015873499377787814,
+        "time_s": 1.95
+      },
+      {
+        "joint_name": "left_hip_yaw_joint",
+        "max_abs_error_rad": 0.014729042560506257,
+        "time_s": 0.775
+      },
+      {
+        "joint_name": "right_hip_yaw_joint",
+        "max_abs_error_rad": 0.013886797764384111,
+        "time_s": 1.7083333333333333
+      },
+      {
+        "joint_name": "left_wrist_pitch_joint",
+        "max_abs_error_rad": 0.011466020727390737,
+        "time_s": 1.625
+      },
+      {
+        "joint_name": "left_wrist_yaw_joint",
+        "max_abs_error_rad": 0.001409522017810536,
+        "time_s": 1.9666666666666666
+      },
+      {
+        "joint_name": "left_wrist_roll_joint",
+        "max_abs_error_rad": 9.780480995668268e-05,
+        "time_s": 2.5666666666666664
+      }
+    ],
+    "max_wrist_position_error_m": 0.1955216053160152,
+    "max_wrist_rotation_error_rad": 1.1472858729423034,
+    "minimum_wrist_to_object_root_distance_m": 0.16172850998699606
+  },
+  "physical_outcome": {
+    "object_max_root_rise_m": 0.0,
+    "object_final_displacement_m": [
+      0.0005361437797546387,
+      -0.0025302767753601074,
+      -0.0013971924781799316
+    ],
+    "object_joint_min_rad": [
+      0.7618111371994019
+    ],
+    "object_joint_max_rad": [
+      0.9564862847328186
+    ],
+    "grasp_success_verified": false,
+    "two_snips_verified": false,
+    "interpretation": "No positive object root rise was observed; lifting was not achieved."
+  },
+  "interpretation_limits": [
+    "Segment intents are hypotheses inferred from motion, not task labels or contact verification.",
+    "Wrist-to-object-root proximity is not fingertip contact or proof of ring insertion.",
+    "Targets are diagnostic references; all rendering snapshots are measured physical states.",
+    "No force/contact record is available in this capture; failure causes require multimodal inspection."
+  ],
+  "provenance": {
+    "reference_path": "outputs/visualization/small_tabel/g1_wuji_lowered_20cm_left_10cm_orbit_left_30deg_forward_10cm_turn_right_20deg_head_camera/g1_wuji_ik_states.npz",
+    "physics_path": "outputs/visualization/small_table/astra_observer_round1_retry1/physics/isaac_physics_states.npz",
+    "reference_sha256": "f76f640dc747510cea5157a3e707ee454771e3bec9ba7e7ec1b2fd053ba00705",
+    "physics_sha256": "e988e9f3546bb101b4d574f31678ca74ff2cc5a7699bf91282719b2362aae4c4",
+    "capture_report_reference_hash_verified": true,
+    "commanded_joint_reference_match_verified": true,
+    "pelvis_support": "fixed-base articulation following the saved IK pelvis pose",
+    "object_state_overwrites_after_initialization": 0,
+    "robot_joint_state_overwrites_after_initialization": 0
+  },
+  "physical_asset_audit": {
+    "colliders": [
+      {
+        "path": "/World/Scissors/bottom/bottom/collisions/bottom/bottom_xform/bottom",
+        "type": "Mesh",
+        "mesh_approximation": "convexDecomposition",
+        "applied_schemas": [
+          "PhysicsCollisionAPI",
+          "PhysicsMeshCollisionAPI",
+          "PhysxConvexDecompositionCollisionAPI"
+        ]
+      },
+      {
+        "path": "/World/Scissors/bottom/top/collisions/top/top_xform/top",
+        "type": "Mesh",
+        "mesh_approximation": "convexDecomposition",
+        "applied_schemas": [
+          "PhysicsCollisionAPI",
+          "PhysicsMeshCollisionAPI",
+          "PhysxConvexDecompositionCollisionAPI"
+        ]
+      }
+    ],
+    "revolute_joints": [
+      {
+        "path": "/World/Scissors/joints/scissors_joint",
+        "axis": "X",
+        "lower_limit_deg": 0.0,
+        "upper_limit_deg": 114.59156036376953
+      }
+    ],
+    "ring_holes_verified": false,
+    "note": "Authoring metadata is diagnostic; cooked collider hole topology needs inspection."
+  }
+}

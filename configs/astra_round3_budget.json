@@ -1,0 +1,22 @@
+{
+  "model": "gpt-6.1-sol",
+  "service_tier": "default",
+  "max_calls": null,
+  "max_wall_seconds": 1800,
+  "max_sim_seconds": 60.0,
+  "max_total_tokens": 2000000,
+  "max_output_tokens": 8192,
+  "request_timeout_s": 120,
+  "reasoning_effort": "medium",
+  "count_input_tokens_before_send": true,
+  "image_input_token_upper_bound": null,
+  "image_token_bound_confirmed": false,
+  "max_cost_usd": 12.0,
+  "input_usd_per_million": 2.0,
+  "cached_input_usd_per_million": 0.1,
+  "cache_write_usd_per_million": 2.5,
+  "output_usd_per_million": 10.0,
+  "pricing_reference": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
+  "pricing_checked_date": "2026-10-21",
+  "notes": "No fixed generation-call count. Retain the previous 12 USD total ceiling, with 30 minutes wall time and 60 physics seconds. Count the exact model-specific text/image/schema input before each generation instead of inheriting Astra image bounds. Standard processing only. This file does not start resources."
+}

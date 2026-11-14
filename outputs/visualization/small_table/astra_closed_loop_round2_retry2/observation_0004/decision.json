@@ -1,0 +1,19 @@
+{
+  "decision_id": "a7939f8e-6f31-4b72-a5c1-2e908d846b53",
+  "episode_id": "bd2b1f4616bf48cab5be5afa9a44fd24",
+  "observation_id": "bd2b1f4616bf48cab5be5afa9a44fd24:120",
+  "step_id": 120,
+  "trajectory_version": 1,
+  "action": "stop",
+  "reason": "实测第一指基关节为0.0474957，略低于下限0.0475，且跟踪误差约0.303弧度。上一运动因指关节限位被拒绝、执行零步；补充证据仍未说明合法起点恢复机制及跟踪不足原因。当前无手部接触或穿环证据，不宜继续增加位移或屈指。",
+  "expected_effect": "停止本轮运动尝试，不推进参考撤离段。需先明确限位数值容差、合法恢复机制及第一指跟踪异常，再恢复低速接近；本次不宣称穿环、提起或开合成功。",
+  "execute_steps": null,
+  "duration_s": null,
+  "transition_s": null,
+  "delta_position_world_m": null,
+  "delta_rotation_world_rotvec_rad": null,
+  "finger_delta_rad": null,
+  "keyframes": null,
+  "reference_end_s": null,
+  "evidence_request": null
+}

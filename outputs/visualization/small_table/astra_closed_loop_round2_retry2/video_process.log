@@ -1,0 +1,19 @@
+{"video_until_s": 1.5, "phase": "receive", "unique_rendered_states": 1}
+{"video_until_s": 4.5, "phase": "analyze", "unique_rendered_states": 1}
+{"video_until_s": 8.5, "phase": "decision", "unique_rendered_states": 1}
+{"video_until_s": 9.5, "phase": "execute", "unique_rendered_states": 24}
+{"video_until_s": 11.5, "phase": "feedback", "unique_rendered_states": 24}
+{"video_until_s": 13.0, "phase": "receive", "unique_rendered_states": 24}
+{"video_until_s": 16.0, "phase": "analyze", "unique_rendered_states": 24}
+{"video_until_s": 20.0, "phase": "decision", "unique_rendered_states": 24}
+{"video_until_s": 23.0, "phase": "rejected", "unique_rendered_states": 24}
+{"video_until_s": 24.5, "phase": "receive", "unique_rendered_states": 24}
+{"video_until_s": 27.5, "phase": "analyze", "unique_rendered_states": 24}
+{"video_until_s": 31.5, "phase": "decision", "unique_rendered_states": 24}
+{"video_until_s": 34.5, "phase": "rejected", "unique_rendered_states": 24}
+{"video_until_s": 36.0, "phase": "receive", "unique_rendered_states": 24}
+{"video_until_s": 39.0, "phase": "analyze", "unique_rendered_states": 24}
+{"video_until_s": 43.0, "phase": "decision", "unique_rendered_states": 24}
+{"video_until_s": 46.0, "phase": "stopped", "unique_rendered_states": 24}
+{"video_until_s": 51.0, "phase": "finished", "unique_rendered_states": 24}
+/home/yujia/yuzhen/REGRIND/outputs/visualization/small_table/astra_closed_loop_round2_retry2/video/index.html

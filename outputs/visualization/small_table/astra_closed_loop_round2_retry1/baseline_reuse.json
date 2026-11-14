@@ -1,0 +1,15 @@
+{
+  "source": "/home/yujia/yuzhen/REGRIND/outputs/visualization/small_table/astra_observer_round1_retry1",
+  "provenance": {
+    "reference_path": "outputs/visualization/small_tabel/g1_wuji_lowered_20cm_left_10cm_orbit_left_30deg_forward_10cm_turn_right_20deg_head_camera/g1_wuji_ik_states.npz",
+    "physics_path": "outputs/visualization/small_table/astra_observer_round1_retry1/physics/isaac_physics_states.npz",
+    "reference_sha256": "f76f640dc747510cea5157a3e707ee454771e3bec9ba7e7ec1b2fd053ba00705",
+    "physics_sha256": "e988e9f3546bb101b4d574f31678ca74ff2cc5a7699bf91282719b2362aae4c4",
+    "capture_report_reference_hash_verified": true,
+    "commanded_joint_reference_match_verified": true,
+    "pelvis_support": "fixed-base articulation following the saved IK pelvis pose",
+    "object_state_overwrites_after_initialization": 0,
+    "robot_joint_state_overwrites_after_initialization": 0
+  },
+  "extra_api_calls": 0
+}

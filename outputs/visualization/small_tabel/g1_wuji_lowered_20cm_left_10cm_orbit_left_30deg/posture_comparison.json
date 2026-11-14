@@ -1,0 +1,122 @@
+{
+  "waist_yaw_joint": {
+    "before_orbit": {
+      "min_deg": -3.219365489193733,
+      "max_deg": 24.986254840309314,
+      "mean_abs_deg": 9.89028031615882
+    },
+    "orbit_left_30deg": {
+      "min_deg": -14.307182665446454,
+      "max_deg": 22.327700340923833,
+      "mean_abs_deg": 11.166981242007703
+    }
+  },
+  "waist_roll_joint": {
+    "before_orbit": {
+      "min_deg": -15.18733864432772,
+      "max_deg": 26.806633435808468,
+      "mean_abs_deg": 8.485647275235982
+    },
+    "orbit_left_30deg": {
+      "min_deg": -0.5137963656019888,
+      "max_deg": 25.167551155589525,
+      "mean_abs_deg": 9.364162653328147
+    }
+  },
+  "waist_pitch_joint": {
+    "before_orbit": {
+      "min_deg": 0.1792816570541761,
+      "max_deg": 18.7051552803878,
+      "mean_abs_deg": 8.30464094579656
+    },
+    "orbit_left_30deg": {
+      "min_deg": -1.3496303289977494,
+      "max_deg": 23.678674694930613,
+      "mean_abs_deg": 7.163695251884416
+    }
+  },
+  "right_shoulder_pitch_joint": {
+    "before_orbit": {
+      "min_deg": -55.095181009366684,
+      "max_deg": -35.26019329021875,
+      "mean_abs_deg": 43.41821689984196
+    },
+    "orbit_left_30deg": {
+      "min_deg": -72.31374219701823,
+      "max_deg": -35.89511131146838,
+      "mean_abs_deg": 43.10599595982396
+    }
+  },
+  "right_shoulder_roll_joint": {
+    "before_orbit": {
+      "min_deg": -41.31870220523046,
+      "max_deg": 15.672260270260285,
+      "mean_abs_deg": 17.07692306880422
+    },
+    "orbit_left_30deg": {
+      "min_deg": -75.56345776548062,
+      "max_deg": -0.41000296482177934,
+      "mean_abs_deg": 20.531635366819064
+    }
+  },
+  "right_shoulder_yaw_joint": {
+    "before_orbit": {
+      "min_deg": -30.945875055985848,
+      "max_deg": -0.20137797763453877,
+      "mean_abs_deg": 20.5778945000224
+    },
+    "orbit_left_30deg": {
+      "min_deg": -30.978599438875047,
+      "max_deg": 3.9751994861299234,
+      "mean_abs_deg": 13.555285244857876
+    }
+  },
+  "right_elbow_joint": {
+    "before_orbit": {
+      "min_deg": 38.80131481627342,
+      "max_deg": 64.67253398818481,
+      "mean_abs_deg": 49.98997849910878
+    },
+    "orbit_left_30deg": {
+      "min_deg": 49.81759911764527,
+      "max_deg": 66.82765241562765,
+      "mean_abs_deg": 53.92035722478117
+    }
+  },
+  "right_wrist_roll_joint": {
+    "before_orbit": {
+      "min_deg": -42.150363372990526,
+      "max_deg": -1.8514323281107348,
+      "mean_abs_deg": 22.960875765687856
+    },
+    "orbit_left_30deg": {
+      "min_deg": -47.476059238414166,
+      "max_deg": 1.456921140450916,
+      "mean_abs_deg": 23.96122892886653
+    }
+  },
+  "right_wrist_pitch_joint": {
+    "before_orbit": {
+      "min_deg": -19.833500861237482,
+      "max_deg": 36.24884996011626,
+      "mean_abs_deg": 13.841703048609743
+    },
+    "orbit_left_30deg": {
+      "min_deg": -13.674275459899702,
+      "max_deg": 18.17265856366604,
+      "mean_abs_deg": 5.601535831897493
+    }
+  },
+  "right_wrist_yaw_joint": {
+    "before_orbit": {
+      "min_deg": -56.00530538740641,
+      "max_deg": 13.553875223877359,
+      "mean_abs_deg": 33.509786201973554
+    },
+    "orbit_left_30deg": {
+      "min_deg": -7.604366382711191,
+      "max_deg": 55.125311044847564,
+      "mean_abs_deg": 9.862105533871999
+    }
+  }
+}

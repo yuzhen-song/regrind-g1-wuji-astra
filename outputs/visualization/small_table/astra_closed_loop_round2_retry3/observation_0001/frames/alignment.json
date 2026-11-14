@@ -1,0 +1,8 @@
+[
+  {
+    "matched_bodies": 55,
+    "max_body_position_error_m": 6.61460042473842e-07,
+    "max_body_rotation_error_rad": 5.116382240806028e-07,
+    "time_s": 0.0
+  }
+]

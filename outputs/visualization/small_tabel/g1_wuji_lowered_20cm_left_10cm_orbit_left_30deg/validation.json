@@ -1,0 +1,40 @@
+{
+  "samples": 641,
+  "orbit_left_deg": 30.0,
+  "orbit_world_yaw_delta_deg": -29.999999999999996,
+  "orbit_center_xy_m": [
+    0.1631900519132614,
+    -0.167214035987854
+  ],
+  "g1_base_before_orbit_xy_m": [
+    -0.19773127710693408,
+    0.2852524522059506
+  ],
+  "g1_base_after_orbit_xy_m": [
+    0.07685625631103264,
+    0.40509410165921034
+  ],
+  "orbit_radius_before_m": 0.5787833175551439,
+  "orbit_radius_after_m": 0.5787833175551439,
+  "robot_left_displacement_projection_m": 0.2456913418641049,
+  "foot_targets_rigidly_rotated_about_scissors": true,
+  "heading_rotated_with_stance": true,
+  "unchanged_hand_object_table_targets": true,
+  "unchanged_fingers_orientations_timing": true,
+  "g1_joint_limit_violation_max_rad": 0.0,
+  "wrist_actual_position_error_max_m": 4.022885028151981e-05,
+  "wrist_actual_orientation_error_max_deg": 0.0011251101973569016,
+  "object_actual_position_error_max_m": 0.0,
+  "object_actual_orientation_error_max_rad": 1.3884893853634802e-16,
+  "foot_actual_position_drift_max_m": 9.455079112646603e-07,
+  "preserved_existing_files": 60,
+  "preserved_existing_file_changes": [],
+  "video_full_decode_passed": true,
+  "video_frames": 161,
+  "video_fps": 30.0,
+  "video_resolution": [
+    1280,
+    720
+  ],
+  "html_local_links_valid": true
+}

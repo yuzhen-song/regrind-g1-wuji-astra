@@ -1,0 +1,15 @@
+{
+  "input": "data/retargeted_traj/wujihand/scissors/retargeted_120fps.h5",
+  "video": "outputs/visualization/wuji_reference.mp4",
+  "mode": "reference",
+  "renderer": "MuJoCo 3.3.7 EGL (rendering only)",
+  "frames": 161,
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "duration_s": 5.366666666666666,
+  "object_max_rise_m": 0.1960223913192749,
+  "physics_engine": null,
+  "mjcf_isaac_max_body_error_m": null,
+  "rl_started": false
+}

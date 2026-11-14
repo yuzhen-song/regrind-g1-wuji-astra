@@ -1,0 +1,133 @@
+{"index": 1, "free_mib": 97244, "utilization_percent": 0, "temperature_c": 44, "safe_to_start": true}
+Loading user config located at: '/home/yujia/yuzhen/REGRIND/.runtime/config/kit-settings/user.config.json'
+[Info] [carb] Logging to file: /home/yujia/yuzhen/REGRIND/.venv/lib/python3.11/site-packages/isaacsim/kit/logs/Kit/Isaac-Sim/5.1/kit_20261018_143447.log
+2026-10-18T21:34:47Z [0ms] [Warning] [carb.crashreporter-breakpad.plugin] [previous crash] preventing upload of minidump due to user opt-out: '/home/yujia/yuzhen/REGRIND/.venv/lib/python3.11/site-packages/isaacsim/kit/data/Kit/Isaac-Sim/5.1/3f9b65a3-23d7-4d59-76f74895-4d366b9c.dmp'
+2026-10-18T21:34:47Z [108ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+2026-10-18T21:34:47Z [411ms] [Warning] [omni.platforminfo.plugin] failed to open the default display.  Can't verify X Server version.
+2026-10-18T21:34:48Z [710ms] [Warning] [carb] Acquiring non optional plugin interface which is not listed as dependency: [omni::physx::IPhysxBenchmarks v1.0] (plugin: <default plugin>), by client: omni.physics.physx.plugin. Add it to CARB_PLUGIN_IMPL_DEPS() macro of a client.
+2026-10-18T21:34:48Z [940ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+2026-10-18T21:34:52Z [5,205ms] [Warning] [carb.cudainterop.plugin] CUDA_VISIBLE_DEVICES environment variable is set.
+2026-10-18T21:34:52Z [5,205ms] [Warning] [carb.cudainterop.plugin] Note CUDA device enumeration and Omniverse device enumeration are different.
+2026-10-18T21:34:52Z [5,205ms] [Warning] [carb.cudainterop.plugin] Setting CUDA_VISIBLE_DEVICES can lead to undesired behavior or crashes.
+2026-10-18T21:34:52Z [5,578ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition
+2026-10-18T21:34:52Z [5,578ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 595.91.07     | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA RTX PRO 6000 Blackwell .. |        |     | 97887   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2bb4      | abedf50e.. |
+|     |                                  |        |     |            | 1         |            |
+|---------------------------------------------------------------------------------------------|
+| 1   | NVIDIA RTX PRO 6000 Blackwell .. | Yes: 0 |     | 97887   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2bb4      | 289b44d7.. |
+|     |                                  |        |     |            | 3         |            |
+|=============================================================================================|
+| OS: 24.04.5 LTS (Noble Numbat) ubuntu, Version: 24.04.5, Kernel: 7.0.0-38-generic
+| Processor: AMD Ryzen 9 9950X3D 16-Core Processor
+| Cores: 16 | Logical Cores: 32
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 94156 | Free Memory: 59994
+| Total Page/Swap (MB): 8191 | Free Page/Swap: 8191
+|---------------------------------------------------------------------------------------------|
+2026-10-18T21:34:53Z [5,878ms] [Warning] [gpu.foundation.plugin] PCIe link width current (8) and maximum (16) for device 1 don't match.
+2026-10-18T21:34:53Z [5,878ms] [Warning] [gpu.foundation.plugin] IOMMU is enabled.
+2026-10-18T21:34:53Z [5,878ms] [Warning] [gpu.foundation.plugin] Detected IOMMU is enabled. Running CUDA peer-to-peer bandwidth and latency validation.
+Unidirectional P2P=Enabled Bandwidth (P2P Writes) Matrix (GB/s)
+   D\D     0 
+     0 1500.96 
+P2P=Enabled Latency (P2P Writes) Matrix (us)
+   GPU     0 
+     0   1.02 
+
+   CPU     0 
+     0   1.79 
+2026-10-18T21:34:54Z [7,115ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-10-18T21:34:54Z [7,115ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-10-18T21:34:54Z [7,194ms] [Warning] [gpu.foundation.plugin] Skipping NVIDIA GPU due CUDA being in bad state: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition
+2026-10-18T21:34:54Z [7,195ms] [Warning] [gpu.foundation.plugin] Please restart your system if CUDA is known to work in your system.
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 595.91.07     | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA RTX PRO 6000 Blackwell .. |        |     | 97887   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2bb4      | abedf50e.. |
+|     |                                  |        |     |            | 1         |            |
+|---------------------------------------------------------------------------------------------|
+| 1   | NVIDIA RTX PRO 6000 Blackwell .. | Yes: 0 |     | 97887   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2bb4      | 289b44d7.. |
+|     |                                  |        |     |            | 3         |            |
+|=============================================================================================|
+| OS: 24.04.5 LTS (Noble Numbat) ubuntu, Version: 24.04.5, Kernel: 7.0.0-38-generic
+| Processor: AMD Ryzen 9 9950X3D 16-Core Processor
+| Cores: 16 | Logical Cores: 32
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 94156 | Free Memory: 59823
+| Total Page/Swap (MB): 8191 | Free Page/Swap: 8191
+|---------------------------------------------------------------------------------------------|
+2026-10-18T21:34:54Z [7,579ms] [Warning] [gpu.foundation.plugin] PCIe link width current (8) and maximum (16) for device 1 don't match.
+Unidirectional P2P=Enabled Bandwidth (P2P Writes) Matrix (GB/s)
+   D\D     0 
+     0 1422.72 
+P2P=Enabled Latency (P2P Writes) Matrix (us)
+   GPU     0 
+     0   1.05 
+
+   CPU     0 
+     0   2.61 
+2026-10-18T21:34:54Z [7,584ms] [Warning] [gpu.foundation.plugin] IOMMU is enabled.
+2026-10-18T21:34:54Z [7,584ms] [Warning] [gpu.foundation.plugin] Detected IOMMU is enabled. Running CUDA peer-to-peer bandwidth and latency validation.
+Unidirectional P2P=Enabled Bandwidth (P2P Writes) Matrix (GB/s)
+   D\D     0 
+     0 1502.40 
+P2P=Enabled Latency (P2P Writes) Matrix (us)
+   GPU     0 
+     0   1.11 
+
+   CPU     0 
+     0   2.53 
+2026-10-18T21:34:55Z [7,701ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-10-18T21:34:55Z [7,701ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-10-18T21:34:55Z [7,721ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-10-18T21:34:55Z [7,721ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-10-18T21:34:55Z [7,729ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+[INFO][AppLauncher]: Using device: cpu
+[INFO][AppLauncher]: Loading experience file: /home/yujia/yuzhen/REGRIND/vendor/IsaacLab/apps/isaaclab.python.headless.kit
+SUPPORT BODIES [] [Sdf.Path('/World/G1Wuji/pelvis/pelvis')]
+COLLISION COUNTS {'robot': 69, 'scissors': 2, 'table': 1}
+PHYSICS JOINTS ['left_hip_pitch_joint', 'right_hip_pitch_joint', 'waist_yaw_joint', 'left_hip_roll_joint', 'right_hip_roll_joint', 'waist_roll_joint', 'left_hip_yaw_joint', 'right_hip_yaw_joint', 'waist_pitch_joint', 'left_knee_joint', 'right_knee_joint', 'left_shoulder_pitch_joint', 'right_shoulder_pitch_joint', 'left_ankle_pitch_joint', 'right_ankle_pitch_joint', 'left_shoulder_roll_joint', 'right_shoulder_roll_joint', 'left_ankle_roll_joint', 'right_ankle_roll_joint', 'left_shoulder_yaw_joint', 'right_shoulder_yaw_joint', 'left_elbow_joint', 'right_elbow_joint', 'left_wrist_roll_joint', 'right_wrist_roll_joint', 'left_wrist_pitch_joint', 'right_wrist_pitch_joint', 'left_wrist_yaw_joint', 'right_wrist_yaw_joint', 'right_finger1_joint1', 'right_finger2_joint1', 'right_finger3_joint1', 'right_finger4_joint1', 'right_finger5_joint1', 'right_finger1_joint2', 'right_finger2_joint2', 'right_finger3_joint2', 'right_finger4_joint2', 'right_finger5_joint2', 'right_finger1_joint3', 'right_finger2_joint3', 'right_finger3_joint3', 'right_finger4_joint3', 'right_finger5_joint3', 'right_finger1_joint4', 'right_finger2_joint4', 'right_finger3_joint4', 'right_finger4_joint4', 'right_finger5_joint4']
+PHYSICS BODIES ['pelvis', 'left_hip_pitch_link', 'right_hip_pitch_link', 'waist_yaw_link', 'left_hip_roll_link', 'right_hip_roll_link', 'waist_roll_link', 'left_hip_yaw_link', 'right_hip_yaw_link', 'torso_link', 'left_knee_link', 'right_knee_link', 'left_shoulder_pitch_link', 'right_shoulder_pitch_link', 'left_ankle_pitch_link', 'right_ankle_pitch_link', 'left_shoulder_roll_link', 'right_shoulder_roll_link', 'left_ankle_roll_link', 'right_ankle_roll_link', 'left_shoulder_yaw_link', 'right_shoulder_yaw_link', 'left_elbow_link', 'right_elbow_link', 'left_wrist_roll_link', 'right_wrist_roll_link', 'left_wrist_pitch_link', 'right_wrist_pitch_link', 'left_wrist_yaw_link', 'right_wrist_yaw_link', 'root', 'right_hand', 'right_palm_link', 'right_finger1_link1', 'right_finger2_link1', 'right_finger3_link1', 'right_finger4_link1', 'right_finger5_link1', 'right_finger1_link2', 'right_finger2_link2', 'right_finger3_link2', 'right_finger4_link2', 'right_finger5_link2', 'right_finger1_link3', 'right_finger2_link3', 'right_finger3_link3', 'right_finger4_link3', 'right_finger5_link3', 'right_finger1_link4', 'right_finger2_link4', 'right_finger3_link4', 'right_finger4_link4', 'right_finger5_link4']
+SCISSORS BODIES ['bottom', 'top']
+{"event": "observe", "wall_time": 1792359299.6187766, "step_id": 0, "simulation_time_s": 0.0, "round_id": 1}
+{"event": "api_receive", "wall_time": 1792359301.7845938, "step_id": 0, "simulation_time_s": 0.0, "round_id": 1, "image_count": 2}
+{"event": "decision", "wall_time": 1792359315.1258962, "step_id": 0, "simulation_time_s": 0.0, "round_id": 1, "decision": {"decision_id": "d0a7e63c-6dc9-4e1c-aeef-bf481b29d034", "episode_id": "bd2b1f4616bf48cab5be5afa9a44fd24", "observation_id": "bd2b1f4616bf48cab5be5afa9a44fd24:0", "step_id": 0, "trajectory_version": 0, "action": "replace", "reason": "双环碰撞孔道已验证，但当前手指仍高于环面，尚无穿环证据。将参考前0.182秒的接近放慢至1秒，并减小第一指屈曲，检查历史上出现的跟踪不足；不进入快速撤离段。", "expected_effect": "腕部缓慢向柄环方向移动约6厘米并下降约2.5厘米，形成温和预备手形。执行后核查实测腕姿、第一指跟踪及指环相对位置；本段不预期完成穿环或提起。", "execute_steps": 120, "duration_s": 1.0, "transition_s": null, "delta_position_world_m": null, "delta_rotation_world_rotvec_rad": null, "finger_delta_rad": null, "keyframes": [{"t_s": 1.0, "position_world_m": [0.0474242304, -0.0595649952, 0.8631788642], "quaternion_wxyz": [0.255668712, 0.502493886, 0.471262207, 0.67826642], "finger_positions_rad": [0.35, 0.3, 0.2, 0.08, 0.0406389, -0.0646949, 0.0313464, 0.0107117, 0.157798, 0.060637, 0.1864623, 0.0680849, 0.2214401, 0.2248186, 0.1695418, 0.0591437, 0.3372806, 0.3631857, 0.1541382, 0.0161681]}], "reference_end_s": 0.18181818181818182, "evidence_request": null}}
+{"event": "execute_begin", "wall_time": 1792359315.7767942, "step_id": 0, "simulation_time_s": 0.0, "round_id": 1, "execute_steps": 120}
+{"event": "execute_end", "wall_time": 1792359317.9033122, "step_id": 120, "simulation_time_s": 1.0, "round_id": 1, "receipt": {"decision_id": "d0a7e63c-6dc9-4e1c-aeef-bf481b29d034", "episode_id": "bd2b1f4616bf48cab5be5afa9a44fd24", "action": "replace", "trajectory_version": 1, "reference_start_s": 0.0, "actual_start_s": 0.0, "retimed": false, "clipped": false, "status": "committed", "candidate_id": "d0a7e63c-6dc9-4e1c-aeef-bf481b29d034", "candidate_duration_s": 1.0, "proposed_steps": 120, "permitted_execution_steps": 120, "reference_end_s": 0.18181818181818182, "joins_measured_state": true, "quaternion_policy": "unit-normalized, shortest-arc SLERP", "suffix_policy": "discard unexecuted suffix after commit; replan from measured state", "executed_steps": 120, "discarded_suffix_steps": 0, "reference_time_s": 0.18181818181818182, "candidate_time_s": 1.0, "actual_time_s": 1.0, "observation_id": "bd2b1f4616bf48cab5be5afa9a44fd24:120", "step_id": 120, "reason": "双环碰撞孔道已验证，但当前手指仍高于环面，尚无穿环证据。将参考前0.182秒的接近放慢至1秒，并减小第一指屈曲，检查历史上出现的跟踪不足；不进入快速撤离段。", "expected_effect": "腕部缓慢向柄环方向移动约6厘米并下降约2.5厘米，形成温和预备手形。执行后核查实测腕姿、第一指跟踪及指环相对位置；本段不预期完成穿环或提起。", "interrupted_by": null, "task_evaluation": {"success": false, "phase": "acquire_grasp", "completed_cycles": 0, "cycle_state": "seek_open", "reasons": ["insufficient_whole_object_clearance", "hand_contact_missing", "finger_ring_insertion_unverified"], "diagnostics": {"min_object_z_m": 0.7515207389372968, "clearance_m": -0.0004792610627032401, "table_top_z_m": 0.752, "contact_source_available": true, "hand_contact_bodies": [], "ring_finger_matches": {"bottom": [], "top": []}, "scissors_angle_rad": 0.7616990208625793, "hold_duration_s": 0.0}, "geometry_errors": [], "unsafe": false}, "actual_joint_tracking_error_max_rad": 0.30250431448221204}}
+{"event": "observe", "wall_time": 1792359317.904734, "step_id": 120, "simulation_time_s": 1.0, "round_id": 2}
+{"event": "api_receive", "wall_time": 1792359320.3954682, "step_id": 120, "simulation_time_s": 1.0, "round_id": 2, "image_count": 6}
+{"event": "decision", "wall_time": 1792359335.6820095, "step_id": 120, "simulation_time_s": 1.0, "round_id": 2, "decision": {"decision_id": "c7e6d09a-426b-4b5c-a21e-9f037c8dd812", "episode_id": "bd2b1f4616bf48cab5be5afa9a44fd24", "observation_id": "bd2b1f4616bf48cab5be5afa9a44fd24:120", "step_id": 120, "trajectory_version": 1, "action": "replace", "reason": "实测无手部接触、双环穿入未确认；第一指基部仍落后目标0.303弧度，原因不明。取消该关节的大幅屈曲要求，从实测手形缓慢向环孔接近。部分指端已接近桌面，本段不再降低腕高，也不进入参考快速撤离段。", "expected_effect": "腕部用1秒向世界坐标+x移动2厘米、−y移动2.5厘米，保持腕姿及近似实测手形，缩小指端与双环的水平偏差。随后检查实测跟踪、桌面或自碰撞接触及指环匹配；不将本段视为已穿环或提起。", "execute_steps": 120, "duration_s": 1.0, "transition_s": null, "delta_position_world_m": null, "delta_rotation_world_rotvec_rad": null, "finger_delta_rad": null, "keyframes": [{"t_s": 1.0, "position_world_m": [0.021149, -0.058158, 0.847047], "quaternion_wxyz": [0.272821784, 0.53870672, 0.435192794, 0.667810321], "finger_positions_rad": [0.05, 0.29223, 0.19389, 0.0776, 0.03816, -0.05817, 0.02974, 0.01019, 0.15563, 0.05127, 0.17948, 0.06532, 0.21542, 0.18371, 0.16318, 0.05691, 0.29604, 0.24266, 0.14692, 0.01517]}], "reference_end_s": 0.2727272727272727, "evidence_request": null}}
+{"event": "rejected", "wall_time": 1792359335.6837974, "step_id": 120, "simulation_time_s": 1.0, "round_id": 2, "receipt": {"status": "rejected", "executed_steps": 0, "decision_id": "c7e6d09a-426b-4b5c-a21e-9f037c8dd812", "reason": "candidate or measured start violates finger joint limits", "reference_time_s": 0.18181818181818182, "actual_time_s": 1.0, "trajectory_version": 1, "clipped": false, "retimed": false}}
+{"event": "observe", "wall_time": 1792359335.6849205, "step_id": 120, "simulation_time_s": 1.0, "round_id": 3}
+{"event": "api_receive", "wall_time": 1792359335.6915758, "step_id": 120, "simulation_time_s": 1.0, "round_id": 3, "image_count": 6}
+{"event": "decision", "wall_time": 1792359346.1125503, "step_id": 120, "simulation_time_s": 1.0, "round_id": 3, "decision": {"decision_id": "9e64bdf6-5b8e-4c11-a267-83991e967b46", "episode_id": "bd2b1f4616bf48cab5be5afa9a44fd24", "observation_id": "bd2b1f4616bf48cab5be5afa9a44fd24:120", "step_id": 120, "trajectory_version": 1, "action": "request_evidence", "reason": "上一提案被拒，执行零步。第一指基关节实测0.04749569，比下限0.0475低约4.31微弧度，可能导致所有从实测状态起步的轨迹被拒；同时该关节跟踪误差约0.303弧度，原因未明。目前无手部接触或穿环证据，不继续叠加位移或屈指。", "expected_effect": "先区分数值边界校验问题与真实关节阻碍，确认可合法执行的慢速接近方案；本次不推进物理状态或参考时间。", "execute_steps": null, "duration_s": null, "transition_s": null, "delta_position_world_m": null, "delta_rotation_world_rotvec_rad": null, "finger_delta_rad": null, "keyframes": null, "reference_end_s": null, "evidence_request": "请提供上次拒绝的具体关节、数值、轨迹时刻及其属于实测起点还是候选目标，并说明实测起点的限位数值容差及合法恢复机制，不放宽物理限位。另请提供right_finger1_joint1的驱动目标、力矩/饱和状态、限位与自碰撞接触记录，以判断其持续跟踪不足的原因。"}}
+{"event": "evidence_requested", "wall_time": 1792359346.1131823, "step_id": 120, "simulation_time_s": 1.0, "round_id": 3, "receipt": {"decision_id": "9e64bdf6-5b8e-4c11-a267-83991e967b46", "episode_id": "bd2b1f4616bf48cab5be5afa9a44fd24", "action": "request_evidence", "trajectory_version": 1, "reference_start_s": 0.18181818181818182, "actual_start_s": 1.0, "retimed": false, "clipped": false, "status": "request_evidence", "evidence_request": "请提供上次拒绝的具体关节、数值、轨迹时刻及其属于实测起点还是候选目标，并说明实测起点的限位数值容差及合法恢复机制，不放宽物理限位。另请提供right_finger1_joint1的驱动目标、力矩/饱和状态、限位与自碰撞接触记录，以判断其持续跟踪不足的原因。", "executed_steps": 0, "evidence_response": "next request gets up to five synchronized timestamps over two recent segments", "limitation": "Only already measured states; no new sensor or camera relocation; requests share the same budget"}}
+{"event": "observe", "wall_time": 1792359346.114209, "step_id": 120, "simulation_time_s": 1.0, "round_id": 4}
+{"event": "api_receive", "wall_time": 1792359348.8147004, "step_id": 120, "simulation_time_s": 1.0, "round_id": 4, "image_count": 10}
+{"event": "decision", "wall_time": 1792359358.9697843, "step_id": 120, "simulation_time_s": 1.0, "round_id": 4, "decision": {"decision_id": "a7939f8e-6f31-4b72-a5c1-2e908d846b53", "episode_id": "bd2b1f4616bf48cab5be5afa9a44fd24", "observation_id": "bd2b1f4616bf48cab5be5afa9a44fd24:120", "step_id": 120, "trajectory_version": 1, "action": "stop", "reason": "实测第一指基关节为0.0474957，略低于下限0.0475，且跟踪误差约0.303弧度。上一运动因指关节限位被拒绝、执行零步；补充证据仍未说明合法起点恢复机制及跟踪不足原因。当前无手部接触或穿环证据，不宜继续增加位移或屈指。", "expected_effect": "停止本轮运动尝试，不推进参考撤离段。需先明确限位数值容差、合法恢复机制及第一指跟踪异常，再恢复低速接近；本次不宣称穿环、提起或开合成功。", "execute_steps": null, "duration_s": null, "transition_s": null, "delta_position_world_m": null, "delta_rotation_world_rotvec_rad": null, "finger_delta_rad": null, "keyframes": null, "reference_end_s": null, "evidence_request": null}}
+{"event": "model_stop", "wall_time": 1792359358.9702277, "step_id": 120, "simulation_time_s": 1.0, "round_id": 4, "receipt": {"decision_id": "a7939f8e-6f31-4b72-a5c1-2e908d846b53", "episode_id": "bd2b1f4616bf48cab5be5afa9a44fd24", "action": "stop", "trajectory_version": 1, "reference_start_s": 0.18181818181818182, "actual_start_s": 1.0, "retimed": false, "clipped": false, "status": "stop", "evidence_request": null, "executed_steps": 0}}
+{"event": "finished", "wall_time": 1792359358.9722958, "step_id": 120, "simulation_time_s": 1.0, "status": "model_stopped", "success": false, "task_evaluation": {"success": false, "phase": "acquire_grasp", "completed_cycles": 0, "cycle_state": "seek_open", "reasons": ["insufficient_whole_object_clearance", "hand_contact_missing", "finger_ring_insertion_unverified"], "diagnostics": {"min_object_z_m": 0.7515207389372968, "clearance_m": -0.0004792610627032401, "table_top_z_m": 0.752, "contact_source_available": true, "hand_contact_bodies": [], "ring_finger_matches": {"bottom": [], "top": []}, "scissors_angle_rad": 0.7616990208625793, "hold_duration_s": 0.0}, "geometry_errors": [], "unsafe": false}, "budget": {"api_calls": 4, "total_tokens": 69409, "cost_usd": 0.955595, "cost_status": "configured_prices", "sim_time_s": 1.0, "wall_time_s": 71.66685366630554, "blocked": false}}
+2026-10-18T21:34:55Z [7,729ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-10-18T21:34:55Z [7,741ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-10-18T21:34:55Z [7,741ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-10-18T21:34:55Z [7,744ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-10-18T21:34:55Z [7,744ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-10-18T21:34:55Z [7,745ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-10-18T21:34:55Z [7,745ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)

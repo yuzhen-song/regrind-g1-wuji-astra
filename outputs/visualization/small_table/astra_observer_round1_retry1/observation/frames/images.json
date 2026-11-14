@@ -1,0 +1,52 @@
+[
+  {
+    "camera": "head",
+    "path": "/home/yujia/yuzhen/REGRIND/outputs/visualization/small_table/astra_observer_round1_retry1/observation/frames/000_head.png",
+    "time_s": 0.0
+  },
+  {
+    "camera": "hand_closeup",
+    "path": "/home/yujia/yuzhen/REGRIND/outputs/visualization/small_table/astra_observer_round1_retry1/observation/frames/000_hand_closeup.png",
+    "time_s": 0.0
+  },
+  {
+    "camera": "head",
+    "path": "/home/yujia/yuzhen/REGRIND/outputs/visualization/small_table/astra_observer_round1_retry1/observation/frames/001_head.png",
+    "time_s": 1.5083333333333333
+  },
+  {
+    "camera": "hand_closeup",
+    "path": "/home/yujia/yuzhen/REGRIND/outputs/visualization/small_table/astra_observer_round1_retry1/observation/frames/001_hand_closeup.png",
+    "time_s": 1.5083333333333333
+  },
+  {
+    "camera": "head",
+    "path": "/home/yujia/yuzhen/REGRIND/outputs/visualization/small_table/astra_observer_round1_retry1/observation/frames/002_head.png",
+    "time_s": 1.8666666666666667
+  },
+  {
+    "camera": "hand_closeup",
+    "path": "/home/yujia/yuzhen/REGRIND/outputs/visualization/small_table/astra_observer_round1_retry1/observation/frames/002_hand_closeup.png",
+    "time_s": 1.8666666666666667
+  },
+  {
+    "camera": "head",
+    "path": "/home/yujia/yuzhen/REGRIND/outputs/visualization/small_table/astra_observer_round1_retry1/observation/frames/003_head.png",
+    "time_s": 3.2916666666666665
+  },
+  {
+    "camera": "hand_closeup",
+    "path": "/home/yujia/yuzhen/REGRIND/outputs/visualization/small_table/astra_observer_round1_retry1/observation/frames/003_hand_closeup.png",
+    "time_s": 3.2916666666666665
+  },
+  {
+    "camera": "head",
+    "path": "/home/yujia/yuzhen/REGRIND/outputs/visualization/small_table/astra_observer_round1_retry1/observation/frames/004_head.png",
+    "time_s": 5.333333333333333
+  },
+  {
+    "camera": "hand_closeup",
+    "path": "/home/yujia/yuzhen/REGRIND/outputs/visualization/small_table/astra_observer_round1_retry1/observation/frames/004_hand_closeup.png",
+    "time_s": 5.333333333333333
+  }
+]

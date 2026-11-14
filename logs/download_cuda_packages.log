@@ -1,0 +1,64 @@
+Already downloaded nvidia_cuda_nvrtc_cu12-12.8.61-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl
+Verified nvidia-cuda-nvrtc-cu12==12.8.61
+Already downloaded nvidia_cuda_runtime_cu12-12.8.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Verified nvidia-cuda-runtime-cu12==12.8.57
+Already downloaded nvidia_cuda_cupti_cu12-12.8.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Verified nvidia-cuda-cupti-cu12==12.8.57
+Already downloaded nvidia_cudnn_cu12-9.7.1.26-py3-none-manylinux_2_27_x86_64.whl
+Verified nvidia-cudnn-cu12==9.7.1.26
+Already downloaded nvidia_cublas_cu12-12.8.3.14-py3-none-manylinux_2_27_x86_64.whl
+Verified nvidia-cublas-cu12==12.8.3.14
+Already downloaded nvidia_cufft_cu12-11.3.3.41-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Verified nvidia-cufft-cu12==11.3.3.41
+Already downloaded nvidia_curand_cu12-10.3.9.55-py3-none-manylinux_2_27_x86_64.whl
+Verified nvidia-curand-cu12==10.3.9.55
+Already downloaded nvidia_cusolver_cu12-11.7.2.55-py3-none-manylinux_2_27_x86_64.whl
+Verified nvidia-cusolver-cu12==11.7.2.55
+Already downloaded nvidia_cusparse_cu12-12.5.7.53-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Verified nvidia-cusparse-cu12==12.5.7.53
+Already downloaded nvidia_cusparselt_cu12-0.6.3-py3-none-manylinux2014_x86_64.whl
+Verified nvidia-cusparselt-cu12==0.6.3
+Already downloaded nvidia_nccl_cu12-2.26.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Verified nvidia-nccl-cu12==2.26.2
+Already downloaded nvidia_nvtx_cu12-12.8.55-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Verified nvidia-nvtx-cu12==12.8.55
+Already downloaded nvidia_nvjitlink_cu12-12.8.61-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl
+Verified nvidia-nvjitlink-cu12==12.8.61
+Already downloaded nvidia_cufile_cu12-1.13.0.11-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Verified nvidia-cufile-cu12==1.13.0.11
+Already downloaded triton-3.3.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+Verified triton==3.3.0
+Downloading torch-2.7.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl: 1.10 GB in 8 parts
+torch-2.7.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl: part 3/8 complete
+torch-2.7.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl: part 5/8 complete
+torch-2.7.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl: part 6/8 complete
+torch-2.7.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl: part 7/8 complete
+torch-2.7.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl: part 8/8 complete
+torch-2.7.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl: part 4/8 complete
+torch-2.7.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl: part 1/8 complete
+torch-2.7.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl: part 2/8 complete
+Saved vendor/wheels/torch-2.7.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl
+Verified torch==2.7.0+cu128
+Downloading torchvision-0.22.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl: 0.01 GB in 8 parts
+torchvision-0.22.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl: part 1/8 complete
+torchvision-0.22.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl: part 4/8 complete
+torchvision-0.22.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl: part 3/8 complete
+torchvision-0.22.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl: part 2/8 complete
+torchvision-0.22.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl: part 6/8 complete
+torchvision-0.22.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl: part 7/8 complete
+torchvision-0.22.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl: part 5/8 complete
+torchvision-0.22.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl: part 8/8 complete
+Saved vendor/wheels/torchvision-0.22.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl
+Verified torchvision==0.22.0+cu128
+Downloading torchaudio-2.7.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl: 0.00 GB in 8 parts
+torchaudio-2.7.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl: part 1/8 complete
+torchaudio-2.7.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl: part 2/8 complete
+torchaudio-2.7.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl: part 4/8 complete
+torchaudio-2.7.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl: part 3/8 complete
+torchaudio-2.7.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl: part 5/8 complete
+torchaudio-2.7.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl: part 8/8 complete
+torchaudio-2.7.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl: part 6/8 complete
+torchaudio-2.7.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl: part 7/8 complete
+Saved vendor/wheels/torchaudio-2.7.0+cu128-cp311-cp311-manylinux_2_28_x86_64.whl
+Verified torchaudio==2.7.0+cu128
+CUDA wheel manifest complete

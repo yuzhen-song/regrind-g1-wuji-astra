@@ -1,0 +1,177 @@
+<mujoco model="wujihand-right">
+  <compiler angle="radian"/>
+
+  <option tolerance="1e-10" integrator="RK4" jacobian="sparse" iterations="50"/>
+
+  <visual>
+    <global offwidth="1280" offheight="720"/>
+    <quality shadowsize="2048"/>
+    <headlight ambient="0.4 0.4 0.4" diffuse="0.6 0.6 0.6"/>
+    <rgba haze="0.07 0.09 0.12 1"/>
+  </visual>
+
+  <default>
+    <joint armature="0.0002"/>
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" density="0"/>
+    </default>
+    <default class="collision">
+      <geom type="mesh" group="3" density="0"/>
+    </default>
+  </default>
+
+  <asset>
+    <texture type="skybox" colorspace="auto" name="sky" builtin="gradient" rgb1="0.06 0.08 0.11" rgb2="0.18 0.22 0.27" width="512" height="3072"/>
+    <mesh name="right_palm_link" content_type="model/stl" file="/home/yujia/yuzhen/REGRIND/source/regrind/regrind/assets/mjcf/assets/wujihand_full/right/right_palm_link.STL"/>
+    <mesh name="right_finger1_link1" content_type="model/stl" file="/home/yujia/yuzhen/REGRIND/source/regrind/regrind/assets/mjcf/assets/wujihand_full/right/right_finger1_link1.STL"/>
+    <mesh name="right_finger1_link2" content_type="model/stl" file="/home/yujia/yuzhen/REGRIND/source/regrind/regrind/assets/mjcf/assets/wujihand_full/right/right_finger1_link2.STL"/>
+    <mesh name="right_finger1_link3" content_type="model/stl" file="/home/yujia/yuzhen/REGRIND/source/regrind/regrind/assets/mjcf/assets/wujihand_full/right/right_finger1_link3.STL"/>
+    <mesh name="right_finger1_link4" content_type="model/stl" file="/home/yujia/yuzhen/REGRIND/source/regrind/regrind/assets/mjcf/assets/wujihand_full/right/right_finger1_link4.STL"/>
+    <mesh name="right_finger1_link2_softbody" content_type="model/stl" file="/home/yujia/yuzhen/REGRIND/source/regrind/regrind/assets/mjcf/assets/wujihand_full/right/right_finger1_link2_softbody.STL"/>
+    <mesh name="right_finger2_link1" content_type="model/stl" file="/home/yujia/yuzhen/REGRIND/source/regrind/regrind/assets/mjcf/assets/wujihand_full/right/right_finger2_link1.STL"/>
+    <mesh name="right_finger2_link2" content_type="model/stl" file="/home/yujia/yuzhen/REGRIND/source/regrind/regrind/assets/mjcf/assets/wujihand_full/right/right_finger2_link2.STL"/>
+    <mesh name="right_finger2_link3" content_type="model/stl" file="/home/yujia/yuzhen/REGRIND/source/regrind/regrind/assets/mjcf/assets/wujihand_full/right/right_finger2_link3.STL"/>
+    <mesh name="right_finger2_link4" content_type="model/stl" file="/home/yujia/yuzhen/REGRIND/source/regrind/regrind/assets/mjcf/assets/wujihand_full/right/right_finger2_link4.STL"/>
+    <mesh name="right_finger3_link1" content_type="model/stl" file="/home/yujia/yuzhen/REGRIND/source/regrind/regrind/assets/mjcf/assets/wujihand_full/right/right_finger3_link1.STL"/>
+    <mesh name="right_finger3_link2" content_type="model/stl" file="/home/yujia/yuzhen/REGRIND/source/regrind/regrind/assets/mjcf/assets/wujihand_full/right/right_finger3_link2.STL"/>
+    <mesh name="right_finger3_link3" content_type="model/stl" file="/home/yujia/yuzhen/REGRIND/source/regrind/regrind/assets/mjcf/assets/wujihand_full/right/right_finger3_link3.STL"/>
+    <mesh name="right_finger3_link4" content_type="model/stl" file="/home/yujia/yuzhen/REGRIND/source/regrind/regrind/assets/mjcf/assets/wujihand_full/right/right_finger3_link4.STL"/>
+    <mesh name="right_finger4_link1" content_type="model/stl" file="/home/yujia/yuzhen/REGRIND/source/regrind/regrind/assets/mjcf/assets/wujihand_full/right/right_finger4_link1.STL"/>
+    <mesh name="right_finger4_link2" content_type="model/stl" file="/home/yujia/yuzhen/REGRIND/source/regrind/regrind/assets/mjcf/assets/wujihand_full/right/right_finger4_link2.STL"/>
+    <mesh name="right_finger4_link3" content_type="model/stl" file="/home/yujia/yuzhen/REGRIND/source/regrind/regrind/assets/mjcf/assets/wujihand_full/right/right_finger4_link3.STL"/>
+    <mesh name="right_finger4_link4" content_type="model/stl" file="/home/yujia/yuzhen/REGRIND/source/regrind/regrind/assets/mjcf/assets/wujihand_full/right/right_finger4_link4.STL"/>
+    <mesh name="right_finger5_link1" content_type="model/stl" file="/home/yujia/yuzhen/REGRIND/source/regrind/regrind/assets/mjcf/assets/wujihand_full/right/right_finger5_link1.STL"/>
+    <mesh name="right_finger5_link2" content_type="model/stl" file="/home/yujia/yuzhen/REGRIND/source/regrind/regrind/assets/mjcf/assets/wujihand_full/right/right_finger5_link2.STL"/>
+    <mesh name="right_finger5_link3" content_type="model/stl" file="/home/yujia/yuzhen/REGRIND/source/regrind/regrind/assets/mjcf/assets/wujihand_full/right/right_finger5_link3.STL"/>
+    <mesh name="right_finger5_link4" content_type="model/stl" file="/home/yujia/yuzhen/REGRIND/source/regrind/regrind/assets/mjcf/assets/wujihand_full/right/right_finger5_link4.STL"/>
+    <mesh name="scissors_bottom" content_type="model/obj" file="/home/yujia/yuzhen/REGRIND/source/regrind/regrind/assets/scissors/bottom.obj" scale="0.001 0.001 0.001"/>
+    <mesh name="scissors_top" content_type="model/obj" file="/home/yujia/yuzhen/REGRIND/source/regrind/regrind/assets/scissors/top.obj" scale="0.001 0.001 0.001"/>
+  </asset>
+
+  <worldbody>
+    <geom name="table" size="0.175 0.175 0.2" pos="0.16 -0.16 0.552" type="box" contype="0" conaffinity="0"/>
+    <light pos="0 -0.5 2.5" dir="0 0.287348 -0.957826" type="directional"/>
+    <body name="root">
+      <inertial pos="0 0 0" mass="1" diaginertia="0.025 0.025 0.025"/>
+      <joint name="hand_free" type="free" armature="0"/>
+      <body name="right_hand" pos="0.02 0 0" quat="0.5 0.5 -0.5 -0.5">
+        <inertial pos="0 0 0" mass="0.01" diaginertia="0.0001 0.0001 0.0001"/>
+        <body name="right_palm_link">
+          <inertial pos="-0.00253038 0.00553321 0.0708982" quat="-0.0177281 -0.0427472 0.093083 0.994582" mass="0.16914" diaginertia="0.000140677 9.58896e-05 5.81329e-05"/>
+          <geom class="visual" rgba="0.6 0.8 0.9 1" mesh="right_palm_link"/>
+          <body name="right_finger1_link1" pos="0.0085244 0.020575 0.028712" quat="0.682219 -0.617669 0.0805047 -0.382859">
+            <inertial pos="-0.00246155 -0.00144023 0.00778545" quat="0.904243 0.21652 0.0443878 -0.365368" mass="0.0075" diaginertia="3.37599e-07 3.01198e-07 2.11203e-07"/>
+            <joint name="right_finger1_joint1" pos="0 0 0" axis="0 1 0" range="0.0475 1.6033" actuatorfrcrange="-0.4452 0.4452" armature="0.0005"/>
+            <geom class="visual" rgba="0.7 0.7 0.7 1" mesh="right_finger1_link1"/>
+            <body name="right_finger1_link2" pos="-0.0047549 -0.0060191 0.014132" quat="0.726252 0.290851 -0.0855912 -0.616958">
+              <inertial pos="-0.00136131 -8.49629e-05 0.0150055" quat="0.922357 0.0046622 0.0434518 0.383859" mass="0.0333518" diaginertia="4.21119e-06 4.0634e-06 2.19897e-06"/>
+              <joint name="right_finger1_joint2" pos="0 0 0" axis="0 1 0" range="-0.1387 0.9324" actuatorfrcrange="-0.4259 0.4259" armature="0.0005"/>
+              <geom class="visual" rgba="0.9 0.8 0.6 1" mesh="right_finger1_link2"/>
+              <geom class="visual" rgba="0.9 0.8 0.6 1" mesh="right_finger1_link2_softbody"/>
+              <body name="right_finger1_link3" pos="-0.000188722 0.000991601 0.0346636" quat="0.815725 0.015003 0.0212383 0.577855">
+                <inertial pos="0.000775215 -0.000210057 0.0127726" quat="0.999951 0 0.00989566 0" mass="0.0165" diaginertia="1.4604e-06 1.42e-06 4.49604e-07"/>
+                <joint name="right_finger1_joint3" pos="0 0 0" axis="0 1 0" range="-0.4642 1.5623" actuatorfrcrange="-0.1888 0.1888"/>
+                <geom class="visual" rgba="0.6 0.8 0.9 1" mesh="right_finger1_link3"/>
+                <body name="right_finger1_link4" pos="0 0 0.0295">
+                  <inertial pos="3.12488e-05 -0.0001544 0.0148945" quat="0.705239 -0.0513648 -0.0513648 0.705239" mass="0.0206" diaginertia="1.78779e-06 1.75044e-06 7.77343e-07"/>
+                  <joint name="right_finger1_joint4" pos="0 0 0" axis="0 1 0" range="-0.4699 1.5568" actuatorfrcrange="-0.1468 0.1468"/>
+                  <geom class="visual" rgba="0.6 0.8 0.9 1" mesh="right_finger1_link4"/>
+                </body>
+              </body>
+            </body>
+          </body>
+          <body name="right_finger2_link1" pos="-0.0058701 0.029434 0.091917" quat="0.991689 -0.0588295 -0.0292755 -0.110614">
+            <inertial pos="-0.00132914 -2.06891e-08 0.000319815" quat="0.92388 0 0.382683 0" mass="0.0032" diaginertia="1.1e-07 7e-08 5e-08"/>
+            <joint name="right_finger2_joint1" pos="0 0 0" axis="0 1 0" range="-0.1585 1.5604" actuatorfrcrange="-0.6188 0.6188" armature="0.0005"/>
+            <geom class="visual" rgba="0.7 0.7 0.7 1" mesh="right_finger2_link1"/>
+            <body name="right_finger2_link2" pos="0.0022 0 0.004" quat="0.707105 0 0 0.707108">
+              <inertial pos="1.85618e-06 0.00370979 0.0184837" quat="0.70703 0.0104245 0.0104245 0.70703" mass="0.033" diaginertia="6.34e-06 6.31472e-06 8.85281e-07"/>
+              <joint name="right_finger2_joint2" pos="0 0 0" axis="0 1 0" range="-0.37 0.37" actuatorfrcrange="-0.1822 0.1822"/>
+              <geom class="visual" rgba="0.9 0.8 0.6 1" mesh="right_finger2_link2"/>
+              <body name="right_finger2_link3" pos="0 0.0047503 0.043618" quat="0.706999 0 0 -0.707214">
+                <inertial pos="0.000342045 1.41767e-05 0.0134814" quat="0.999892 0 -0.0146884 0" mass="0.0165" diaginertia="1.47088e-06 1.44e-06 4.49118e-07"/>
+                <joint name="right_finger2_joint3" pos="0 0 0" axis="0 1 0" range="-0.4777 1.5485" actuatorfrcrange="-0.2251 0.2251"/>
+                <geom class="visual" rgba="0.6 0.8 0.9 1" mesh="right_finger2_link3"/>
+                <body name="right_finger2_link4" pos="0 0 0.0295">
+                  <inertial pos="-0.000676323 -0.000125289 0.0107855" quat="0.995657 -0.00737551 -0.0927682 -0.0026585" mass="0.01718" diaginertia="1.17777e-06 1.07161e-06 4.06444e-07"/>
+                  <joint name="right_finger2_joint4" pos="0 0 0" axis="0 1 0" range="-0.4683 1.5753" actuatorfrcrange="-0.217 0.217"/>
+                  <geom class="visual" rgba="0.6 0.8 0.9 1" mesh="right_finger2_link4"/>
+                </body>
+              </body>
+            </body>
+          </body>
+          <body name="right_finger3_link1" pos="-0.01046 0.0074615 0.089544" quat="0.999048 0 -0.0436192 0">
+            <inertial pos="-0.00132908 -7.69645e-07 0.000319983" quat="0.92388 0 0.382683 0" mass="0.0032" diaginertia="1.1e-07 7e-08 5e-08"/>
+            <joint name="right_finger3_joint1" pos="0 0 0" axis="0 1 0" range="-0.1644 1.5516" actuatorfrcrange="-0.6494 0.6494" armature="0.0005"/>
+            <geom class="visual" rgba="0.7 0.7 0.7 1" mesh="right_finger3_link1"/>
+            <body name="right_finger3_link2" pos="0.0022 0 0.004" quat="0.706893 0 0 0.70732">
+              <inertial pos="1.86463e-06 0.0037098 0.0184837" quat="0.70703 0.0104245 0.0104245 0.70703" mass="0.033" diaginertia="6.34e-06 6.31472e-06 8.85281e-07"/>
+              <joint name="right_finger3_joint2" pos="0 0 0" axis="0 1 0" range="-0.37 0.37" actuatorfrcrange="-0.1827 0.1827"/>
+              <geom class="visual" rgba="0.9 0.8 0.6 1" mesh="right_finger3_link2"/>
+              <body name="right_finger3_link3" pos="0 0.00475 0.043618" quat="0.706999 0 0 -0.707214">
+                <inertial pos="0.00033388 1.06802e-05 0.0134865" quat="0.999892 0 -0.0146884 0" mass="0.0165" diaginertia="1.47088e-06 1.44e-06 4.49118e-07"/>
+                <joint name="right_finger3_joint3" pos="0 0 0" axis="0 1 0" range="-0.4739 1.5512" actuatorfrcrange="-0.2078 0.2078"/>
+                <geom class="visual" rgba="0.6 0.8 0.9 1" mesh="right_finger3_link3"/>
+                <body name="right_finger3_link4" pos="0 0 0.0295">
+                  <inertial pos="-0.000676528 -0.00012547 0.0107852" quat="0.995657 -0.00737867 -0.0927683 -0.00263311" mass="0.01718" diaginertia="1.17777e-06 1.07161e-06 4.06449e-07"/>
+                  <joint name="right_finger3_joint4" pos="0 0 0" axis="0 1 0" range="-0.4684 1.5745" actuatorfrcrange="-0.2018 0.2018"/>
+                  <geom class="visual" rgba="0.6 0.8 0.9 1" mesh="right_finger3_link4"/>
+                </body>
+              </body>
+            </body>
+          </body>
+          <body name="right_finger4_link1" pos="-0.0076649 -0.013712 0.084429" quat="0.997789 0.0461019 -0.0405884 0.0254002">
+            <inertial pos="-0.00132912 1.24361e-09 0.000319884" quat="0.92388 0 0.382683 0" mass="0.0032" diaginertia="1.1e-07 7e-08 5e-08"/>
+            <joint name="right_finger4_joint1" pos="0 0 0" axis="0 1 0" range="-0.1554 1.5585" actuatorfrcrange="-0.6389 0.6389" armature="0.0005"/>
+            <geom class="visual" rgba="0.7 0.7 0.7 1" mesh="right_finger4_link1"/>
+            <body name="right_finger4_link2" pos="0.0022 0 0.004" quat="0.707105 -0.00021385 -0.000213851 0.707108">
+              <inertial pos="1.8495e-06 0.00370375 0.0185161" quat="0.70703 0.0104245 0.0104245 0.70703" mass="0.033" diaginertia="6.34e-06 6.31472e-06 8.85281e-07"/>
+              <joint name="right_finger4_joint2" pos="0 0 0" axis="0 1 0" range="-0.37 0.37" actuatorfrcrange="-0.1832 0.1832"/>
+              <geom class="visual" rgba="0.9 0.8 0.6 1" mesh="right_finger4_link2"/>
+              <body name="right_finger4_link3" pos="0 0.0047236 0.043621" quat="0.706999 0.000213883 0.000213818 -0.707214">
+                <inertial pos="0.000319082 1.04411e-05 0.0135409" quat="0.999892 0 -0.0146884 0" mass="0.0165" diaginertia="1.47088e-06 1.44e-06 4.49118e-07"/>
+                <joint name="right_finger4_joint3" pos="0 0 0" axis="0 1 0" range="-0.4765 1.5487" actuatorfrcrange="-0.2249 0.2249"/>
+                <geom class="visual" rgba="0.6 0.8 0.9 1" mesh="right_finger4_link3"/>
+                <body name="right_finger4_link4" pos="0 0 0.0295">
+                  <inertial pos="-0.000714949 -0.000139908 0.0108407" quat="0.995656 -0.00751906 -0.0927907 -0.0015129" mass="0.01718" diaginertia="1.17803e-06 1.07186e-06 4.06934e-07"/>
+                  <joint name="right_finger4_joint4" pos="0 0 0" axis="0 1 0" range="-0.4777 1.5634" actuatorfrcrange="-0.2044 0.2044"/>
+                  <geom class="visual" rgba="0.6 0.8 0.9 1" mesh="right_finger4_link4"/>
+                </body>
+              </body>
+            </body>
+          </body>
+          <body name="right_finger5_link1" pos="-0.00226865 -0.0340011 0.0742813" quat="0.990869 0.0993173 -0.0383255 0.0827362">
+            <inertial pos="-0.00132913 1.08611e-08 0.000319899" quat="0.92388 0 0.382683 0" mass="0.0032" diaginertia="1.1e-07 7e-08 5e-08"/>
+            <joint name="right_finger5_joint1" pos="0 0 0" axis="0 1 0" range="-0.1626 1.5585" actuatorfrcrange="-0.6441 0.6441" armature="0.0005"/>
+            <geom class="visual" rgba="0.7 0.7 0.7 1" mesh="right_finger5_link1"/>
+            <body name="right_finger5_link2" pos="0.0022 0 0.004" quat="0.707105 -0.00026748 -0.000267481 0.707108">
+              <inertial pos="1.8497e-06 0.0037023 0.0193362" quat="0.70703 0.0104245 0.0104245 0.70703" mass="0.033" diaginertia="6.34e-06 6.31472e-06 8.85281e-07"/>
+              <joint name="right_finger5_joint2" pos="0 0 0" axis="0 1 0" range="-0.37 0.37" actuatorfrcrange="-0.1798 0.1798"/>
+              <geom class="visual" rgba="0.9 0.8 0.6 1" mesh="right_finger5_link2"/>
+              <body name="right_finger5_link3" pos="0 0.004717 0.043621" quat="0.706999 0.000267521 0.00026744 -0.707214">
+                <inertial pos="0.000328501 5.05492e-06 0.0142853" quat="0.999892 0 -0.0146884 0" mass="0.0165" diaginertia="1.47088e-06 1.44e-06 4.49118e-07"/>
+                <joint name="right_finger5_joint3" pos="0 0 0" axis="0 1 0" range="-0.4768 1.549" actuatorfrcrange="-0.2384 0.2384"/>
+                <geom class="visual" rgba="0.6 0.8 0.9 1" mesh="right_finger5_link3"/>
+                <body name="right_finger5_link4" pos="0 0 0.0295">
+                  <inertial pos="-0.000754828 -0.000172323 0.0122783" quat="0.995656 -0.0075616 -0.0927984 -0.0011867" mass="0.01718" diaginertia="1.1781e-06 1.07193e-06 4.07073e-07"/>
+                  <joint name="right_finger5_joint4" pos="0 0 0" axis="0 1 0" range="-0.4683 1.5735" actuatorfrcrange="-0.1866 0.1866"/>
+                  <geom class="visual" rgba="0.6 0.8 0.9 1" mesh="right_finger5_link4"/>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <body name="scissors_bottom">
+      <inertial pos="-0.04461 -0.009283 0.002522" quat="-0.0719388 0.694865 -0.00237835 0.715529" mass="0.045393" diaginertia="6.29206e-05 5.79303e-05 5.74904e-06"/>
+      <joint name="object_free" type="free" armature="0"/>
+      <geom type="mesh" contype="0" conaffinity="0" rgba="1 0.423529 0.039216 1" mesh="scissors_bottom"/>
+      <body name="scissors_top">
+        <inertial pos="-0.039042 0.016078 0.003167" quat="0.0940045 0.720332 -0.126407 0.675504" mass="0.042293" diaginertia="5.01276e-05 4.65597e-05 4.21269e-06"/>
+        <joint name="scissors_joint" pos="0 0 0" axis="0 0 -1"/>
+        <geom type="mesh" contype="0" conaffinity="0" rgba="1 0.423529 0.039216 1" mesh="scissors_top"/>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

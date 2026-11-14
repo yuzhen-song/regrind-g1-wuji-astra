@@ -1,0 +1,20 @@
+[
+  {
+    "matched_bodies": 55,
+    "max_body_position_error_m": 6.782017273354998e-07,
+    "max_body_rotation_error_rad": 5.441033137686554e-07,
+    "time_s": 6.0
+  },
+  {
+    "matched_bodies": 55,
+    "max_body_position_error_m": 6.843526100678807e-07,
+    "max_body_rotation_error_rad": 6.36207133838893e-07,
+    "time_s": 6.75
+  },
+  {
+    "matched_bodies": 55,
+    "max_body_position_error_m": 8.194799687957945e-07,
+    "max_body_rotation_error_rad": 6.346134238832493e-07,
+    "time_s": 7.5
+  }
+]

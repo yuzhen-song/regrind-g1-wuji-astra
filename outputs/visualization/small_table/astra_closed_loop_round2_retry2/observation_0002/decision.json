@@ -1,0 +1,56 @@
+{
+  "decision_id": "c7e6d09a-426b-4b5c-a21e-9f037c8dd812",
+  "episode_id": "bd2b1f4616bf48cab5be5afa9a44fd24",
+  "observation_id": "bd2b1f4616bf48cab5be5afa9a44fd24:120",
+  "step_id": 120,
+  "trajectory_version": 1,
+  "action": "replace",
+  "reason": "实测无手部接触、双环穿入未确认；第一指基部仍落后目标0.303弧度，原因不明。取消该关节的大幅屈曲要求，从实测手形缓慢向环孔接近。部分指端已接近桌面，本段不再降低腕高，也不进入参考快速撤离段。",
+  "expected_effect": "腕部用1秒向世界坐标+x移动2厘米、−y移动2.5厘米，保持腕姿及近似实测手形，缩小指端与双环的水平偏差。随后检查实测跟踪、桌面或自碰撞接触及指环匹配；不将本段视为已穿环或提起。",
+  "execute_steps": 120,
+  "duration_s": 1.0,
+  "transition_s": null,
+  "delta_position_world_m": null,
+  "delta_rotation_world_rotvec_rad": null,
+  "finger_delta_rad": null,
+  "keyframes": [
+    {
+      "t_s": 1.0,
+      "position_world_m": [
+        0.021149,
+        -0.058158,
+        0.847047
+      ],
+      "quaternion_wxyz": [
+        0.272821784,
+        0.53870672,
+        0.435192794,
+        0.667810321
+      ],
+      "finger_positions_rad": [
+        0.05,
+        0.29223,
+        0.19389,
+        0.0776,
+        0.03816,
+        -0.05817,
+        0.02974,
+        0.01019,
+        0.15563,
+        0.05127,
+        0.17948,
+        0.06532,
+        0.21542,
+        0.18371,
+        0.16318,
+        0.05691,
+        0.29604,
+        0.24266,
+        0.14692,
+        0.01517
+      ]
+    }
+  ],
+  "reference_end_s": 0.2727272727272727,
+  "evidence_request": null
+}

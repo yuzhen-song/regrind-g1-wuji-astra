@@ -1,0 +1,4 @@
+{
+  "type": "CalledProcessError",
+  "message": "Command '['bash', '/home/yujia/yuzhen/REGRIND/scripts/run_local.sh', 'scripts/capture_g1_wuji_physics.py', '--headless', '--device', 'cpu', '--reference', '/home/yujia/yuzhen/REGRIND/outputs/visualization/small_tabel/g1_wuji_lowered_20cm_left_10cm_orbit_left_30deg_forward_10cm_turn_right_20deg_head_camera', '--output', '/home/yujia/yuzhen/REGRIND/outputs/visualization/small_table/astra_observer_round1/physics', '--scissors_audit']' returned non-zero exit status 1."
+}

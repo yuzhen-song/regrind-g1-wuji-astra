@@ -1,0 +1,19 @@
+{
+  "decision_id": "941a7496-d004",
+  "episode_id": "941a74963de74be09b80a395b07bc9c8",
+  "observation_id": "941a74963de74be09b80a395b07bc9c8:120",
+  "step_id": 120,
+  "trajectory_version": 1,
+  "action": "stop",
+  "reason": "上次运动因外部支撑根部首采样速度超限被拒，执行零步；证据回复未说明如何消除该跳变，现有字段也不能直接调整根部。当前无手部接触或穿环证据，第一指基部跟踪误差约0.369弧度。暂无法确认安全续接方式，停止本轮而不继续叠加位移或屈指。",
+  "expected_effect": "不执行新的物理步，不推进参考至快速撤离段；保留当前实测状态。任务尚未完成，需先明确支撑根部的连续衔接方式，再恢复小幅对环接近。",
+  "execute_steps": 0,
+  "duration_s": null,
+  "transition_s": null,
+  "delta_position_world_m": null,
+  "delta_rotation_world_rotvec_rad": null,
+  "finger_delta_rad": null,
+  "keyframes": null,
+  "reference_end_s": null,
+  "evidence_request": null
+}

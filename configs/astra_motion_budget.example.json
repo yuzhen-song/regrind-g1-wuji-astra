@@ -1,4 +1,6 @@
 {
+  "model": "gpt-6.1-sol",
+  "service_tier": "default",
   "max_calls": null,
   "max_wall_seconds": null,
   "max_sim_seconds": null,
@@ -6,6 +8,7 @@
   "max_output_tokens": null,
   "request_timeout_s": null,
   "reasoning_effort": "medium",
+  "count_input_tokens_before_send": true,
   "image_input_token_upper_bound": null,
   "image_token_bound_confirmed": false,
   "max_cost_usd": null,
@@ -13,5 +16,5 @@
   "cached_input_usd_per_million": null,
   "cache_write_usd_per_million": null,
   "output_usd_per_million": null,
-  "notes": "Fill explicit run budgets before live calls. All calls, baseline, errors and holds share one ledger. Confirm a conservative image input-token ceiling for gpt-6-astra at high detail from current provider documentation. Prices must be explicit current values; without both prices cost is unknown and max_cost_usd must remain null. This template does not authorize API calls or simulation."
+  "notes": "max_calls:null explicitly disables the generation-call count cap; it requires a finite max_cost_usd and explicit prices. Fill time/token/output limits and current model-specific rates before live use. count_input_tokens_before_send uses POST /v1/responses/input_tokens for text/images/schema, so no Astra-specific image ceiling is inherited. All generations and errors share a persistent ledger. Standard processing only. This unconfigured template does not authorize API calls or simulation."
 }

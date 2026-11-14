@@ -28,6 +28,13 @@ def main():
         baseline = load_baseline(config["reference"], config["baseline_physics"])
         print(json.dumps(dict(status="offline_preflight_passed", simulation_started=False,
             rendering_started=False, network_used=False, credentials_read=False,
+            model=config["model"], api_call_limit=config["budget"].get("max_calls"),
+            max_cost_usd=config["budget"].get("max_cost_usd"),
+            input_token_counting_enabled=config["budget"].get("count_input_tokens_before_send", False),
+            prior_trials=len((config.get("loaded_trial_memory") or {}).get("trials", [])),
+            prior_executed_segments=sum(t["receipt"].get("executed_steps", 0) > 0
+                for trial in (config.get("loaded_trial_memory") or {}).get("trials", [])
+                for t in trial["transitions"]),
             reference_duration_s=reference.duration_s, baseline_keyframes=len(baseline["snapshots"]),
             budget_fields_to_configure=config["unconfigured_budget_fields"],
             image_token_bound_confirmed=config["budget"].get("image_token_bound_confirmed", False),

@@ -1,0 +1,55 @@
+{
+  "wrist_position_m": {
+    "max": 1.3967024651626025e-05,
+    "mean": 5.278014884058802e-06
+  },
+  "wrist_rotation_rad": {
+    "max": 1.3986971055084027e-05,
+    "mean": 4.7437348875573824e-06
+  },
+  "foot_position_m": {
+    "max": 5.232071522461371e-07,
+    "mean": 2.6495352008922614e-07
+  },
+  "foot_rotation_rad": {
+    "max": 9.52844425443867e-07,
+    "mean": 3.550871830684509e-07
+  },
+  "com_xy_m": {
+    "max": 0.00027984661821030005,
+    "mean": 9.3115123505864e-05
+  },
+  "solve_seconds": 2.4969083270007104,
+  "finger_joint_max_error_rad": 0.0,
+  "g1_joint_range_motion_rad": {
+    "left_hip_pitch_joint": 0.06044476538749337,
+    "left_hip_roll_joint": 0.06673495951202463,
+    "left_hip_yaw_joint": 0.02504567290800153,
+    "left_knee_joint": 0.026861825611878554,
+    "left_ankle_pitch_joint": 0.08739982855093607,
+    "left_ankle_roll_joint": 0.07065433251501865,
+    "right_hip_pitch_joint": 0.05913269454141397,
+    "right_hip_roll_joint": 0.06682901572430994,
+    "right_hip_yaw_joint": 0.024764923849500464,
+    "right_knee_joint": 0.024294644974767188,
+    "right_ankle_pitch_joint": 0.08108176871405166,
+    "right_ankle_roll_joint": 0.07064806945790819,
+    "waist_yaw_joint": 0.7680398338802221,
+    "waist_roll_joint": 0.4521797140822603,
+    "waist_pitch_joint": 0.3179886006108079,
+    "left_shoulder_pitch_joint": 0.04302208890036441,
+    "left_shoulder_roll_joint": 0.027742801617561097,
+    "left_shoulder_yaw_joint": 0.010263490041507145,
+    "left_elbow_joint": 0.011164025924663035,
+    "left_wrist_roll_joint": 3.473447791150558e-05,
+    "left_wrist_pitch_joint": 0.0022663619527383133,
+    "left_wrist_yaw_joint": 0.0009637976905366564,
+    "right_shoulder_pitch_joint": 0.5306314777835768,
+    "right_shoulder_roll_joint": 1.0117767939862135,
+    "right_shoulder_yaw_joint": 0.6481990054725865,
+    "right_elbow_joint": 0.29753729102374793,
+    "right_wrist_roll_joint": 0.9159865183991253,
+    "right_wrist_pitch_joint": 0.6638595141183747,
+    "right_wrist_yaw_joint": 0.9783003044037346
+  }
+}

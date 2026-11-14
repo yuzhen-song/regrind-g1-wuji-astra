@@ -1,0 +1,26 @@
+Recording original Isaac physics states; no cameras or RL.
+{
+  "input": "outputs/visualization/wuji_physics_states.npz",
+  "video": "outputs/visualization/wuji_physics.mp4",
+  "mode": "isaac_physics",
+  "renderer": "MuJoCo 3.3.7 EGL (rendering only)",
+  "frames": 270,
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "duration_s": 9.0,
+  "object_max_rise_m": 6.562471389770508e-05,
+  "physics_engine": "Isaac Sim 5.1",
+  "table_size_m": [
+    0.35,
+    0.35,
+    0.4
+  ],
+  "table_pos_m": [
+    0.1599999964237213,
+    -0.1599999964237213,
+    0.7519999742507935
+  ],
+  "mjcf_isaac_max_body_error_m": 1.9763549802689736e-07,
+  "rl_started": false
+}

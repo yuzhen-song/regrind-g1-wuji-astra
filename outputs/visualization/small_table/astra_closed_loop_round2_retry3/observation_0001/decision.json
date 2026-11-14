@@ -1,0 +1,56 @@
+{
+  "decision_id": "g1_scissors_0001_slow_approach",
+  "episode_id": "4aa3249660db4835a831fd66713695f0",
+  "observation_id": "4aa3249660db4835a831fd66713695f0:0",
+  "step_id": 0,
+  "trajectory_version": 0,
+  "action": "replace",
+  "reason": "实测手指仍高于双环，尚无穿环证据；碰撞孔道已验证可通行。采用参考早期接近姿态并减慢速度、减小屈指量，优先检查腕部与拇指实际跟随，不进入快速撤离段。",
+  "expected_effect": "腕部缓慢向柄环靠近约7厘米，手指保持较开放的预抓形态。随后依据实测指环相对位置、接触及关节跟踪调整入环方向；本段不预期完成抓持或提起。",
+  "execute_steps": 180,
+  "duration_s": 1.5,
+  "transition_s": null,
+  "delta_position_world_m": null,
+  "delta_rotation_world_rotvec_rad": null,
+  "finger_delta_rad": null,
+  "keyframes": [
+    {
+      "t_s": 1.5,
+      "position_world_m": [
+        0.0464426272,
+        -0.0694474322,
+        0.8593896474
+      ],
+      "quaternion_wxyz": [
+        0.2671168941,
+        0.5102296956,
+        0.4727075544,
+        0.6669796028
+      ],
+      "finger_positions_rad": [
+        0.25,
+        0.2,
+        0.1,
+        0.04,
+        0.04,
+        -0.04,
+        0.03,
+        0.01,
+        0.12,
+        0.04,
+        0.1,
+        0.04,
+        0.15,
+        0.12,
+        0.1,
+        0.04,
+        0.18,
+        0.18,
+        0.08,
+        0.02
+      ]
+    }
+  ],
+  "reference_end_s": 0.2727272727272727,
+  "evidence_request": null
+}

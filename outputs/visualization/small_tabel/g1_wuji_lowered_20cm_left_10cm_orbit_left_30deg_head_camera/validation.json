@@ -1,0 +1,40 @@
+{
+  "samples": 641,
+  "ik_states_byte_identical_to_source": true,
+  "ik_states_source": "outputs/visualization/small_tabel/g1_wuji_lowered_20cm_left_10cm_orbit_left_30deg/g1_wuji_ik_states.npz",
+  "model_non_camera_parameters_identical": true,
+  "head_camera_count": 1,
+  "head_camera_follows_fixed_torso_mount": true,
+  "head_camera_mount_position_error_max_m": 2.2887833992611187e-16,
+  "head_camera_mount_rotation_error_max_rad": 4.1385911852010315e-16,
+  "head_camera_world_position_range_m": [
+    0.20740084177562879,
+    0.11465931230523568,
+    0.07288753402158044
+  ],
+  "camera_frames_synchronized_with_replay": true,
+  "calibration_applied": false,
+  "videos": {
+    "g1_wuji_whole_body_ik.mp4": {
+      "full_decode_passed": true,
+      "frames": 161,
+      "fps": 30.0,
+      "resolution": [
+        1280,
+        720
+      ]
+    },
+    "g1_head_rgb.mp4": {
+      "full_decode_passed": true,
+      "frames": 161,
+      "fps": 30.0,
+      "resolution": [
+        1280,
+        720
+      ]
+    }
+  },
+  "html_local_links_valid": true,
+  "preserved_existing_files": 73,
+  "preserved_existing_file_changes": []
+}

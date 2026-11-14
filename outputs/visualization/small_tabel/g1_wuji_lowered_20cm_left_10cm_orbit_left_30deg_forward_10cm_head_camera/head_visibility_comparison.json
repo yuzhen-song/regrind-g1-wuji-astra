@@ -1,0 +1,67 @@
+{
+  "before": {
+    "version": "outputs/visualization/small_tabel/g1_wuji_lowered_20cm_left_10cm_orbit_left_30deg_head_camera",
+    "samples": 641,
+    "dt_s": 0.008333333333333333,
+    "camera": "g1_head_rgb",
+    "analysis_resolution": [
+      640,
+      360
+    ],
+    "vertical_fov_deg": 42.0,
+    "visible_pixel_threshold": 64,
+    "visible_frames": 514,
+    "any_scissors_pixels_frames": 534,
+    "visible_pixel_count_min": 0,
+    "visible_pixel_count_mean": 1206.166926677067,
+    "all_samples_have_visible_scissors": false,
+    "full_geometry_in_frame_frames": 409,
+    "all_samples_full_geometry_in_frame": false,
+    "missing_visibility_intervals": [
+      {
+        "first_frame": 57,
+        "last_frame": 183,
+        "start_s": 0.475,
+        "end_s": 1.525
+      }
+    ],
+    "clipped_geometry_intervals": [
+      {
+        "first_frame": 7,
+        "last_frame": 238,
+        "start_s": 0.058333333333333334,
+        "end_s": 1.9833333333333334
+      }
+    ],
+    "note": "Pixel visibility includes real rendered occlusion. Full geometry checks image bounds; it does not imply no hand occlusion or successful visual pose estimation."
+  },
+  "after": {
+    "version": "outputs/visualization/small_tabel/g1_wuji_lowered_20cm_left_10cm_orbit_left_30deg_forward_10cm_head_camera",
+    "samples": 641,
+    "dt_s": 0.008333333333333333,
+    "camera": "g1_head_rgb",
+    "analysis_resolution": [
+      640,
+      360
+    ],
+    "vertical_fov_deg": 42.0,
+    "visible_pixel_threshold": 64,
+    "visible_frames": 641,
+    "any_scissors_pixels_frames": 641,
+    "visible_pixel_count_min": 1355,
+    "visible_pixel_count_mean": 2133.204368174727,
+    "all_samples_have_visible_scissors": true,
+    "full_geometry_in_frame_frames": 614,
+    "all_samples_full_geometry_in_frame": false,
+    "missing_visibility_intervals": [],
+    "clipped_geometry_intervals": [
+      {
+        "first_frame": 144,
+        "last_frame": 170,
+        "start_s": 1.2,
+        "end_s": 1.4166666666666667
+      }
+    ],
+    "note": "Pixel visibility includes real rendered occlusion. Full geometry checks image bounds; it does not imply no hand occlusion or successful visual pose estimation."
+  }
+}

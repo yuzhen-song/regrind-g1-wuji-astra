@@ -68,6 +68,53 @@ class MotionTests(unittest.TestCase):
         self.assertGreater(c.finger_positions[0,0],0)
         np.testing.assert_allclose(c.positions[-1],[0,0,0])
 
+    def test_edit_persists_and_can_revert_without_rewinding_physics(self):
+        c = self.session.prepare(self.decision("edit",delta_position_world_m=[.1,0,0]),self.obs)
+        end = self.final(c,8)
+        self.session.commit(c.candidate_id,8,end)
+        self.assertEqual(self.session.working_motion()["current_version"],1)
+        self.assertEqual(self.session.working_motion()["version_details"][1]["parent"],0)
+        np.testing.assert_allclose(self.session.reference.positions[:,0],.1)
+        d = self.decision(decision_id="next", observation_id="obs1",step_id=8,trajectory_version=1)
+        keep = self.session.prepare(d,end)
+        np.testing.assert_allclose(keep.positions[-1],[.1,0,0])
+        self.session.commit(keep.candidate_id,0,end)
+        d.update(decision_id="revert", motion_base_version=0)
+        back = self.session.prepare(d,end)
+        np.testing.assert_allclose(back.positions[-1],[0,0,0])
+        final = dict(end,observation_id="obs2",step_id=16,actual_time_s=12.8,
+                     wrist_position=back.positions[-1].tolist())
+        self.session.commit(back.candidate_id,8,final)
+        self.assertAlmostEqual(self.session.actual_time_s,12.8)
+        np.testing.assert_allclose(self.session.reference.positions,0)
+
+    def test_unexecuted_edit_does_not_change_saved_motion(self):
+        c = self.session.prepare(self.decision("edit",delta_position_world_m=[.1,0,0]),self.obs)
+        self.session.commit(c.candidate_id,0,self.obs)
+        self.assertEqual(len(self.session.motion_versions),1)
+        np.testing.assert_allclose(self.session.reference.positions,0)
+
+    def test_global_edit_cannot_poison_an_unseen_future_interval(self):
+        fingers = self.ref.finger_positions.copy()
+        fingers[-1] = .95
+        reference = MotionReference(self.ref.positions,self.ref.quaternions_wxyz,fingers,self.ref.finger_names,self.dt)
+        session = MotionSession(reference,self.limits,"episode")
+        with self.assertRaisesRegex(MotionError,"another template interval"):
+            session.prepare(self.decision("edit",finger_delta_rad=[.1]*20),self.obs)
+        self.assertEqual(len(session.motion_versions),1)
+
+    def test_temporary_insert_cannot_silently_revert_working_motion(self):
+        with self.assertRaisesRegex(MotionError,"must be null"):
+            self.session.prepare(self.decision("insert",motion_base_version=0),self.obs)
+
+    def test_replacement_persists_planned_interval_only(self):
+        c = self.session.prepare(self.decision("replace"),self.obs)
+        self.session.commit(c.candidate_id,3,self.final(c,3))
+        self.assertEqual(len(self.session.motion_versions),2)
+        np.testing.assert_allclose(self.session.reference.sample([.8])[0],[[.1,0,0]])
+        np.testing.assert_allclose(self.session.reference.sample([1.])[0],[[0,0,0]])
+        self.assertAlmostEqual(self.session.reference_time_s,.3)
+
     def test_micro_limit_error_preserves_measurement_and_bounds_commands(self):
         self.obs["finger_positions"]=[-1.000004]*20
         raw=copy.deepcopy(self.obs)

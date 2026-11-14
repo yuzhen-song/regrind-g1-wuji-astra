@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REGRIND · Wuji 可视化</title>
+<style>
+  :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #101720; color: #e9eff5; }
+  body { max-width: 1380px; margin: 0 auto; padding: 32px 24px; }
+  h1 { font-size: 28px; margin: 0 0 12px; }
+  p { line-height: 1.7; color: #b7c7d8; margin: 8px 0 20px; }
+  .videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr)); gap: 24px; }
+  article { border: 1px solid #2b3b4b; border-radius: 12px; overflow: hidden; background: #18232e; }
+  .caption { padding: 18px 20px; }
+  h2 { font-size: 20px; margin: 0 0 8px; }
+  video { display: block; width: 100%; aspect-ratio: 16/9; background: #070b10; }
+  a { color: #84ccff; text-underline-offset: 3px; }
+  .tag { display: inline-block; background: #273f53; color: #b9e1ff; padding: 4px 10px; border-radius: 6px; font-size: 13px; }
+  button, select { color: #e9eff5; background: #223649; border: 1px solid #44627b; padding: 9px 12px; border-radius: 6px; font: inherit; }
+  .controls { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin: 24px 0; }
+  footer { margin-top: 28px; color: #94a9bb; font-size: 14px; line-height: 1.7; }
+</style>
+<h1>REGRIND · Wuji 手与剪刀</h1>
+<p>桌面长宽已进一步缩小为 35 × 35 厘米，厚度恢复为原来的 40 厘米，桌面高度保持 95.2 厘米。桌子中心移到剪刀下方，剪刀坐标保持不变。视频可以播放、暂停、拖动进度条和全屏查看；当前没有运行强化学习。</p>
+<div class="videos">
+  <article>
+    <video controls playsinline preload="metadata" poster="wuji_reference_preview.png">
+      <source src="wuji_reference.mp4" type="video/mp4">
+    </video>
+    <div class="caption">
+      <span class="tag">原始演示轨迹</span>
+      <h2>查看预期抓取动作</h2>
+      <p>手和剪刀逐帧按原始轨迹摆放，能看到剪刀被抬起。这段视频用于检查模型和动作，不代表接触力已经把剪刀抓起。</p>
+      <a href="wuji_reference.mp4" download>下载 MP4</a>
+    </div>
+  </article>
+  <article>
+    <video controls playsinline preload="metadata" poster="wuji_physics_preview.png">
+      <source src="wuji_physics.mp4" type="video/mp4">
+    </video>
+    <div class="caption">
+      <span class="tag">真实物理回放</span>
+      <h2>查看仿真实际结果</h2>
+      <p>Isaac Sim 计算手和物体的实际运动，使用原始动作目标、零残差动作和正常重力。物体只在开始时初始化，后续运动由物理决定。</p>
+      <a href="wuji_physics.mp4" download>下载 MP4</a>
+    </div>
+  </article>
+</div>
+<div class="controls">
+  <button id="play">一起播放</button>
+  <button id="pause">一起暂停</button>
+  <button id="restart">回到开头</button>
+  <label>播放速度 <select id="speed"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option></select></label>
+</div>
+<p><a href="table_footprint_comparison.png">查看相同镜头下的桌面长宽对比</a></p>
+<footer>渲染使用项目自带的 Wuji 与剪刀几何模型。MuJoCo EGL 只负责显示保存的姿态；真实物理视频中的状态来自 Isaac Sim。两段视频时长不同，联合播放不会对齐动作时刻。<br><a href="original_table/index.html">原来 70 × 70 厘米的版本</a> · <a href="previous_55cm_table/index.html">上一版 55 × 55 厘米的版本</a></footer>
+<script>
+  const videos = [...document.querySelectorAll('video')];
+  document.querySelector('#play').onclick = () => videos.forEach(v => v.play().catch(() => {}));
+  document.querySelector('#pause').onclick = () => videos.forEach(v => v.pause());
+  document.querySelector('#restart').onclick = () => videos.forEach(v => { v.currentTime = 0; });
+  document.querySelector('#speed').onchange = e => videos.forEach(v => { v.playbackRate = Number(e.target.value); });
+</script>
+</html>

@@ -1,0 +1,315 @@
+[INFO][AppLauncher]: Using device: cpu
+[INFO][AppLauncher]: Loading experience file: /home/yujia/yuzhen/REGRIND/vendor/IsaacLab/apps/isaaclab.python.headless.kit
+Loading user config located at: '/home/yujia/yuzhen/REGRIND/.runtime/config/kit-settings/user.config.json'
+[Info] [carb] Logging to file: /home/yujia/yuzhen/REGRIND/.venv/lib/python3.11/site-packages/isaacsim/kit/logs/Kit/Isaac-Sim/5.1/kit_20261009_114125.log
+2026-10-09T18:41:25Z [0ms] [Warning] [carb.crashreporter-breakpad.plugin] [previous crash] preventing upload of minidump due to user opt-out: '/home/yujia/yuzhen/REGRIND/.venv/lib/python3.11/site-packages/isaacsim/kit/data/Kit/Isaac-Sim/5.1/3f9b65a3-23d7-4d59-76f74895-4d366b9c.dmp'
+2026-10-09T18:41:25Z [50ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+2026-10-09T18:41:25Z [228ms] [Warning] [omni.platforminfo.plugin] failed to open the default display.  Can't verify X Server version.
+2026-10-09T18:41:25Z [339ms] [Warning] [carb] Acquiring non optional plugin interface which is not listed as dependency: [omni::physx::IPhysxBenchmarks v1.0] (plugin: <default plugin>), by client: omni.physics.physx.plugin. Add it to CARB_PLUGIN_IMPL_DEPS() macro of a client.
+2026-10-09T18:41:25Z [447ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 595.91.07     | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA RTX PRO 6000 Blackwell .. | Yes: 0 |     | 97887   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2bb4      | abedf50e.. |
+|     |                                  |        |     |            | 1         |            |
+|---------------------------------------------------------------------------------------------|
+| 1   | NVIDIA RTX PRO 6000 Blackwell .. |        |     | 97887   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2bb4      | 289b44d7.. |
+|     |                                  |        |     |            | 3         |            |
+|=============================================================================================|
+| OS: 24.04.5 LTS (Noble Numbat) ubuntu, Version: 24.04.5, Kernel: 7.0.0-34-generic
+| Processor: AMD Ryzen 9 9950X3D 16-Core Processor
+| Cores: 16 | Logical Cores: 32
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 94156 | Free Memory: 43361
+| Total Page/Swap (MB): 8191 | Free Page/Swap: 2774
+|---------------------------------------------------------------------------------------------|
+2026-10-09T18:41:28Z [3,706ms] [Warning] [gpu.foundation.plugin] PCIe link width current (8) and maximum (16) for device 0 don't match.
+2026-10-09T18:41:28Z [3,706ms] [Warning] [gpu.foundation.plugin] IOMMU is enabled.
+2026-10-09T18:41:28Z [3,706ms] [Warning] [gpu.foundation.plugin] Detected IOMMU is enabled. Running CUDA peer-to-peer bandwidth and latency validation.
+Cuda failure ../../../source/plugins/carb.cudainterop/p2pBandwidthLatencyTest/p2pBandwidthLatencyTest.cu:681: 'peer access is already enabled'
+2026-10-09T18:41:29Z [4,156ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-10-09T18:41:29Z [4,156ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 595.91.07     | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA RTX PRO 6000 Blackwell .. | Yes: 0 |     | 97887   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2bb4      | abedf50e.. |
+|     |                                  |        |     |            | 1         |            |
+|---------------------------------------------------------------------------------------------|
+| 1   | NVIDIA RTX PRO 6000 Blackwell .. |        |     | 97887   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2bb4      | 289b44d7.. |
+|     |                                  |        |     |            | 3         |            |
+|=============================================================================================|
+| OS: 24.04.5 LTS (Noble Numbat) ubuntu, Version: 24.04.5, Kernel: 7.0.0-34-generic
+| Processor: AMD Ryzen 9 9950X3D 16-Core Processor
+| Cores: 16 | Logical Cores: 32
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 94156 | Free Memory: 43175
+| Total Page/Swap (MB): 8191 | Free Page/Swap: 2774
+|---------------------------------------------------------------------------------------------|
+2026-10-09T18:41:29Z [4,645ms] [Warning] [gpu.foundation.plugin] PCIe link width current (8) and maximum (16) for device 0 don't match.
+Unidirectional P2P=Enabled Bandwidth (P2P Writes) Matrix (GB/s)
+   D\D     0      1 
+     0 1483.81  19.29 
+     1  19.14 1491.69 
+P2P=Enabled Latency (P2P Writes) Matrix (us)
+   GPU     0      1 
+     0   0.93 2450.43 
+     1 2155.58   0.93 
+
+   CPU     0      1 
+     0   1.67   4.83 
+     1   4.91   1.71 
+2026-10-09T18:41:30Z [5,226ms] [Warning] [gpu.foundation.plugin] CUDA peer-to-peer observed bandwidth: 19.1 GB/s.
+2026-10-09T18:41:30Z [5,226ms] [Warning] [gpu.foundation.plugin] CUDA peer-to-peer observed latency: 2450.4 us.
+2026-10-09T18:41:30Z [5,226ms] [Warning] [gpu.foundation.plugin] Please verify if observed bandwidth and latency are expected.
+2026-10-09T18:41:30Z [5,226ms] [Warning] [gpu.foundation.plugin] IOMMU is enabled.
+2026-10-09T18:41:30Z [5,226ms] [Warning] [gpu.foundation.plugin] Detected IOMMU is enabled. Running CUDA peer-to-peer bandwidth and latency validation.
+Unidirectional P2P=Enabled Bandwidth (P2P Writes) Matrix (GB/s)
+   D\D     0      1 
+     0 1376.16  19.60 
+     1  17.87 1474.06 
+P2P=Enabled Latency (P2P Writes) Matrix (us)
+   GPU     0      1 
+     0   1.05 2627.01 
+     1 1934.14   0.93 
+
+   CPU     0      1 
+     0   2.18   4.89 
+     1   4.98   1.81 
+2026-10-09T18:41:30Z [5,798ms] [Warning] [gpu.foundation.plugin] CUDA peer-to-peer observed bandwidth: 17.9 GB/s.
+2026-10-09T18:41:30Z [5,798ms] [Warning] [gpu.foundation.plugin] CUDA peer-to-peer observed latency: 2627.0 us.
+2026-10-09T18:41:30Z [5,798ms] [Warning] [gpu.foundation.plugin] Please verify if observed bandwidth and latency are expected.
+2026-10-09T18:41:31Z [5,886ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-10-09T18:41:31Z [5,887ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-10-09T18:41:31Z [5,910ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-10-09T18:41:31Z [5,910ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-10-09T18:41:31Z [5,917ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-10-09T18:41:31Z [5,917ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-10-09T18:41:31Z [5,923ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-10-09T18:41:31Z [5,923ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-10-09T18:41:31Z [5,924ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-10-09T18:41:31Z [5,924ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-10-09T18:41:31Z [5,924ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-10-09T18:41:31Z [5,924ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+SUPPORT BODIES [] [Sdf.Path('/World/G1Wuji/pelvis/pelvis')]
+COLLISION COUNTS {'robot': 69, 'scissors': 2, 'table': 1}
+PHYSICS JOINTS ['left_hip_pitch_joint', 'right_hip_pitch_joint', 'waist_yaw_joint', 'left_hip_roll_joint', 'right_hip_roll_joint', 'waist_roll_joint', 'left_hip_yaw_joint', 'right_hip_yaw_joint', 'waist_pitch_joint', 'left_knee_joint', 'right_knee_joint', 'left_shoulder_pitch_joint', 'right_shoulder_pitch_joint', 'left_ankle_pitch_joint', 'right_ankle_pitch_joint', 'left_shoulder_roll_joint', 'right_shoulder_roll_joint', 'left_ankle_roll_joint', 'right_ankle_roll_joint', 'left_shoulder_yaw_joint', 'right_shoulder_yaw_joint', 'left_elbow_joint', 'right_elbow_joint', 'left_wrist_roll_joint', 'right_wrist_roll_joint', 'left_wrist_pitch_joint', 'right_wrist_pitch_joint', 'left_wrist_yaw_joint', 'right_wrist_yaw_joint', 'right_finger1_joint1', 'right_finger2_joint1', 'right_finger3_joint1', 'right_finger4_joint1', 'right_finger5_joint1', 'right_finger1_joint2', 'right_finger2_joint2', 'right_finger3_joint2', 'right_finger4_joint2', 'right_finger5_joint2', 'right_finger1_joint3', 'right_finger2_joint3', 'right_finger3_joint3', 'right_finger4_joint3', 'right_finger5_joint3', 'right_finger1_joint4', 'right_finger2_joint4', 'right_finger3_joint4', 'right_finger4_joint4', 'right_finger5_joint4']
+PHYSICS BODIES ['pelvis', 'left_hip_pitch_link', 'right_hip_pitch_link', 'waist_yaw_link', 'left_hip_roll_link', 'right_hip_roll_link', 'waist_roll_link', 'left_hip_yaw_link', 'right_hip_yaw_link', 'torso_link', 'left_knee_link', 'right_knee_link', 'left_shoulder_pitch_link', 'right_shoulder_pitch_link', 'left_ankle_pitch_link', 'right_ankle_pitch_link', 'left_shoulder_roll_link', 'right_shoulder_roll_link', 'left_ankle_roll_link', 'right_ankle_roll_link', 'left_shoulder_yaw_link', 'right_shoulder_yaw_link', 'left_elbow_link', 'right_elbow_link', 'left_wrist_roll_link', 'right_wrist_roll_link', 'left_wrist_pitch_link', 'right_wrist_pitch_link', 'left_wrist_yaw_link', 'right_wrist_yaw_link', 'root', 'right_hand', 'right_palm_link', 'right_finger1_link1', 'right_finger2_link1', 'right_finger3_link1', 'right_finger4_link1', 'right_finger5_link1', 'right_finger1_link2', 'right_finger2_link2', 'right_finger3_link2', 'right_finger4_link2', 'right_finger5_link2', 'right_finger1_link3', 'right_finger2_link3', 'right_finger3_link3', 'right_finger4_link3', 'right_finger5_link3', 'right_finger1_link4', 'right_finger2_link4', 'right_finger3_link4', 'right_finger4_link4', 'right_finger5_link4']
+SCISSORS BODIES ['bottom', 'top']
+Physics 120/641: scissors z=0.7566 m
+Physics 240/641: scissors z=0.7566 m
+Physics 360/641: scissors z=0.7566 m
+Physics 480/641: scissors z=0.7566 m
+Physics 600/641: scissors z=0.7566 m
+{
+  "status": "complete",
+  "physics_engine": "Isaac Sim 5.1 / PhysX",
+  "renderer": "MuJoCo EGL, rendering only",
+  "physics_simulated": true,
+  "rl_started": false,
+  "policy_used": false,
+  "samples": 641,
+  "physics_steps": 2560,
+  "dt_s": 0.008333333333333333,
+  "physics_dt_s": 0.0020833333333333333,
+  "duration_s": 5.333333333333333,
+  "pelvis_support": "fixed-base articulation following the saved IK pelvis pose",
+  "free_standing_balance_tested": false,
+  "robot_joint_state_overwrites_after_initialization": 0,
+  "object_state_overwrites_after_initialization": 0,
+  "gravity_m_s2": [
+    0.0,
+    0.0,
+    -9.81
+  ],
+  "object_max_rise_m": 0.0,
+  "object_final_displacement_m": [
+    0.0005361437797546387,
+    -0.0025302767753601074,
+    -0.0013971924781799316
+  ],
+  "robot_joint_tracking_error_max_rad": 0.8734457821489362,
+  "reference": "outputs/visualization/small_tabel/g1_wuji_lowered_20cm_left_10cm_orbit_left_30deg_forward_10cm_turn_right_20deg_head_camera",
+  "reference_states_sha256": "f76f640dc747510cea5157a3e707ee454771e3bec9ba7e7ec1b2fd053ba00705",
+  "table_size_m": [
+    0.35,
+    0.35,
+    0.4
+  ],
+  "table_pos_m": [
+    0.16,
+    -0.16,
+    0.552
+  ],
+  "robot_joints": 49,
+  "body_gravity_enabled": true,
+  "self_collisions_enabled": true,
+  "collision_counts": {
+    "robot": 69,
+    "scissors": 2,
+    "table": 1
+  },
+  "friction": {
+    "static": 1.0,
+    "dynamic": 1.0,
+    "restitution": 0.0
+  },
+  "g1_drive": {
+    "stiffness": {
+      "left_hip_pitch_joint": 200.0,
+      "left_hip_roll_joint": 150.0,
+      "left_hip_yaw_joint": 150.0,
+      "left_knee_joint": 200.0,
+      "left_ankle_pitch_joint": 20.0,
+      "left_ankle_roll_joint": 20.0,
+      "right_hip_pitch_joint": 200.0,
+      "right_hip_roll_joint": 150.0,
+      "right_hip_yaw_joint": 150.0,
+      "right_knee_joint": 200.0,
+      "right_ankle_pitch_joint": 20.0,
+      "right_ankle_roll_joint": 20.0,
+      "waist_yaw_joint": 200.0,
+      "waist_roll_joint": 200.0,
+      "waist_pitch_joint": 200.0,
+      "left_shoulder_pitch_joint": 40.0,
+      "left_shoulder_roll_joint": 40.0,
+      "left_shoulder_yaw_joint": 40.0,
+      "left_elbow_joint": 40.0,
+      "left_wrist_roll_joint": 40.0,
+      "left_wrist_pitch_joint": 40.0,
+      "left_wrist_yaw_joint": 40.0,
+      "right_shoulder_pitch_joint": 40.0,
+      "right_shoulder_roll_joint": 40.0,
+      "right_shoulder_yaw_joint": 40.0,
+      "right_elbow_joint": 40.0,
+      "right_wrist_roll_joint": 40.0,
+      "right_wrist_pitch_joint": 40.0,
+      "right_wrist_yaw_joint": 40.0
+    },
+    "damping": {
+      "left_hip_pitch_joint": 5.0,
+      "left_hip_roll_joint": 5.0,
+      "left_hip_yaw_joint": 5.0,
+      "left_knee_joint": 5.0,
+      "left_ankle_pitch_joint": 2.0,
+      "left_ankle_roll_joint": 2.0,
+      "right_hip_pitch_joint": 5.0,
+      "right_hip_roll_joint": 5.0,
+      "right_hip_yaw_joint": 5.0,
+      "right_knee_joint": 5.0,
+      "right_ankle_pitch_joint": 2.0,
+      "right_ankle_roll_joint": 2.0,
+      "waist_yaw_joint": 5.0,
+      "waist_roll_joint": 5.0,
+      "waist_pitch_joint": 5.0,
+      "left_shoulder_pitch_joint": 10.0,
+      "left_shoulder_roll_joint": 10.0,
+      "left_shoulder_yaw_joint": 10.0,
+      "left_elbow_joint": 10.0,
+      "left_wrist_roll_joint": 10.0,
+      "left_wrist_pitch_joint": 10.0,
+      "left_wrist_yaw_joint": 10.0,
+      "right_shoulder_pitch_joint": 10.0,
+      "right_shoulder_roll_joint": 10.0,
+      "right_shoulder_yaw_joint": 10.0,
+      "right_elbow_joint": 10.0,
+      "right_wrist_roll_joint": 10.0,
+      "right_wrist_pitch_joint": 10.0,
+      "right_wrist_yaw_joint": 10.0
+    },
+    "effort_limits": {
+      "left_hip_pitch_joint": 88.0,
+      "left_hip_roll_joint": 88.0,
+      "left_hip_yaw_joint": 88.0,
+      "left_knee_joint": 139.0,
+      "left_ankle_pitch_joint": 50.0,
+      "left_ankle_roll_joint": 50.0,
+      "right_hip_pitch_joint": 88.0,
+      "right_hip_roll_joint": 88.0,
+      "right_hip_yaw_joint": 88.0,
+      "right_knee_joint": 139.0,
+      "right_ankle_pitch_joint": 50.0,
+      "right_ankle_roll_joint": 50.0,
+      "waist_yaw_joint": 88.0,
+      "waist_roll_joint": 50.0,
+      "waist_pitch_joint": 50.0,
+      "left_shoulder_pitch_joint": 25.0,
+      "left_shoulder_roll_joint": 25.0,
+      "left_shoulder_yaw_joint": 25.0,
+      "left_elbow_joint": 25.0,
+      "left_wrist_roll_joint": 25.0,
+      "left_wrist_pitch_joint": 5.0,
+      "left_wrist_yaw_joint": 5.0,
+      "right_shoulder_pitch_joint": 25.0,
+      "right_shoulder_roll_joint": 25.0,
+      "right_shoulder_yaw_joint": 25.0,
+      "right_elbow_joint": 25.0,
+      "right_wrist_roll_joint": 25.0,
+      "right_wrist_pitch_joint": 5.0,
+      "right_wrist_yaw_joint": 5.0
+    },
+    "armature": 0.01
+  },
+  "wuji_drive": {
+    "stiffness": {
+      "right_finger1_joint1": 163.37884258019218,
+      "right_finger1_joint2": 274.3440425457338,
+      "right_finger1_joint3": 95.64448784397928,
+      "right_finger1_joint4": 82.94451327884698,
+      "right_finger2_joint1": 149.4088726234403,
+      "right_finger2_joint2": 182.36979563611118,
+      "right_finger2_joint3": 97.47346659809145,
+      "right_finger2_joint4": 72.10788536370134,
+      "right_finger3_joint1": 147.48373934585942,
+      "right_finger3_joint2": 166.57013774538564,
+      "right_finger3_joint3": 88.87443000823673,
+      "right_finger3_joint4": 77.71042428809378,
+      "right_finger4_joint1": 142.8726059804472,
+      "right_finger4_joint2": 171.9092612523476,
+      "right_finger4_joint3": 99.72060478498848,
+      "right_finger4_joint4": 91.40130752712264,
+      "right_finger5_joint1": 146.21303901735766,
+      "right_finger5_joint2": 165.5724523244817,
+      "right_finger5_joint3": 90.91747048786381,
+      "right_finger5_joint4": 78.58894201367264
+    },
+    "damping": {
+      "right_finger1_joint1": 8.35280410282547,
+      "right_finger1_joint2": 12.244375998549325,
+      "right_finger1_joint3": 4.072590020224385,
+      "right_finger1_joint4": 3.6387953787001797,
+      "right_finger2_joint1": 7.529097320118872,
+      "right_finger2_joint2": 7.919267038806657,
+      "right_finger2_joint3": 4.190812781265091,
+      "right_finger2_joint4": 3.2960848591614336,
+      "right_finger3_joint1": 7.394489948098372,
+      "right_finger3_joint2": 7.213178891981471,
+      "right_finger3_joint3": 3.8368800056306664,
+      "right_finger3_joint4": 3.661197842388961,
+      "right_finger4_joint1": 7.350642720312002,
+      "right_finger4_joint2": 7.4708038648497315,
+      "right_finger4_joint3": 4.238048484038219,
+      "right_finger4_joint4": 3.967041150976443,
+      "right_finger5_joint1": 7.446784111595309,
+      "right_finger5_joint2": 7.492870811866862,
+      "right_finger5_joint3": 3.804021766465944,
+      "right_finger5_joint4": 3.6069180967025454
+    },
+    "velocity_limit": 3.14,
+    "effort_limit": 1000000.0
+  },
+  "wall_time_seconds": 3.44304256200121
+}

@@ -1,0 +1,19 @@
+{
+  "decision_id": "941a7496-d005",
+  "episode_id": "941a74963de74be09b80a395b07bc9c8",
+  "observation_id": "941a74963de74be09b80a395b07bc9c8:120",
+  "step_id": 120,
+  "trajectory_version": 1,
+  "action": "stop",
+  "reason": "实测无手部接触、无双环穿入，剪刀仍在桌面；第一指基部跟踪误差约0.369弧度。后续候选曾因外部支撑根部速度超限被拒，尚无证据说明如何通过现有字段消除该跳变，继续运动的可行性不足。上次停止请求被拒且执行零步，本次修正为空执行步数。",
+  "expected_effect": "停止提交后续运动，不进入原参考的快速撤离段，不增加位移或屈指；任务保持未完成，待支撑根部连续性及关节跟踪问题排查后再规划。停止指令不代表已实现物理稳定保持。",
+  "execute_steps": null,
+  "duration_s": null,
+  "transition_s": null,
+  "delta_position_world_m": null,
+  "delta_rotation_world_rotvec_rad": null,
+  "finger_delta_rad": null,
+  "keyframes": null,
+  "reference_end_s": null,
+  "evidence_request": null
+}

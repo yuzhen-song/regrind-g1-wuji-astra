@@ -1,0 +1,39 @@
+{
+  "actual_physics_state_transfer_exact": true,
+  "all_49_joint_targets_identical_to_reference": true,
+  "supported_pelvis_targets_identical_to_reference": true,
+  "scissors_free_after_initialization": true,
+  "table_and_visual_scene_unchanged": true,
+  "camera_config_unchanged": true,
+  "head_video_synchronized_with_actual_torso": true,
+  "head_camera_position_max_error_m": 2.2472147984501945e-07,
+  "head_camera_orientation_max_error_deg": 2.933942854926848e-05,
+  "matched_physics_bodies": 55,
+  "max_body_position_error_m": 8.915482003128701e-07,
+  "videos": {
+    "g1_wuji_whole_body_physics.mp4": {
+      "frames": 161,
+      "fps": 30.0,
+      "resolution": [
+        1280,
+        720
+      ],
+      "all_frames_decoded": true
+    },
+    "g1_head_rgb.mp4": {
+      "frames": 161,
+      "fps": 30.0,
+      "resolution": [
+        1280,
+        720
+      ],
+      "all_frames_decoded": true
+    }
+  },
+  "all_page_links_exist": true,
+  "preserved_files_checked": 133,
+  "preserved_files_unchanged": true,
+  "object_max_rise_m": 0.0,
+  "head_visible_samples": 641,
+  "head_full_geometry_in_frame_samples": 630
+}

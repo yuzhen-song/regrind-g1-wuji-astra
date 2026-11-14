@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 import copy
-from contextlib import contextmanager
+from contextlib import contextmanager, redirect_stdout
 import io
 import json
 from pathlib import Path
@@ -16,6 +16,7 @@ from astra_baseline import BaselineError, _analyze_arrays, load_baseline, observ
 from astra_loop import ROOT, load_config, evaluation_for_joint_limits
 from astra_motion import MotionError, MotionSession, decision_json_schema
 from astra_motion_client import BudgetLedger, BudgetExceeded, build_request, request_json, APICallError
+from astra_models import DEFAULT_MODEL
 from astra_scissors_eval import ScissorsTaskEvaluator, RingAperture
 
 
@@ -350,12 +351,14 @@ class ActualCaptureTests(unittest.TestCase):
         stop.update(decision_id="stop",episode_id="unit-test",observation_id="unit-test:2",step_id=2,
             trajectory_version=1,action="stop",reason="unit test complete",expected_effect="no more execution")
         config=dict(self.config, output=str(ROOT/".runtime/astra_in_memory_test"))
+        config["loaded_trial_memory"]={"trials":[{"source":"test-memory-only"}]}
         packets=[]
         responses=iter([{},stale,decision,stop])
         def response(packet,*args,**kwargs):
             packets.append(packet)
             return next(responses)
-        with memory_ledger() as ledger, patch.dict("sys.modules",{"torch":SimpleNamespace(
+        with redirect_stdout(io.StringIO()), memory_ledger(dict(max_calls=None, max_cost_usd=12.,
+                model=DEFAULT_MODEL, input_usd_per_million=2., output_usd_per_million=10.)) as ledger, patch.dict("sys.modules",{"torch":SimpleNamespace(
                 as_tensor=lambda value,**kwargs:Tensor(value),float32="float32")}), \
                 patch("astra_loop.uuid.uuid4",return_value=SimpleNamespace(hex="unit-test")), \
                 patch("astra_loop.render_observations",return_value=[]) as render, \
@@ -371,6 +374,12 @@ class ActualCaptureTests(unittest.TestCase):
             self.assertAlmostEqual(ledger.snapshot()["sim_time_s"],2/120)
             self.assertEqual(packets[-1]["last_execution_receipt"]["executed_steps"],2)
             self.assertEqual(packets[-1]["last_execution_receipt"]["discarded_suffix_steps"],4)
+            self.assertEqual(packets[-1]["prior_trial_memory"],config["loaded_trial_memory"])
+            response=packets[-1]["last_execution_receipt"]["executed_response"]
+            self.assertAlmostEqual(response["end_time_s"],2/120)
+            self.assertEqual(response["fingers"]["commanded_end_rad"],fingers)
+            self.assertIn("progress_feedback",packets[-1])
+            self.assertIn("reference_overview",packets[-1])
             self.assertTrue(any(c.args[1].get("status")=="rejected" for c in event.call_args_list))
 
 

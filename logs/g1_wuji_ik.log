@@ -1,0 +1,99 @@
+IK 0/641: wrist 0.008 mm, orientation 0.001 deg, feet 0.001 mm
+IK 60/641: wrist 0.007 mm, orientation 0.001 deg, feet 0.001 mm
+IK 120/641: wrist 0.008 mm, orientation 0.001 deg, feet 0.001 mm
+IK 180/641: wrist 0.005 mm, orientation 0.001 deg, feet 0.000 mm
+IK 240/641: wrist 0.007 mm, orientation 0.001 deg, feet 0.000 mm
+IK 300/641: wrist 0.009 mm, orientation 0.001 deg, feet 0.000 mm
+IK 360/641: wrist 0.010 mm, orientation 0.001 deg, feet 0.001 mm
+IK 420/641: wrist 0.010 mm, orientation 0.001 deg, feet 0.001 mm
+IK 480/641: wrist 0.010 mm, orientation 0.001 deg, feet 0.001 mm
+IK 540/641: wrist 0.010 mm, orientation 0.001 deg, feet 0.001 mm
+IK 600/641: wrist 0.010 mm, orientation 0.001 deg, feet 0.001 mm
+{
+  "wrist_position_m": {
+    "max": 1.0560752164025854e-05,
+    "mean": 8.703645034593207e-06
+  },
+  "wrist_rotation_rad": {
+    "max": 2.3977717534431815e-05,
+    "mean": 1.9328946100090688e-05
+  },
+  "foot_position_m": {
+    "max": 7.881008572564084e-07,
+    "mean": 5.191779309580973e-07
+  },
+  "foot_rotation_rad": {
+    "max": 9.823090956243365e-07,
+    "mean": 4.5870637012348795e-07
+  },
+  "com_xy_m": {
+    "max": 0.0002081001898328664,
+    "mean": 0.00013338058875686246
+  },
+  "solve_seconds": 3.078609748999952,
+  "finger_joint_max_error_rad": 0.0,
+  "g1_joint_range_motion_rad": {
+    "left_hip_pitch_joint": 0.03157308492765356,
+    "left_hip_roll_joint": 0.09939870609837903,
+    "left_hip_yaw_joint": 0.0272638886834127,
+    "left_knee_joint": 0.021050471855279307,
+    "left_ankle_pitch_joint": 0.04818040064939632,
+    "left_ankle_roll_joint": 0.10247453895770801,
+    "right_hip_pitch_joint": 0.026798584968609762,
+    "right_hip_roll_joint": 0.09930757448727662,
+    "right_hip_yaw_joint": 0.027330018332884953,
+    "right_knee_joint": 0.023103441757971993,
+    "right_ankle_pitch_joint": 0.0484423781482026,
+    "right_ankle_roll_joint": 0.10247940747979996,
+    "waist_yaw_joint": 0.5778153283464822,
+    "waist_roll_joint": 0.7189456130850242,
+    "waist_pitch_joint": 0.43129605127610954,
+    "left_shoulder_pitch_joint": 0.032772807385259714,
+    "left_shoulder_roll_joint": 0.02873642907219842,
+    "left_shoulder_yaw_joint": 0.010116245537588092,
+    "left_elbow_joint": 0.006967317332494949,
+    "left_wrist_roll_joint": 1.5206517318731555e-05,
+    "left_wrist_pitch_joint": 0.0013716516118776193,
+    "left_wrist_yaw_joint": 0.0009524638469136701,
+    "right_shoulder_pitch_joint": 0.24951844124832423,
+    "right_shoulder_roll_joint": 1.1828680725966851,
+    "right_shoulder_yaw_joint": 0.8435533534923934,
+    "right_elbow_joint": 0.6390146845309705,
+    "right_wrist_roll_joint": 0.675097172303574,
+    "right_wrist_pitch_joint": 1.0025395177698617,
+    "right_wrist_yaw_joint": 1.822654604076706
+  }
+}
+{
+  "mode": "whole_body_ik_reference_replay",
+  "physics_simulated": false,
+  "rl_started": false,
+  "hand_mount_parent": "right_wrist_yaw_link",
+  "g1_joints": 29,
+  "wuji_finger_joints": 20,
+  "g1_model_source": "https://github.com/unitreerobotics/unitree_mujoco",
+  "g1_model_commit": "1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d",
+  "input": "data/retargeted_traj/wujihand/scissors/retargeted_120fps.h5",
+  "input_sha256": "ed34df7d989be6cd26a1e4279810ab510bf5d3bb367080f7a5d11077bf61d70e",
+  "frames": 161,
+  "fps": 30,
+  "duration_s": 5.366666666666666,
+  "resolution": [
+    1280,
+    720
+  ],
+  "table_size_m": [
+    0.35,
+    0.35,
+    0.4
+  ],
+  "table_pos_m": [
+    0.16,
+    -0.16,
+    0.752
+  ],
+  "wrist_position_error_max_m": 1.0560752164025854e-05,
+  "wrist_orientation_error_max_deg": 0.0013738220170797732,
+  "foot_position_drift_max_m": 7.881008572564084e-07,
+  "finger_joint_error_max_rad": 0.0
+}
